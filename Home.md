@@ -15,7 +15,7 @@ NOW stands for "New Online World" and is (as far as I, Rulan, understand it) a s
 
 * RE: > "tagging" rooms with attributes:
 In the model I envision, objects are flagged (with tags of the "flags" category) to help categorize common aspects that may not be specific to object classes in Python.  They simply mark common aspects of what might be otherwise different classes of objects at varying levels of inheritance. 
-I propose a set of [flags](#) (Like the alphabet flags common to MUCK and MUSH alike) that use words as flags instead)
+I propose a set of [[flags|Flags]] (Like the alphabet flags common to MUCK and MUSH alike) that use words as flags instead)
 
 * RE: > a 3-dimensional grid of rooms:
 Granted, I advocate giving rooms a coordinate in Space-time (4-dimensions) and considering their volume, but I think it is an oversimplification to slot all rooms into a grid of any type; rooms may be of varying sizes, and usually are.  Rooms have different shapes, too.  Any room, even the most basic, can have a [coordinate](#), a [size](#), and a [shape](#).
