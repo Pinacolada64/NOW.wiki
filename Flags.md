@@ -1,4 +1,3 @@
-# Flags:
 ## In General:
 In the build maps, the old flags are displayed as letters following an object's ID number.
 they are: W(izard), S(ticky), L(ink_OK), D(ark), J(ump_OK), K(ill_OK), C(hown_OK), H(aven), A(bode),
