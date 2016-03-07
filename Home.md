@@ -1,15 +1,32 @@
-# Welcome to the NOW wiki!
+# Welcome to the NOW Wiki!
 
-NOW stands for "New Online World" and is (as far as I, Rulan, understand it) a simplification of FurryMUCK, with new # building ideas:
+NOW stands for "Novel Online World" and is the prototype for future text based worlds.  The framework uses [Evennia](https://github.com/evennia/evennia) as the server.  This was chosen due to its current development and usage of a more common object oriented languages that has a fairly active community.
 
-* "tagging" rooms with attributes
-* a 3-dimensional grid of rooms
+# Planned Features of NOW
+* Being able to "tag" rooms with attributes
+* A three dimensional (3d) grid of rooms for simplification:on of "movement" specifically 4x4x8
+* An award based system that encourages learning new things and regular usage and improvement by and for players
+* Provides a familiarity for folks that are not ready to dive in to it via a portal to "The Past". 
+* As rooms are maintained and updated they are promoted to the NOW, if desired.
+
+## Development
+Development Items Go Here
+
+***
+
+1. Identify major Hangouts of Furry MUCK for a basic infrastructure for The Past
+1. Have a more reliable server with improved up-time
 
 
-## Amber's notes
+## Implementation
+Implementations items Go Here
+
+***
+
+### _Amber's notes_
 * I suspect Tria coined the name NOW from the words "Novel Online World" - but Tria can edit this next and let us know!
 
-* FurryMUCK's development has halted - for all practical purposes.  Unchanging Soft code languages like MPI, or compiled code like MUF can not easily evolve into a modern object-oriented model. Typically, soft code is only useful for quick one-off projects; Object models, in contrast, attempt to organize standards of objects at varying levels using inheritance of classes and instances of them as props in an interactive world.
+* FurryMUCK's development has halted - for all practical purposes.  _See [[Museum Analogy]] - Tricuspa_.  
 
 * While I concede that FurryMUCK was ahead of its time, that time was in the [Past](#) and we want social and virtual interaction with our internals and external world in the [NOW](#). It tries to allow for a world simpler than FurryMUCK, meaning you can sit in one channel and chat [OOC](#)ly as a [player](#), or pursue your own story ICly with one or more [characters](#). Your story might be very MUD-like - versus mobs, puzzles, and environment, or MUSH-like with RP or scenes with characters.  I imagine as much depth as possible being built-in, and letting the player decide what activities are to be pursued.
 
