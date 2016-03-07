@@ -1,18 +1,4 @@
 # Flags:
-##  On rooms:
-1.     road       - cars can drive into here, can take taxi from here.
-1.     offroad    - Same as "road" - but unpaved, slower speed.
-1.     outside    - weather occurs here, land and ascend to/from sky
-1.     shelter    - weather observable here
-1.     water      - there is water here, but also air
-1.     underwater - there is water, no way to surface for air
-1.     air        - flight into here
-1.     cloud      - denser air type
-1.     public     - anyone allowed here
-1.     disk       - a stepdisk room, can jump to any other stepdisk from here.
-1.     haunt      - a room that allows dark characters.
-1.     diet       - room has food available. You can not starve here.
-
 ## In General:
 In the build maps, the old flags are displayed as letters following an object's ID number.
 they are: W(izard), S(ticky), L(ink_OK), D(ark), J(ump_OK), K(ill_OK), C(hown_OK), H(aven), A(bode),
@@ -33,3 +19,21 @@ P(layer), E(xit), F(orth program), or R(oom).  Otherwise it's a Thing.
 Flags are single-word tags of the flags category. We can add flags dynamically, and easily search based on flags - so the more flags, the better organized we and our objects are.
 
 There can be more than 5 types of objects in our system, and there will be. How an object is used or behaves may be determined more by its flags than what type of object it is, however.  Object types will be addressed separately from their flags, however.
+
+##  On rooms:
+1.     road       - cars can drive into here, can take taxi from here.
+1.     offroad    - Same as "road" - but unpaved, slower speed.
+1.     outside    - weather occurs here, land and ascend to/from sky
+1.     shelter    - weather observable here
+1.     water      - there is water here, but also air
+1.     underwater - there is water, no way to surface for air
+1.     air        - flight into here
+1.     cloud      - denser air type
+1.     public     - anyone allowed here
+1.     disk       - a stepdisk room, can jump to any other stepdisk from here.
+1.     haunt      - a room that allows dark characters.
+1.     diet       - room has food available. You can not starve here.
+
+## On Player accounts
+## On Characters
+## On Objects
