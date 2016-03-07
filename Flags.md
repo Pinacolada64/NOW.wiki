@@ -12,6 +12,7 @@
 1.     disk       - a stepdisk room, can jump to any other stepdisk from here.
 1.     haunt      - a room that allows dark characters.
 1.     diet       - room has food available. You can not starve here.
+
 ## In General:
 In the build maps, the old flags are displayed as letters following an object's ID number.
 they are: W(izard), S(ticky), L(ink_OK), D(ark), J(ump_OK), K(ill_OK), C(hown_OK), H(aven), A(bode),
