@@ -7,19 +7,21 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * [[Flags|Flags]] system is extensible, not limited to the one alphabet letter, but any single word.
 * A three dimensional (3D) simplification of movement within a 4✕4✕8 grid of rooms.
 * Achievement system - awards based, encourages learning new things and regular usage and improvement by and for players.
-* Provides a familiarity for folks that are not ready to dive in to it via a portal to "The Past". 
+* Provides a familiarity for folks that are not ready to dive in to it via a portal to [["The Past"]]. 
 * As rooms are maintained and updated they are promoted to the NOW, if desired.
+
+***
 
 ## Development
 Development Items Go Here - but basically [Evennia](https://github.com/evennia/evennia)'s development follows closely. We want to customize it to be friendly to the old aging MUCK, but also offer new developments.
 
-***
 
 1. Identify major Hangouts of Furry MUCK for a basic infrastructure for The Past. (Include Tria's spreadsheet somewhere.)
 1. Have a more reliable server with improved up-time. (FurryMUCK's host is $100/month, and is very reliable. Fuzzball needs rebooting once every 75 days - so how do we do better? And is there really any time that FurryMUCK isn't up?)
 
+***
 
 ## Implementation
 Implementations items Go Here - we mention a feature that we want, discuss it, then eventually create it.  We might re-create important features with new fresh ideas, like a ride mode that is much more extensible.
 
-* For example, any room can be placed in Space-time (4-dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, can have a [coordinate](#), a [size](#), and a [shape](#), but can also be free-form and unmappable if that is what you want to build.
+* For example, any room can be placed in Space-time (four dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, can have a [coordinate](#), a [size](#), and a [shape](#), but can also be free-form and unmappable if that is what you want to build.
