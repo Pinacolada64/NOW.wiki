@@ -22,6 +22,6 @@ Development Items Go Here - but basically [Evennia](https://github.com/evennia/e
 ***
 
 ## Implementation
-Implementations items Go Here - we mention a feature that we want, discuss it, then eventually create it.  We might re-create important features with new fresh ideas, like a ride mode that is much more extensible.
+Implementations items here: a feature is described, discussed, then eventually implemented.  Features of FurryMUCK might be re-created with new or extensible possibilities, like a ride mode that allows leashes, reins, riding on objects, riding sleeping characters.
 
-* For example, any room can be placed in Space-time (four dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, can have a [coordinate](#), a [size](#), and a [shape](#), but can also be free-form and unmappable if that is what you want to build.
+*Building rooms: Any room can be placed in Space-time (four dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, optionally have [attributes](Rooms#attributes) such as description, scent, coordinates, size, shape  but can also be free-form and unmappable, undescribed, and unscented if that is what you want to build. [Rooms can be tagged](Rooms#tags) as being part of a region of other rooms.
