@@ -1,5 +1,3 @@
-# The Museum Analogy
-
  Many folks new to the Furry Community seem to find Furry MUCK one of strongholds of a seemingly bygone era where communication was far more limited.  A new generation who is used to "texting" has found some novelty in the fact, and new faces are showing up, but there is a steep learning curve for understanding how to get around and sometimes this takes away the joy of this interactive fiction.
 
 Many of the "exhibits" are not maintained either because the folks that built them are no longer here or have less interest, or lost the skills in building, MPI, or MUF.  The learning curve for new users to build, learn MPI, or MUF can be steep and take years to master, if they can be done at all due to an archaic ownership system that doesn't allow things to be maintained by people who want and are capable of doing so.
