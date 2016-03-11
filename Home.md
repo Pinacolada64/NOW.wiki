@@ -18,6 +18,7 @@ Development Items Go Here - but basically [Evennia](https://github.com/evennia/e
 
 1. Identify major Hangouts of Furry MUCK for a basic infrastructure for The Past. (Include Tria's spreadsheet somewhere.)
 1. Have a more reliable server with improved up-time. (FurryMUCK's host is $100/month, and is very reliable. Fuzzball needs rebooting once every 75 days - so how do we do better? And is there really any time that FurryMUCK isn't up?)
+1. Development will occur on Tria's laptop and then promoted to LazyLion's VM by Amber.  At this time indivduals will be invited to join as needed or desired.
 
 ***
 
