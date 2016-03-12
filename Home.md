@@ -7,6 +7,7 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * [[Flags|Flags]] system is extensible, not limited to the one alphabet letter, but any single word.
 * A three dimensional (3D) simplification of movement within a 4✕4✕8 grid of rooms.
 * Achievement system - awards based, encourages learning new things and regular usage and improvement by and for players.
+* Provide [[commands]] that users are familiar with.
 * Provides a familiarity for folks that are not ready to dive in to it via a portal to [["The Past"]]. 
 * As rooms are maintained and updated they are promoted to the NOW, if desired.
 
