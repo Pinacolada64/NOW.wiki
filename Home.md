@@ -17,12 +17,11 @@ Development Items Go Here - but basically [Evennia](https://github.com/evennia/e
 
 
 1. Identify major Hangouts of Furry MUCK for a basic infrastructure for The Past. (Include Tria's spreadsheet somewhere.)
-1. Have a more reliable server with improved up-time. (FurryMUCK's host is $100/month, and is very reliable. Fuzzball needs rebooting once every 75 days - so how do we do better? And is there really any time that FurryMUCK isn't up?)
-1. Development will occur on Tria's laptop and then promoted to LazyLion's VM by Amber.  At this time indivduals will be invited to join as needed or desired.
+1. Development will occur on Tria's laptop and via git from contributors then promoted to LazyLion's VM by Amber after testing.  At this time individuals will be invited to join as needed or desired.
 
 ***
 
 ## Implementation
-Implementations items here: a feature is described, discussed, then eventually implemented.  Features of FurryMUCK might be re-created with new or extensible possibilities, like a ride mode that allows leashes, reins, riding on objects, riding sleeping characters.
+Implementations items here: a feature is described, discussed, then eventually implemented.  Older features might be re-created with new or extensible possibilities, like a ride mode that allows leashes, reins, riding on objects, riding sleeping characters.
 
-*Building rooms: Any room can be placed in Space-time (four dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, optionally have [attributes](Rooms#attributes) such as description, scent, coordinates, size, shape  but can also be free-form and unmappable, undescribed, and unscented if that is what you want to build. [Rooms can be tagged](Rooms#tags) as being part of a region of other rooms.
+* Building rooms: Any room can be placed in Space-time (four dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, optionally have [attributes](Rooms#attributes) such as description, scent, coordinates, size, shape  but can also be free-form,  unmappable, undescribed, and unscented: All attributes are optional. [Rooms can have tags](Rooms#tags) to make searching for specific room types quick and easy.
