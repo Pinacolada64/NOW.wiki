@@ -32,6 +32,7 @@ There can be more than 5 types of objects in our system, and there will be. How 
 1.     disk       - a stepdisk room, can jump to any other stepdisk from here.
 1.     haunt      - a room that allows dark characters.
 1.     diet       - room has food available. You can not starve here.
+1.     stealth    - room does not announce when someone enters or leaves.
 
 ## On Player accounts
 ## On Characters
