@@ -1,11 +1,21 @@
 ## Web
+Initially, web is for OOC actions and viewing status, but can expand to OOC building.
 
 * "who" list (Characters, not players) on web page at http://now.mu/who
 
 ## In-game
+Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to operate characters to interact with each other and their surroundings.
 
-* state change message poses appended with * (e.g. Instead of Amber gives Rusty Sword to Rulan, * Amber gives Rusty Sword to Rulan. Or instead of Rulan arrives to Great Fog from Great bog., * Rulan arrives to Great Fog from Great bog.)
-  * entered/has left the game. message is a state change, too. Pose with *-awakens. *-sleeps. instead of default message.
+### Pose
+* Adjust posing to incorporate object interactions.
+* Even the **try** command will pose the attempt.
+
+### Look
+* Look links to characters, objects, and exits in the room.
+* Go links in exits when looking at exits.
+
+### Generic world messages
+* **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
 
 ***
 # Done
