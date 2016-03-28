@@ -17,7 +17,7 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 Development Items Go Here - but basically [Evennia](https://github.com/evennia/evennia)'s development follows closely. We want to customize it to be friendly to the old aging MUCK, but also offer new developments.
 
 
-1. Identify major Hangouts of Furry MUCK for a basic infrastructure for The Past. (Include Tria's spreadsheet somewhere.)
+1. Identify ["Major Hangouts"](https://docs.google.com/spreadsheets/d/161L-MJJ1udDKQFDP9vPgh1jsPtQBVJGPDe-piZHDvsE/pubhtml) of Furry MUCK for a basic infrastructure for The Past. 
 1. Development will occur on Tria's laptop and via git from contributors then promoted to LazyLion's VM by Amber after testing.  At this time individuals will be invited to join as needed or desired.
 
 ***
