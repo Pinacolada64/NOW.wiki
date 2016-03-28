@@ -12,4 +12,6 @@ Since Evennia commands are MUX-inspired, we decided to extend their scheme in ex
 ## Web Based / Off-World
 * WHO - List of users Connected (How about "characters" awake, instead?)
 
+
+## Other Concerns & Thoughts
 _A note on additional commands/alias "added" all of these should be a minimum of two letters to avoid inherent single letter commands which exist with Evennia such as directions.  Though I believe Evennia extends directions as well to NO, SO, EA, and WE so these should be avoided as well._
