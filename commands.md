@@ -15,3 +15,5 @@ Since Evennia commands are MUX-inspired, we decided to extend their scheme in ex
 
 ## Other Concerns & Thoughts
 _A note on additional commands/alias "added" all of these should be a minimum of two letters to avoid inherent single letter commands which exist with Evennia such as directions.  Though I believe Evennia extends directions as well to NO, SO, EA, and WE so these should be avoided as well._
+
+With the **ws** command being the first added command to be two or less characters long as an alias for the **who/species** switch, the advise is generally to avoid command collisions, which is a problem on FM.  Fortunately, commands are not actions/exits, in the sense that your character can not look at them - they are not in-world objects that your character can sense.
