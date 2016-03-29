@@ -24,16 +24,22 @@
 This form allows two things in one command by sending an interaction attempt and posing to others that you are doing so.
 It poses AND triggers the ATTEMPT at the action. A success or fail message will follow.
 
-Examples:
-* :go north:cartwheels off into the distance.
-* :flip switch:swishes her tail, tripping the switch.
-* :smash guitar:swings the guitar and smashes it against the lamppost.
-* :light candle:squeezes the plush dragon, which belches out a quick flame to light the tall red candle.
-* :search here:looks around for something out of place.
-* :search Rulan:ruffles through Rulan's fur.
-* :wear hat:puts on his favorite hat.
-* :hide watch:tucks his pocket watch into his pocket.
+This pose form uses two colons to separate the verb trigger command from the pose, so be careful when trying to do a normal pose with :: in it.
 
+pose verb noun::pose
+
+Examples:
+* :go north::cartwheels off into the distance.
+* :flip switch::swishes her tail, tripping the switch.
+* :smash guitar::swings the guitar and smashes it against the lamppost.
+* :light candle::squeezes the plush dragon, which belches out a quick flame to light the tall red candle.
+* :search here::looks around for something out of place.
+* :search Rulan::ruffles through Rulan's fur.
+* :wear hat::puts on his favorite hat.
+* :hide watch::tucks his pocket watch into his pocket.
+* :sing::sings a haunting melody in a high timbre.
+
+(When there is no noun supplied, the noun is understood to be your character.)
 
  Any verb, any noun - which makes power posing much more versatile than making a command for every verb that might ever be used. Saves you the trouble of writing a bunch of commands, huh."
 
