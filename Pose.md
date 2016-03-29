@@ -29,15 +29,15 @@ This pose form uses two colons to separate the verb trigger command from the pos
 pose verb noun::pose
 
 Examples:
-* :go north::cartwheels off into the distance.
-* :flip switch::swishes her tail, tripping the switch.
-* :smash guitar::swings the guitar and smashes it against the lamppost.
-* :light candle::squeezes the plush dragon, which belches out a quick flame to light the tall red candle.
-* :search here::looks around for something out of place.
-* :search Rulan::ruffles through Rulan's fur.
-* :wear hat::puts on his favorite hat.
-* :hide watch::tucks his pocket watch into his pocket.
-* :sing::sings a haunting melody in a high timbre.
+    :go north::cartwheels off into the distance.
+    :flip switch::swishes her tail, tripping the switch.
+    :smash guitar::swings the guitar and smashes it against the lamppost.
+    :light candle::squeezes the plush dragon, which belches out a quick flame to light the tall red candle.
+    :search here::looks around for something out of place.
+    :search Rulan::ruffles through Rulan's fur.
+    :wear hat::puts on his favorite hat.
+    :hide watch::tucks his pocket watch into his pocket.
+    :sing::sings a haunting melody in a high timbre.
 
 (When there is no noun supplied, the noun is understood to be your character.)
 
