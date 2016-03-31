@@ -1,64 +1,70 @@
 ## Basic posing
-* pose <pose text>
-* pose's <pose text>
+A pose describes an action or narration. The pose text will automatically begin with the character's name or a.k.a.
 
-    Example:
-      pose is standing by the wall, smiling.
-       -> Those in the room will see:
-      Tom is standing by the wall, smiling.
+>pose \<pose text\>
 
-      pose's collar is turned up.
-       -> Those in the room will see:
-      Tom's collar is turned up.
+Alternative aliases of this command are **:**, **;**, and **emote**.
 
-    Describe an action being taken. The pose text will
-    automatically begin with the character's name or a.k.a.
+_Example:_
+`pose is standing by the wall, smiling.`
+       Those in the room will see:
+      `Tom is standing by the wall, smiling.`
 
-    Alternative aliases of this command are ":", ";", and "emote".
+In some cases, the pose should be flush with the posed name, as 's,
+for which the pose will have no separate between the name and the emote
+when the leading character is one of these: **' ’ - , ; : . ? ! …**
 
-        In some cases, the pose should be flush with the posed name, as 's,
-        for which the pose will have no separate between the name and the emote
-        when the leading character is one of these: ' ’ , ; : . ? ! …
+`pose's collar is turned up.` Those in the room will see: `Tom's collar is turned up.`
+
+`pose’s using the unicode fancy apostrophe!` Those in the room will see: `Tom’s using the unicode fancy apostrophe!`
+
+`pose -werewolf howls at the full moon.` Those in the room will see: `Tom-werewolf howls at the full moon.`
+
+`pose , full, declined dessert.` Those in the room will see: `Tom, full, declined dessert.`
+
+`pose ; the chosen one.` Those in the room will see: `Tom; the chosen one.`
+
+`pose .` Those in the room will see: `Tom.`
+
+`pose ?` Those in the room will see: `Tom?`
+
+`pose !` Those in the room will see: `Tom!`
+
+`pose … is not sure.` Those in the room will see: `Tom… is not sure.`
 
 ## Power posing
 This form allows two things in one command by sending an interaction attempt and posing to others that you are doing so.
-It poses AND triggers the ATTEMPT at the action. A success or fail message will follow.
+It poses _then_ triggers the _attempt_ at the action. A success or fail pose will follow.
 
-This pose form uses two colons to separate the verb trigger command from the pose, so be careful when trying to do a normal pose with :: in it.
+This pose uses two colons to separate the verb trigger command from the pose, so be careful when trying to do a normal pose with :: in it. The general form is:
 
-pose verb noun::pose
+_pose \<verb\>::\<pose\>_
+
+_pose \<verb\> \<noun\>::\<pose\>_
 
 Examples:
 
-        :go north::cartwheels off into the distance.
-        :flip switch::swishes her tail, tripping the switch.
-        :smash guitar::swings the guitar and smashes it against the lamppost.
-        :light candle::squeezes the plush dragon, which belches out a quick flame to light the tall red candle.
-        :search here::looks around for something out of place.
-        :search Rulan::ruffles through Rulan's fur.
-        :wear hat::puts on his favorite hat.
-        :hide watch::tucks his pocket watch into his pocket.
-        :sing::sings a haunting melody in a high timbre.
+`pose go north::cartwheels off into the distance.`
 
-(When there is no noun supplied, the noun is understood to be your character.)
+`pose flip switch::swishes her tail, tripping the switch.`
+
+`pose smash guitar::swings the guitar and smashes it against the lamppost.`
+
+`pose light candle::squeezes the plush dragon, which belches out a quick flame to light the tall red candle.`
+
+`pose search here::looks around for something out of place.`
+
+`pose search Rulan::ruffles through Rulan's fur.`
+
+`pose wear hat::puts on his favorite hat.`
+
+`pose hide watch::tucks his pocket watch into his pocket.`
+
+`pose sing::sings a haunting melody in a high timbre.`
+
+(When there is no _noun_ supplied before the **::**, the _noun_ is understood to be your character.)
 
  Any verb, any noun - which makes power posing much more versatile than making a command for every verb that might ever be used. Saves you the trouble of writing a bunch of commands, huh."
-
-### @verb: Setting object responses
-
-Ahead of time, the owner of the object or anyone who controls it can set verb responses on an object with @verb, or check to see what its response is:
-
-@verb object (lists verbs that have a message set on the object)
-@verb object/verb (lists the message for a specific verb set on the object)
-@verb object/verb=object's posed response to being verbed. (sets the posed response on the object when it is verbed.)
-
-Examples:
-* @verb guitar/smash=smashes into a thousand and two splinters.
-* @verb candle/light='s flickering flame adds a soft wavering light to the room.
-* @verb here/search=is searched and a secret door in the brick wall to the north is revealed!
-* @verb me/search='s fur reveals nothing, but now it's mussed.
-
-The verb and noun tell the parser what we want to do, and the pose tells others how we did it.
 
 ### Special verbs
 
@@ -74,15 +80,38 @@ Power posing yourself examining an will display the object's list of verb respon
 
 When an inventory item is worn, (worn) will be appended to its name in your inventory list.
 
-        :wear hat::puts on his favorite hat.
-        :remove hat::reverently removes his favorite hat.
+`pose wear hat::puts on his favorite hat.`
+
+`pose remove hat::reverently removes his favorite hat.`
 
 ##### hide/show 
 
 When an inventory item is hidden, (hidden) will be appended to its name in your inventory list. Others will not see hidden items listed as being carried by you when they look at you.
 
-        :hide watch::tucks his pocket watch into his pocket.
-        :show watch::pulls his pocket watch from his striped vest pocket.
+`pose hide watch::tucks his pocket watch into his pocket.`
+
+`pose show watch::pulls his pocket watch from his striped vest pocket.`
+
+### @verb: Setting object responses
+
+Ahead of time, the owner of the object or anyone who controls it can set verb responses on an object with @verb, or check to see what its response is:
+
+**@verb _object_** (lists verbs that have a message set on the object)
+
+**@verb _object_/_verb_** (lists the message for a specific verb set on the object if you control the object.)
+
+**@verb _object_/_verb_=object's posed response to being verbed.** (If you control the object, sets the posed response on the object when it is verbed.)
+
+Examples:
+`@verb guitar/smash=smashes into a thousand and two splinters.`
+
+`@verb candle/light='s flickering flame adds a soft wavering light to the room.`
+
+`@verb here/search=is searched and a secret door in the brick wall to the north is revealed!`
+
+`@verb me/search='s fur reveals nothing, but now it's mussed.`
+
+The _verb_ tell the world what we want to do to the _noun_, and the _pose_ tells others how we did it.
 
 #### Endless verbs
 
