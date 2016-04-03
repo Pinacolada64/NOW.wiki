@@ -10,6 +10,7 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Provide [[commands]] that users are familiar with.
 * Provides a familiarity for folks that are not ready to dive in to it via a portal to [["The Past"]]. 
 * As rooms are maintained and updated they are promoted to the NOW, if desired.
+* Primarily a [[Resource Based Economy]] with a monetary "helper" system.
 
 ***
 
@@ -18,7 +19,8 @@ Development Items Go Here - but basically [Evennia](https://github.com/evennia/e
 
 
 1. Identify ["Major Hangouts"](https://docs.google.com/spreadsheets/d/161L-MJJ1udDKQFDP9vPgh1jsPtQBVJGPDe-piZHDvsE/pubhtml) of Furry MUCK for a basic infrastructure for The Past. 
-1. Development will occur on Tria's laptop and via git from contributors then promoted to LazyLion's VM by Amber after testing.  At this time individuals will be invited to join as needed or desired.
+1. Development will occur on Tria's or Amber's laptop and via git from contributors then promoted to LazyLion's VM by Amber after testing.  At this time individuals will be invited to join as needed or desired.
+1. Most discussions will occur on the production on the Dev channel.  Eventually dev channel will be logged in order to keep aware of ideas brainstormed or being worked on.
 
 ***
 
