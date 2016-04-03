@@ -3,6 +3,7 @@
 # Command Standards
 
 Since Evennia commands are MUX-inspired, we decided to extend their scheme in existing commands such as SAY, WHO, etc.  using switches to the commands that are either a full name single letter. Other commands may be aliases for familiarity and easy of use - e.g. WHO /Species may be aliased as WS.  Fundamentally, most command extensions will be made to existing commands to allow using them in a different way.
+
 In addition Evennia using three different user-level commands, i.e. Wizards, Players and Character.  Customization will consider using a symbol preceding indicating the general user level of a command.  Player commands start with @..., wizards start with ! or $ or & as determined on a later date and all others with no letter preceding, of course alias by their nature could be any of these but will be noted as capitalized commands.
  
 ## Telnet / On-World
