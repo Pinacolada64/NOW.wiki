@@ -1,2 +1,2 @@
 ---
-[[Home]] | [[Flags]]
+[[Home]] | [[Say]] | [[Flags]]
