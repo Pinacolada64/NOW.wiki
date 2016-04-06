@@ -1,2 +1,2 @@
 ---
-[[Home]] | [[Say]] | [[Flags]]
+[[Home]] | [[Say]] | [[Pose]] | [[OOC]] | [[Spoof]] | [[Flags]]
