@@ -10,6 +10,6 @@ A character at rest is located in one and only one room.
 * "shape" above view footprint shape of the floor: a string SVG tag: circle, rect, poly.
 
 # tags
-* :region What geographical areas this room belongs to.
+* :[[region]] What geographical areas this room belongs to.
 
 ## Flags: See Flags/rooms
