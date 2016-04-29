@@ -39,6 +39,6 @@ An NPC only hears "Nooo!", so you can liven your character's interaction with NP
 For one-time verbs, use `say/verb stammers=G-g-g-ghosts?!` which speaks `Ms. Pacman stammers, "G-g-g-ghosts?!"`
 
 ## More features!
-The current feature list is intended to be a foundation for expressive speech in a consistent and simple format.
+Phase 1 of Say command is complete. The current feature list above is phase 2 - in progress, and is intended to be a foundation for expressive speech in a consistent and simple format.
 
-Additional features might be added, such as splits, filters, queries, mumble, and lingo.  Other features old and new will be considered later in development, so feel free to suggest ideas that you think might actually be used.
+Additional features for phase 3 development might be added, such as splits, filters, queries, mumble, and lingo.  Other features old and new will be considered later in development, so feel free to suggest ideas that you think might actually be used.
