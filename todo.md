@@ -1,3 +1,5 @@
+Development "To Do" list and status:
+
 ## Web
 Initially, web is for OOC actions and viewing status, but can expand to OOC building.
 
@@ -30,3 +32,32 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 ### Pose
 * Adjust posing to incorporate object interactions.
 * Even the **try** command will pose the attempt.
+
+
+***
+Tasks:
+* On movement from None: fades into view.
+
+On movement to None: fades away into nothingness.
+
+* Tutorial items in non-tutorial rooms cause errors.
+
+* edit the "locks" table in @chan/list to something more understandable to the average person.
+Fix the "locks" table to something more understandable to everyday folks
+
+* Message seen by people on the path when others pass by quickly:  caller.location.msg_contents("%s moves by you on the way to %s." % (caller.name, destination.name), exclude=caller)
+
+* Rework !channel command - needs updating to work with wclient branch.  Temporarily lowered permissions to use !channel (Prevent error message)
+
+* annotation function in inlinefuncs.py
+
+* Add a generic verb/message response, add a basic sit verb, and add a basic eat verb - also clean up the power posing command.  Go verb: Go <exit>
+* More verbs and generic verb/message. Include sit, stand, eat, and drink.
+
+* Tria: Project Groups: Designer, Player, Administrator
+
+Project Sub-Groups: Games, Combat, Survival, RP
+
+* Pose code cleanup and creation of modules or modularization.
+
+* "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.
