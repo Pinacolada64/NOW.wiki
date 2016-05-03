@@ -11,6 +11,9 @@ In addition Evennia using three different user-level commands, i.e. Wizards, Pla
 
 Admin may begin with $ or & as determined on a later date and IC commands should have non-letter preceding.
 Of course, players may make their own alias, and server command aliases by their nature could be any of these but will be noted as capitalized commands even though they can be entered in lower case.
+
+* Character command - **TRY**  This is the heart of being able to try and do things in NOW.  There are also means to add flourish.
+* Understand the importance of **alias** so you cane make commands the way you want them.
  
 ## Telnet / On-World
 * WS - Who Species  (combine WS and WA in a "finder" (see WA below) and make one option for inside room (low power) and the other for realm/world/universe-wide ?) [WHO /Species aka WHO /S]
