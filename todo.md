@@ -24,6 +24,7 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 
 ### Generic world messages
 * **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
+* On movement from None: **fades into view.**  On movement to None: **fades from view.**
 
 ### Look
 * Look links to characters, objects, and exits in the room.
@@ -36,18 +37,15 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 
 ***
 Tasks:
-* On movement from None: fades into view.
 
-On movement to None: fades away into nothingness.
-
-* Tutorial items in non-tutorial rooms cause errors.
+* Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items.
 
 * edit the "locks" table in @chan/list to something more understandable to the average person.
-Fix the "locks" table to something more understandable to everyday folks
+Fix the "locks" table to something more understandable to everyday folks - Rulan?
 
 * Message seen by people on the path when others pass by quickly:  caller.location.msg_contents("%s moves by you on the way to %s." % (caller.name, destination.name), exclude=caller)
 
-* Rework !channel command - needs updating to work with wclient branch.  Temporarily lowered permissions to use !channel (Prevent error message)
+* Rework !channel command - needs updating to work with wclient branch.  Temporarily lowered permissions to use !channel (Prevent error message)  - Tria?
 
 * annotation function in inlinefuncs.py
 
@@ -60,4 +58,4 @@ Project Sub-Groups: Games, Combat, Survival, RP
 
 * Pose code cleanup and creation of modules or modularization.
 
-* "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.
+* "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.  Stores  *last_location* and *last_room* to be used for return.
