@@ -4,9 +4,15 @@ Development "To Do" list and status:
 Initially, web is for OOC actions and viewing status, but can expand to OOC building.
 
 * "who" list (Characters, not players) on web page.
+* web client - EvTable function - use <table> HTML instead of ASCII PrettyTable function? (Rulan) 
 
 ## In-game
 Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to operate characters to interact with each other and their surroundings.
+
+### Tutorial world cleanup
+* Fixing weapon classes (specifics?)
+* Changing color scheme to match NOW
+* Implement an "attack" command to kill mobs/other players
 
 ### Pose
 * More verbs and generic verb/message. Include sit, stand, eat, and drink.
