@@ -48,12 +48,10 @@ Project Sub-Groups: Games, Combat, Survival, RP
 
 * Pose code cleanup and creation of modules or modularization.
 
-* "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.  Stores  *last_location* and *last_room* to be used for return.
-
 # Done
 
 * "who" list (Shows players, not characters) on web page.
-
+* "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.  Stores  *last_location* and *last_room* to be used for return.
 ### Generic world messages
 * **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
 * On movement from None: **fades into view.**  On movement to None: **fades from view.**
