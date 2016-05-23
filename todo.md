@@ -3,7 +3,6 @@ Development "To Do" list and status:
 ## Web
 Initially, web is for OOC actions and viewing status, but can expand to OOC building.
 
-* "who" list (Characters, not players) on web page.
 * web client - EvTable function - use <table> HTML instead of ASCII PrettyTable function? (Rulan) 
 
 ## In-game
@@ -27,6 +26,8 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 
 ***
 # Done
+
+* "who" list (Shows players, not characters) on web page.
 
 ### Generic world messages
 * **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
