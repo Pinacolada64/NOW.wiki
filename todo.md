@@ -25,23 +25,6 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 * **awakens./sleeps.** character messages - add more detail with status information for all present.
 
 ***
-# Done
-
-* "who" list (Shows players, not characters) on web page.
-
-### Generic world messages
-* **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
-* On movement from None: **fades into view.**  On movement to None: **fades from view.**
-
-### Look
-* Look links to characters, objects, and exits in the room.
-* Go links in exits when looking at exits.
-
-### Pose
-* Adjust posing to incorporate object interactions.
-* Even the **try** command will pose the attempt.
-
-
 ***
 Tasks:
 
@@ -66,3 +49,19 @@ Project Sub-Groups: Games, Combat, Survival, RP
 * Pose code cleanup and creation of modules or modularization.
 
 * "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.  Stores  *last_location* and *last_room* to be used for return.
+
+# Done
+
+* "who" list (Shows players, not characters) on web page.
+
+### Generic world messages
+* **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
+* On movement from None: **fades into view.**  On movement to None: **fades from view.**
+
+### Look
+* Look links to characters, objects, and exits in the room.
+* Go links in exits when looking at exits.
+
+### Pose
+* Adjust posing to incorporate object interactions.
+* Even the **try** command will pose the attempt.
