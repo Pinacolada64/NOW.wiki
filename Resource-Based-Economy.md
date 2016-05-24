@@ -9,6 +9,10 @@ As a survival priority, food and water will be the primary resources for a new p
 1. Capturing rain water
 1. Visiting an establishment with Resources
 
-### Food
+### Food (Diet)
 1. Farming available resources
 1. Visiting an establishment with Resources
+
+### Communication (Yen)
+1. Using different commands available to communicate, ex. mail, channels, rp
+1. Solving a communication issue
