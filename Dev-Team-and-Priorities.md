@@ -1,5 +1,7 @@
 ### This is a placeholder for identifying which areas folks are working on and what they want to do.
 
+Amber wants to do so many things! Currently working on [[todo]] list.
+
 # Coding
 This sections refers to the development and continued programming of NOW
 * Lock functions and lock management tools: Preventing use of commands/actions to only specific context with specific locations and objects.  Lock functions are important in enforcing the need and use of resources - bottled air for underwater breathing, drinking only from water sources, mailing letters only from your home mailbox or a post office, only battling where permitted, only allowing mobs to wander and roam where allowed (wilderness areas), etc. Builders require lock functions to make these locks to create the setting they intended in their areas.
