@@ -8,10 +8,13 @@ Initially, web is for OOC actions and viewing status, but can expand to OOC buil
 ## In-game
 Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to operate characters to interact with each other and their surroundings.
 
-## Tutorial world cleanup
-* Fixing weapon classes (specifics?)
-* Changing color scheme to match NOW
-* Implement an "attack" command to kill mobs/other players
+### Tutorial world cleanup: Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items:
+
+* Fixing weapon classes (They become a tool class)
+
+* Changing color scheme to match NOW (the tutorial class rooms become standard class to inherit standard color scheme.)
+
+* Implement an "attack" command to kill mobs/other players.  (Battle system being tested. Battles/attacking/aggressive mobs only allowed in specific tagged rooms or wilderness areas.)
 
 ### Pose
 * More verbs and generic verb/message. Include sit, stand, eat, and drink.
@@ -24,11 +27,7 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 ### Generic world messages
 * **awakens./sleeps.** character messages - add more detail with status information for all present.
 
-***
-***
-Tasks:
-
-* Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items.
+### Tasks:
 
 * edit the "locks" table in @chan/list to something more understandable to the average person.
 Fix the "locks" table to something more understandable to everyday folks - Rulan?
@@ -39,7 +38,7 @@ Fix the "locks" table to something more understandable to everyday folks - Rulan
 
 * annotation function in inlinefuncs.py
 
-* Add a generic verb/message response, add a basic sit verb, and add a basic eat verb - also clean up the power posing command.  Go verb: Go <exit>
+* Add a generic verb/message response, inline functions, also clean up the power posing command.  Go verb: Go <exit>
 * More verbs and generic verb/message. Include sit, stand, eat, and drink.
 
 * Tria: Project Groups: Designer, Player, Administrator
@@ -47,6 +46,8 @@ Fix the "locks" table to something more understandable to everyday folks - Rulan
 Project Sub-Groups: Games, Combat, Survival, RP
 
 * Pose code cleanup and creation of modules or modularization.
+
+***
 
 # Done
 
@@ -63,3 +64,4 @@ Project Sub-Groups: Games, Combat, Survival, RP
 ### Pose
 * Adjust posing to incorporate object interactions.
 * Even the **try** command will pose the attempt.
+* add a basic sit verb, and add a basic eat verb
