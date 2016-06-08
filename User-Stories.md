@@ -1,5 +1,20 @@
 This is the area to tell different examples of Character Stories to help guide the development of NOW.  This helps give an idea of what your expected experience might be like and we'll do our best to develop it.  Feel free to add your story to the wiki page.
 
+# Builder
+
+## Easy Reordering
+
+As a builder I'd like to reorder the exits easily without having to recreate them.
+<HR>
+
+# Player
+
+## Isn't There is an Easier Way?
+
+As an everyday player it would be nice if I can use some sort of line editor instead of the default _desc ..._ from telnet / clients?
+
+<HR>
+
 # Character
 
 ## What Happened When I Entered NOW...
