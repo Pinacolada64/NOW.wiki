@@ -13,6 +13,10 @@ Feel free to add your story in an existing or new category role to this wiki pag
 ### Easy Reordering
 
 As a builder I'd like to reorder the exits easily without having to recreate them.
+
+_Response_:  Exits re-order themselves dynamically according to a global sorting order. Each character may see different exits based on what exits are visible to the character based on the "view" lock of the exit.  As a builder, you can set the locks on exits and add/del simple exits that are unlocked for everyone.
+
+The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when this feature leaves the planning stages and enters the implementing stage.  More user feedback is needed for this feature to develop.
 <HR>
 
 ## Player
@@ -21,6 +25,7 @@ As a builder I'd like to reorder the exits easily without having to recreate the
 
 As an everyday player it would be nice if I can use some sort of line editor instead of the default _desc ..._ from telnet / clients?
 
+_Response_: Use of an inline editor requires the player learn more commands than simply sending the description in one single command. To access this, use the command and switch: `desc/edit` that Rulan has tested, instead of simply using `desc`.  There are no equal signs or quotes needed, however, there is a markup for colors, styles and whitespace that you should know if you want to add them.  As a builder level, there is more advanced markup that uses nested inline functions for scripting dynamic display.
 <HR>
 
 ## Character
