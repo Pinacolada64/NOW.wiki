@@ -14,9 +14,7 @@ Feel free to add your story in an existing or new category role to this wiki pag
 
 As a builder I'd like to reorder the exits easily without having to recreate them.
 
-_Response_:  Exits re-order themselves dynamically according to a global sorting order. Each character may see different exits based on what exits are visible to the character based on the "view" lock of the exit.  As a builder, you can set the locks on exits and add/del simple exits that are unlocked for everyone.
-
-The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when this feature leaves the planning stages and enters the implementing stage.  More user feedback is needed for this feature to develop.
+_Response_: A mechanism is currently in-place on all rooms for the display of exits to re-order themselves dynamically according to a global sorting order. The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when feature customization leaves the planning stages and enters the implementing stage.  Non-directional or non-standard exits are displayed after these directional exits, and their sorting order could be customized on a room by room basis. More user feedback is needed for this feature to develop.
 <HR>
 
 ## Player
@@ -25,7 +23,7 @@ The global default sorting order for exits is an ordered list: ['north', 'south'
 
 As an everyday player it would be nice if I can use some sort of line editor instead of the default _desc ..._ from telnet / clients?
 
-_Response_: Use of an inline editor requires the player learn more commands than simply sending the description in one single command. To access this, use the command and switch: `desc/edit` that Rulan has tested, instead of simply using `desc`.  There are no equal signs or quotes needed, however, there is a markup for colors, styles and whitespace that you should know if you want to add them.  As a builder level, there is more advanced markup that uses nested inline functions for scripting dynamic display.
+_Response_: Use of an inline editor requires the player learn more commands than simply sending the description in one single command. To access this, use the command and switch: `desc/edit` that Rulan has tested, instead of simply using `desc`.  Be careful not to enter `desc /edit` which will immediately set your description to the text: `/edit`, erasing any current description. There are no equal signs or quotes needed, however, there is a markup for colors, styles and whitespace that you should know if you want to add them.  As a builder level, there is more advanced markup that uses nested inline functions for scripting dynamic display.
 <HR>
 
 ## Character
@@ -41,3 +39,5 @@ At half-way through the vial I stopped, it's as if I had a full course meal as w
 I decided what my answer was, and slowly the fog began to disappear and my body began to lift.  The fog dissolved... well sort of, but I could feel vitality seem to return my body could finally could fully control my self and I felt a bit of energy surge at the moment.  I stood up and looked around, no mirrors, just clouds and voices but I felt I was now in my own body.
 
 Nonetheless, the vial still appeared half-full, as if to remind me if I made a mistake I still had one more chance to correct it.
+
+_Response_: Use of a potion to set the species is functional now - the potion exists and is usually found in The Grande Shoppe, but it's possible it can be summoned or delivered to you by NPC, or found waiting when you enter the entry room for NOW realm.  Much of the world interactions are going to be designed to be done by using objects, not commands, while commands will still be the mainstay of the Past realm.  Play by pose enables you to trigger command-like responses from the world and objects within it while expressing your story narrative with your own poses instead of relying on default or pre-made response messages.  These features are still in the planning stages and are slowly being implemented.  To isolate you from the changes taking place in the NOW sections, it is recommended that until development is complete, you use the command-based action paradigm in a safe area of the Past.
