@@ -11,7 +11,7 @@ This sections refers to the development and continued programming of NOW
 * Channel Management: Wizards manage channels.  Public radio bands might be a resource for basic players, however. (Design to Implementation phase)
 
 # Internet Experience
-This section refers to the web based interface / html / php side of NOW
+This section refers to the web based interface / html / css / javascript side of NOW
 * Web Site Beautification - Currently no work being done. (Requirements to Design phase)
 * Object / Room Editor - Currently minimal work being done. (Design to Implementation phase)
 * Character Generator - Currently no work being done. (Requirements to Design phase)
