@@ -19,6 +19,10 @@ As a builder I'd like to reorder the exits easily without having to recreate the
 _Response_: A mechanism is currently in-place on all rooms for the display of exits to re-order themselves dynamically according to a global sorting order. The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when feature customization leaves the planning stages and enters the implementing stage.  Non-directional or non-standard exits are displayed after these directional exits, and their sorting order could be customized on a room by room basis. More user feedback is needed for this feature to develop.
 <HR>
 
+###
+
+Now that the simple exits are created can the @dig and @tun be updated to use simple exits as the default instead of "passage" objects, or perhaps in a switch.  Optionally a command to convert exits to simple exits that would also provide a solution. 
+
 ## Player
 
 ### Isn't There is an Easier Way?
