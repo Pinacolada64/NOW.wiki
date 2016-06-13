@@ -12,16 +12,20 @@ Feel free to add your story in an existing or new category role to this wiki pag
 
 ### Easy Reordering
 
-As a builder I'd like to reorder the exits easily without having to recreate them.
+I'd like to reorder the exits easily without having to recreate them.
 
 ![Implementation](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/3.Implementation.png)
 
-_Response_: A mechanism is currently in-place on all rooms for the display of exits to re-order themselves dynamically according to a global sorting order. The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when feature customization leaves the planning stages and enters the implementing stage.  Non-directional or non-standard exits are displayed after these directional exits, and their sorting order could be customized on a room by room basis. More user feedback is needed for this feature to develop.
+_Response_: A mechanism is currently in-place on all rooms for the display of exits to re-order themselves dynamically according to a global sorting order. The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when feature customization leaves the planning stages and enters the implementing stage.  Non-directional or non-standard exits are displayed after these directional exits, and their sorting order could be customized on a room by room basis. More user feedback is needed for this feature to develop - i.e. "How (what employed mechanism)  would you re-order exits?" and what is the priority?
 <HR>
 
-###
+### Better tools for creating simple exits
 
-Now that the simple exits are created can the @dig and @tun be updated to use simple exits as the default instead of "passage" objects, or perhaps in a switch.  Optionally a command to convert exits to simple exits that would also provide a solution. 
+I would make productive use of commands like @dig and @tun that create simple exits as the default instead of "exit" objects, or perhaps combine the commands, but allow the choice by a command switch.  Optionally a command to convert exits to simple exits that would also provide a solution. 
+
+![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/2.Design.png)
+
+_Response_: Both @dig and @tun are **default commands**. The moment work begins on altering or removing them, they will not be available in a fully-functional form for awhile.  @dig primarily creates rooms, so not having the @dig command will halt room-making unless the web interface is used.  @tun is very much like the <direction>/add, so it makes sense to add the functionality of opposite directions automatically being created back from the destination room with a variation of the /add switch.  Converting exit objects to attributes can not be done intrinsically per se, and it is probably best to address that functionality later, since exit conversion is not a building priority currently - the database has less than twice the number of exits as it does rooms, which is well below what it normally would with only using the one-way exit paradigm. Extrinsically, exit objects can be re-tasked, so please do not @destroy them currently until after the verification phase of this feature.   The best way to approach this task is to break it into smaller ones, beginning with <direction>/tun <destination> or <direction>/tunnel <destination>.  Perhaps a /go switch will create the simple exit(s) and move the builder to the destination room. In the design phase, we need to explore use cases - how will the feature be used, and then enter implement phase with the agreed upon design based on builder requirements.
 
 ## Player
 
