@@ -25,7 +25,23 @@ I would make productive use of commands like @dig and @tun that create simple ex
 
 ![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/2.Design.png)
 
-_Response_: Both @dig and @tun are **default commands**. The moment work begins on altering or removing them, they will not be available in a fully-functional form for awhile.  @dig primarily creates rooms, so not having the @dig command will halt room-making unless the web interface is used.  @tun is very much like the <direction>/add, so it makes sense to add the functionality of opposite directions automatically being created back from the destination room with a variation of the /add switch.  Converting exit objects to attributes can not be done intrinsically per se, and it is probably best to address that functionality later, since exit conversion is not a building priority currently - the database has less than twice the number of exits as it does rooms, which is well below what it normally would with only using the one-way exit paradigm. Extrinsically, exit objects can be re-tasked, so please do not @destroy them currently until after the verification phase of this feature.   The best way to approach this task is to break it into smaller ones, beginning with <direction>/tun <destination> or <direction>/tunnel <destination>.  Perhaps a /go switch will create the simple exit(s) and move the builder to the destination room. In the design phase, we need to explore use cases - how will the feature be used, and then enter implement phase with the agreed upon design based on builder requirements.
+_Response_: Both @dig and @tun are **default commands**. The moment work begins on altering or removing them, they will not be available in a fully-functional form for awhile.  @dig primarily creates rooms, so not having the @dig command will halt room-making unless the web interface is used.  @tun is very much like the <direction>/add, so it makes sense to add the functionality of opposite directions automatically being created back from the destination room with a variation of the /add switch.
+
+Converting exit objects to attributes can not be done intrinsically per se, and it is probably best to address that functionality later, since exit conversion is not a building priority currently - the database has less than twice the number of exits as it does rooms, which is well below what it normally would with only using the one-way exit paradigm. Extrinsically, exit objects can be re-tasked, so please do not @destroy them currently until after the verification phase of this feature.
+
+The best way to approach this task is to break it into smaller ones, beginning with <direction>/tun <destination> or <direction>/tunnel <destination>.  Perhaps a /go switch will create the simple exit(s) and move the builder to the destination room. In the design phase, we need to explore use cases - how will the feature be used, and then enter implement phase with the agreed upon design based on builder requirements.
+
+_Propose_:
+`<direction>/add/del/tun/new/go` where switches do the following:
+* **add** currently adds a simple exit going to the destination room.
+* **del** currently removes a simple exit going to the destination room. It can be augmented to also remove the return exit from the destination room, if any. "del" would "collapse the tunnel" if the "tun" or "tunnel" switch was also given.
+* **tun** or **tunnel** creates an exit back in opposite direction in the destination room.
+* **new** creates a new destination room.
+* **go** moves the builder to the destination room.
+
+_If this is suitable design, then this will immediately move into the implementation phase._
+
+Additional consideration should be given to up/down/in/out as additional simple exit directions.
 
 ## Player
 
