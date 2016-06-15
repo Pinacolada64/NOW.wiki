@@ -43,8 +43,11 @@ _If this is suitable design, then this will immediately move into the implementa
 
 Additional consideration should be given to up/down/in/out as additional simple exit directions.
 
-_Follow-through_: _The idea shows promise but until there are more suitable and willing testers to help out and fulfill test cases - significant revision of and/or removal of "base @ default commands" should be minimized to a needed or for the sake of stability basis.  These older commands while primitive already have help provided and instructions on how to properly use.  There are other more interesting things to be done already requested to engage the user and player's experience that deserve more time and would encourage a more involved player base_
+_Follow-through_: _The idea shows promise but until there are more suitable and willing testers to help out and fulfill test cases - significant revision of and/or removal of "base @ default commands" should be minimized to a needed or for the sake of stability basis.  These older commands, while primitive, already have help provided and instructions on how to properly use.  There are other more interesting things to be done already requested to engage the user and player's experience that deserve more time and would encourage a more involved player base_
 
+![Implementation](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/3.Implementation.png)
+
+Implementation underway - should be part of WN 24 update for verification next week.
 
 ## Player
 
