@@ -2,7 +2,9 @@
 
 Since Evennia commands are MUX-inspired, we decided to extend their scheme in existing commands such as SAY, WHO, etc.  using switches to the commands that are either a full name single letter. Other commands may be aliases for familiarity and easy of use - e.g. WHO /Species may be aliased as WS.  Fundamentally, most command extensions will be made to existing commands to allow using them in a different way.
 
-In addition Evennia using three different user-level commands, i.e. Wizards, Players and Character.  Customization will consider using a symbol preceding indicating the general user level of a command.  
+> In addition Evennia using three different user-level commands, i.e. Wizards, Players and Character.  Customization will consider using a symbol preceding indicating the general user level of a command.
+
+**Note**: At first consideration, I was for naming commands dependent on user level, function, and permission hierarchy, but commands self-classify in help categories already, and are not even visible if there is no permission given for the command.  Additionally, command name conflicts are handled contextually, so even that isn't an issue anymore like it is on FurryMuck.
 
 ## Command Standards
 
