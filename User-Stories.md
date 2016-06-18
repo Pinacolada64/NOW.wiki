@@ -45,9 +45,30 @@ Additional consideration should be given to up/down/in/out as additional simple 
 
 _Follow-through_: _The idea shows promise but until there are more suitable and willing testers to help out and fulfill test cases - significant revision of and/or removal of "base @ default commands" should be minimized to a needed or for the sake of stability basis.  These older commands, while primitive, already have help provided and instructions on how to properly use.  There are other more interesting things to be done already requested to engage the user and player's experience that deserve more time and would encourage a more involved player base_
 
-![Implementation](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/3.Implementation.png)
+#### Needs testing
+![Verification]
+(https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/4.Verification.png)
+Ready for testing - available on VM, but not submitted to repository yet - pending possible changes.
+>     Parent class for all simple exit-directions. 
+>     Actual exit objects superceed these in every way.
 
-Implementation underway - should be part of WN 24 update for verification next week.
+>     Simple destinations are stored on the room in its 'exits' attribute in a dictionary.
+>     All simple exits uses the same one attribute, compared to object-based exits, which
+>     create a new database object.  Simple exits use much less database space by comparison.
+
+>     Use of "ex here/exits" to view them is prefered, as the default "@set here/exits"
+>     will not show the destinations.
+
+>     <direction>/add [name] -- adds simple exit to destination in the given direction.
+>     <direction>/del        -- removes simple exit in given direction.
+>     <direction>/tun <name> -- adds simple exit from destination in opposite direction.
+>     <direction>/new [name] -- creates a new room of given name as destination.
+>     <direction>/go         -- after any above operations, move to destination.
+
+>     Switches combine in some combinations e.g. west/del/tun/go would remove the exits
+>       into and out of the room in the given direction, then take you to the destination room.
+
+>     This command never deletes rooms, but can create them in a simple fashion when needed.
 
 ## Player
 
