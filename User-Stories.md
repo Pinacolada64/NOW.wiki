@@ -48,7 +48,7 @@ _Follow-through_: _The idea shows promise but until there are more suitable and 
 #### Needs testing
 ![Verification]
 (https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/4.Verification.png)
-Ready for testing - available on VM, but not submitted to repository yet - pending possible changes.
+Ready for verification testing.
 
 `Simple destinations are stored on the room in its 'exits' attribute in a dictionary.`
 `All simple exits on the room use the same attribute, compared to object-based exits,`
