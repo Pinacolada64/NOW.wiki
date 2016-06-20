@@ -2,14 +2,17 @@
 #### Specific people:
 * Amber working on [[todo]] list and implementing [[user stories]] received - giving what users need now a priority over long-term planning.
 
-#### General positions
-* Users - to give feedback on current features and supply user stories and narrate use cases.
-* Testers - to verify implemented features work as required and designed.
-* Helpstaff - to facilitate all others, and write help topics
-* Builders - to generate build files (maps) of future build areas for prototype use.
-* Wizards - to maintain and encourage development and assist Builders, resolve object name and lock issues.
-* Immortals - to support all others above, maintain player accounts and assist with resolving world/code issues.
-* SUPERUSERS - to manage development process, resolve site and server issues, and support staff and users.
+#### in-game positions by world hierarchy: (See **access/groups** command.)  
+* Guests  -  -  - Guest service not currently implemented yet.
+* Players -  -  - give feedback on basic and introductory features and supply user stories and narrate use cases.
+* Crafters   -  - verify implemented features work as required and designed.
+* PlayerHelpers - help all others, reviewing and write help topics for newly needed and old commands.
+* Helpstaff  -  - facilitate all others, and proofread help topics.
+* Builders   -  - build rooms, areas, and regions files (maps) of future build areas for prototype use.
+* Mages   -  -  - generate build files (maps) of realms and help builders with realm entry and advanced building.
+* Wizards -  -  - maintain and encourage development and assist Builders, resolve object name and lock issues.
+* Immortals  -  - support all others above, maintain player accounts and assist with resolving world/code issues.
+* SUPERUSERS -  - manage development process, resolve site and server issues, and support staff and users.
 
 # Coding
 This sections refers to the development and continued programming of NOW
@@ -21,7 +24,7 @@ This sections refers to the development and continued programming of NOW
 
 ![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
 
-* Channel Management: Wizards manage channels.  Public radio bands might be a resource for basic players, however. (Design to Implementation phase)
+* Channel Management: Wizards manage channels.  Public radio bands might be a resource for basic players, however. (Design to Implementation phase) (Channels are currently a problem on the VM due to file handle usage restrictions there.)
 
 ![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/2.Design.png)
 
