@@ -4,14 +4,14 @@
 
 #### in-game positions by world hierarchy: (See **access/groups** command.)  
 * Guests  -  -  - Guest service not currently implemented yet.
-* Players -  -  - give feedback on basic and introductory features and supply user stories and narrate use cases.
+* Players -  -  - give feedback on basic and introductory features and supply user stories and narrate use cases. This is the default for anyone creating a new account on the server.
 * Crafters   -  - verify implemented features work as required and designed.
-* PlayerHelpers - help all others, reviewing and write help topics for newly needed and old commands.
+* PlayerHelpers - have the ability to create/edit help entries. They can help by reviewing and write help topics for newly needed and old commands. and help all others by viewing limited information on other characters.
 * Helpstaff  -  - facilitate all others, and proofread help topics.
-* Builders   -  - build rooms, areas, and regions files (maps) of future build areas for prototype use.
+* Builders   -  - build rooms, areas, and regions files (maps) of future build areas for prototype use, or update and add to existing features and locations in the game world.
 * Mages   -  -  - generate build files (maps) of realms and help builders with realm entry and advanced building.
-* Wizards -  -  - maintain and encourage development and assist Builders, resolve object name and lock issues.
-* Immortals  -  - support all others above, maintain player accounts and assist with resolving world/code issues.
+* Wizards -  -  - maintain and encourage development and assist Builders, resolve object name and lock issues. Wizards are also able to kick players when necessary.
+* Immortals  -  - support all others above, maintain player accounts and assist with resolving world/code issues. Ummortals are to restart/shutdown the server as well as changing the permission levels.
 * SUPERUSERS -  - manage development process, resolve site and server issues, and support staff and users.
 
 # Coding
