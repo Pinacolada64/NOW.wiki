@@ -11,6 +11,15 @@ A character at rest is located in one and only one room.
 * "shape" above view footprint shape of the floor: a string SVG tag: circle, rect, poly.
 
 # tags
-* :[[region]] What geographical areas this room belongs to.
+
+## zones
+Zones are geographical tags that subdivide the world into realms, regions, areas, and zones for builders.
+
+A new command to set zones will be added next week:
+
+* **realm** - entered by way of a RealmEntry type room. Existing examples of realms are **Past**, **NOW**, or **Narnia**.
+* **region** - subdivides a realm into regions that may have similar climate or theme. An example is **Past**'s **central** region.
+* **area** - subdivides a region into areas. An example is **central**'s streets, like **shine**
+* **zone** - subdivides an area into zones. An example is **shine**'s zone, **FAAFC** building.
 
 ## Flags: See Flags/rooms
