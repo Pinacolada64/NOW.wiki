@@ -15,7 +15,14 @@ Feel free to add your story in an existing or new category role to this wiki pag
 
 A command should get parsed before it initially runs to see if there are any errors with how the command and/or it parameters are being used.  This is in order to provide better detail to the user of what they need to do to actually get it right.  Currently if there is an error or command doesn't function properly it will provide either a Python error, or no message at all.  Neither of these are particularly helpful, the latter is worse because there is no indicator of success or failure and what did succeed.
 
-_Response_:  Of course the statement "_Currently if there is an error or command doesn't function properly it will provide either a Python error, or no message at all._" is certainly _not true_ in all cases, and you are referring to _specific cases_ that were not written into the **requirement** stage, or not planned in the **design** stage, and not **implemented**.  This specific story is about the **verification** of a specific **implementation**, and should really be a response to the specific user story. Roll down to the specific topic of issue: [Better tools for creating simple exits](https://github.com/Pinacolada64/NOW/wiki/User-Stories#needs-testing) and add a response there for specific feedback on its _implementation_.
+### Response
+
+Of course the statement "_Currently if there is an error or command doesn't function properly it will provide either a Python error, or no message at all._" is certainly _not true_ in all cases, and you are referring to _specific cases_ that were not written into the **requirement** stage, or not planned in the **design** stage, and not **implemented**.  This specific story is about the **verification** of a specific **implementation**, and should really be a response to the specific user story. Roll down to the specific topic of issue: [Better tools for creating simple exits](https://github.com/Pinacolada64/NOW/wiki/User-Stories#needs-testing) and add a response there for specific feedback on its _implementation_.
+
+![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/2.Design.png)
+What you are asking for is a mock-up of a command be created for review. While this seems reasonable, it still requires more participation in the **requirement** and **design** stages, then the **implement** stage is looped back to the **requirement** and **design** stage until you are happy with it.  If you wait until the **verification** stage to re-issue more specifics to the user story, I will repeat the words above:
+
+>  Without a precise formulation of the requirements, prolonged nonconstructive arguments may arise when the product is to be delivered.
 
 ## Builder
 
