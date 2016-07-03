@@ -15,6 +15,7 @@ Feel free to add your story in an existing or new category role to this wiki pag
 
 A command should get parsed before it initially runs to see if there are any errors with how the command and/or it parameters are being used.  This is in order to provide better detail to the user of what they need to do to actually get it right.  Currently if there is an error or command doesn't function properly it will provide either a Python error, or no message at all.  Neither of these are particularly helpful, the latter is worse because there is no indicator of success or failure and what did succeed.
 
+_Response_:  Of course the statement "_Currently if there is an error or command doesn't function properly it will provide either a Python error, or no message at all._" is certainly _not true_ in all cases, and you are referring to _specific cases_ that were not written into the **requirement** stage, or not planned in the **design** stage, and not **implemented**.  This specific story is about the **validation** of a specific **implementation**, and should really be a response to the specific user story. Roll down to [Better tools for creating simple exits](https://github.com/Pinacolada64/NOW/wiki/User-Stories#better-tools-for-creating-simple-exits) and add a response there for specific feedback on its _implementation_.
 
 ## Builder
 
