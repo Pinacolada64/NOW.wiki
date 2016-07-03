@@ -8,6 +8,14 @@ Every user story must at some point have one or more acceptance tests, allowing 
 
 Feel free to add your story in an existing or new category role to this wiki page using the format similar to the ones below. Try to use an applicable [user story format](https://en.wikipedia.org/wiki/User_story#Format) to begin an informal and iterative version of [this process](https://upload.wikimedia.org/wikipedia/commons/e/e2/Waterfall_model.svg).
 
+
+## General
+
+### Better Error Message Handling
+
+A command should get parsed before it initially runs to see if there are any errors with how the command and/or it parameters are being used.  This is in order to provide better detail to the user of what they need to do to actually get it right.  Currently if there is an error or command doesn't function properly it will provide either a Python error, or no message at all.  Neither of these are particularly helpful, the latter is worse because there is no indicator of success or failure and what did succeed.
+
+
 ## Builder
 
 ### Easy Reordering
