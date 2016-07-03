@@ -57,29 +57,8 @@ _Follow-through_: _The idea shows promise but until there are more suitable and 
 #### Needs testing
 ![Verification]
 (https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/4.Verification.png)
-Ready for verification testing.
+Ready for verification testing. For help, see in-game help.
 
-`Simple destinations are stored on the room in its 'exits' attribute in a dictionary.`
-`All simple exits on the room use the same attribute, compared to object-based exits,`
-`which create a new database object.  Simple exits use much less database space.`
-`Actual exit objects superceed simple exits in every way.`
-
-`<direction>/add [name] -- adds simple exit to destination in the given direction.`
-
-`<direction>/del        -- removes simple exit in given direction.`
-
-`<direction>/tun <name> -- adds simple exit from destination in opposite direction.`
-
-`<direction>/new [name] -- creates a new room of given name as destination.`
-
-`<direction>/go         -- after any above operations, move to destination.`
-
-`<direction>/show       -- shows room exit information and back exit from <direction>.`
-
-`Switches combine in some combinations e.g. west/del/tun/go would remove the exits`
-`into and out of the room in the given direction, then take you to the destination room.`
-
-`This command never deletes rooms, but can create them in a simple fashion when needed.`
 
 ## Player
 
