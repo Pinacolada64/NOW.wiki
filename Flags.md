@@ -21,16 +21,18 @@ There can be more than 5 types of objects in the NOW system, and there will be. 
 ###  On Rooms:
 1.     road       - cars can drive into here, can take taxi from here.
 1.     offroad    - Same as "road" - but unpaved, slower speed.
-1.     outside    - weather occurs here, land and ascend to/from sky
-1.     shelter    - weather observable here
+1.     outside    - Flyers may land here and ascend into sky.
+1.     weather    - weather occurs here. Weather messages are custom per room.
+1.     shelter    - weather observable here - look outside to see what the weather is.
 1.     water      - there is water here, but also air
-1.     underwater - there is water, no way to surface for air
+1.     underwater - there is water, but to surface for air, one must leave the room.
 1.     air        - flight into here
 1.     cloud      - denser air type
 1.     public     - anyone allowed here
 1.     disk       - a stepdisk room, can jump to any other stepdisk from here.
 1.     haunt      - a room that allows dark characters.
 1.     diet       - room has food available. You can not starve here.
+1.     drink      - an unlimited drinkable water source is here.
 1.     stealth    - room does not announce when someone enters or leaves.
 
 ### On Exits
