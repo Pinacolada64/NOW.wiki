@@ -13,13 +13,10 @@ Feel free to add your story in an existing or new category role to this wiki pag
 
 ### Better Error Message Handling
 
-A command should get parsed before it initially runs to see if there are any errors with how the command and/or it parameters are being used.  This is in order to provide better detail to the user of what they need to do to actually get it right.  When a command is run, if there is an error or command doesn't function properly it will provide either a Python error, or no message at all.  Neither of these are particularly helpful, the latter is worse because there is no indicator of success or failure and what did succeed. In development stage, a mock-up of the command is especially beneficial so that feedback on possible implementation strategies can be given immediately.
-
+I would like to see output from the command regarding what it is about to do next with the input I provided.
 
 ![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/2.Design.png)
-What you are asking for is a mock-up of a command be created for review. While this seems reasonable, it still requires more participation in the **requirement** and **design** stages, then the **implement** stage is looped back to the **requirement** and **design** stage until you are happy with it.  If you wait until the **verification** stage to re-issue more specifics to the user story, I will repeat the words above:
-
->  Without a precise formulation of the requirements, prolonged nonconstructive arguments may arise when the product is to be delivered.
+A command should get parsed before it initially runs to see if there are any errors with how the command and/or it parameters are being used.  This is in order to provide better detail to the user of what they need to do to actually get it right.  When a command is run, if there is an error or command doesn't function properly it will provide either a Python error, or no message at all.  Neither of these are particularly helpful, the latter is worse because there is no indicator of success or failure and what did succeed. In development stage, a mock-up of the command is especially beneficial so that feedback on possible implementation strategies can be given immediately.
 
 ## Builder
 
