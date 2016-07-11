@@ -25,40 +25,15 @@ A command should get parsed before it initially runs to see if there are any err
 I'd like to reorder the exits easily without having to recreate them.
 
 ![Implementation](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/3.Implementation.png)
+Currently, The room's display of visible exits re-order themselves dynamically according to a global sorting order. The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] "How (what employed mechanism)  would you re-order exits?" and what is the priority?
 
-_Response_: A mechanism is currently in-place on all rooms for the display of exits to re-order themselves dynamically according to a global sorting order. The global default sorting order for exits is an ordered list: ['north', 'south', 'east', 'west', 'northeast', 'northwest', 'southeast', 'southwest'] but additional sorting can be added when feature customization leaves the planning stages and enters the implementing stage.  Non-directional or non-standard exits are displayed after these directional exits, and their sorting order could be customized on a room by room basis. More user feedback is needed for this feature to develop - i.e. "How (what employed mechanism)  would you re-order exits?" and what is the priority?
-<HR>
+***
 
 ### Better tools for creating simple exits
 
 I would make productive use of commands like @dig and @tun that create simple exits as the default instead of "exit" objects, or perhaps combine the commands, but allow the choice by a command switch.  Optionally a command to convert exits to simple exits that would also provide a solution. 
 
-![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/2.Design.png)
-
-_Response_: Both @dig and @tun are **default commands**. The moment work begins on altering or removing them, they will not be available in a fully-functional form for awhile.  @dig primarily creates rooms, so not having the @dig command will halt room-making unless the web interface is used.  @tun is very much like the <direction>/add, so it makes sense to add the functionality of opposite directions automatically being created back from the destination room with a variation of the /add switch.
-
-Converting exit objects to attributes can not be done intrinsically per se, and it is probably best to address that functionality later, since exit conversion is not a building priority currently - the database has less than twice the number of exits as it does rooms, which is well below what it normally would with only using the one-way exit paradigm. Extrinsically, exit objects can be re-tasked, so please do not @destroy them currently until after the verification phase of this feature.
-
-The best way to approach this task is to break it into smaller ones, beginning with <direction>/tun <destination> or <direction>/tunnel <destination>.  Perhaps a /go switch will create the simple exit(s) and move the builder to the destination room. In the design phase, we need to explore use cases - how will the feature be used, and then enter implement phase with the agreed upon design based on builder requirements.
-
-_Propose_:
-`<direction>/add/del/tun/new/go` where switches do the following:
-* **add** currently adds a simple exit going to the destination room.
-* **del** currently removes a simple exit going to the destination room. It can be augmented to also remove the return exit from the destination room, if any. "del" would "collapse the tunnel" if the "tun" or "tunnel" switch was also given.
-* **tun** or **tunnel** creates an exit back in opposite direction in the destination room.
-* **new** creates a new destination room.
-* **go** moves the builder to the destination room.
-
-_If this is suitable design, then this will immediately move into the implementation phase._
-
-Additional consideration should be given to up/down/in/out as additional simple exit directions.
-
-_Follow-through_: _The idea shows promise but until there are more suitable and willing testers to help out and fulfill test cases - significant revision of and/or removal of "base @ default commands" should be minimized to a needed or for the sake of stability basis.  These older commands, while primitive, already have help provided and instructions on how to properly use.  There are other more interesting things to be done already requested to engage the user and player's experience that deserve more time and would encourage a more involved player base_
-
-#### Needs testing
-![Verification]
-(https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/4.Verification.png)
-Ready for verification testing. For help, see in-game help.
+![Verification](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/4.Verification.png)Ready for verification testing. For help, see in-game help.
 
 
 ## Player
@@ -67,10 +42,9 @@ Ready for verification testing. For help, see in-game help.
 
 As an everyday player it would be nice if I can use some sort of line editor instead of the default _desc ..._ from telnet / clients?
 
-![Maintenance](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/5.Maintenance.png)
+![Maintenance](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/5.Maintenance.png)Use of an inline editor requires the player learn more commands than simply sending the description in one single command. What you're asking for is _not_ an easier way, but a more powerful way.  The everyday user probably doesn't understand how to use a vi-like text editor, but to access this, use the command and switch: `desc/edit` that Rulan has tested, instead of simply using `desc`.  Be careful not to enter `desc /edit` which will immediately set your description to the text: `/edit`, erasing any current description. There are no equal signs or quotes needed, however, there is a markup for colors, styles and whitespace that you should know if you want to add them.  As a builder level, there is more advanced markup that uses nested inline functions for scripting dynamic display.
 
-_Response_: Use of an inline editor requires the player learn more commands than simply sending the description in one single command. To access this, use the command and switch: `desc/edit` that Rulan has tested, instead of simply using `desc`.  Be careful not to enter `desc /edit` which will immediately set your description to the text: `/edit`, erasing any current description. There are no equal signs or quotes needed, however, there is a markup for colors, styles and whitespace that you should know if you want to add them.  As a builder level, there is more advanced markup that uses nested inline functions for scripting dynamic display.
-<HR>
+***
 
 ## Character
 
@@ -86,6 +60,4 @@ I decided what my answer was, and slowly the fog began to disappear and my body 
 
 Nonetheless, the vial still appeared half-full, as if to remind me if I made a mistake I still had one more chance to correct it.
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
-
-_Response_: Use of a potion to set the species is functional now - the potion exists and is usually found in The Grande Shoppe, but it's possible it can be summoned or delivered to you by NPC, or found waiting when you enter the entry room for NOW realm.  Much of the world interactions are going to be designed to be done by using objects, not commands, while commands will still be the mainstay of the Past realm.  Play by pose enables you to trigger command-like responses from the world and objects within it while expressing your story narrative with your own poses instead of relying on default or pre-made response messages.  These features are still in the planning stages and are slowly being implemented.  To isolate you from the changes taking place in the NOW sections, it is recommended that until development is complete, you use the command-based action paradigm in a safe area of the Past.
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)Use of a potion to set the species is functional now - the potion exists and is usually found in The Grande Shoppe, but it's possible it can be summoned or delivered to you by NPC, or found waiting when you enter the entry room for NOW realm.  Much of the world interactions are going to be designed to be done by using objects, not commands, while commands will still be the mainstay of the Past realm.  Play by pose enables you to trigger command-like responses from the world and objects within it while expressing your story narrative with your own poses instead of relying on default or pre-made response messages.  These features are still in the planning stages and are slowly being implemented.  To isolate you from the changes taking place in the NOW sections, it is recommended that until development is complete, you use the command-based action paradigm in a safe area of the Past.
