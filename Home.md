@@ -1,4 +1,5 @@
-# Welcome to the NOW Wiki!
+![Pangolin in motion](https://github.com/Pinacolada64/NOW/blob/master/web/static/website/images/NOW-icon.png)
+# Welcome to the NOW Wiki!!
 
 NOW stands for "Novel Online World" and is the prototype for future text based worlds.  The framework uses [Evennia](https://github.com/evennia/evennia) as the server. It will allow for a world that is in some ways simpler than FurryMUCK, meaning you can sit in one channel and chat [OOC](#)ly as a [player](#), yet allow you to pursue your own story ICly with one or more [characters](#). Your story might be very MUD-like - your character versus mobs, puzzles, and environment… or MUSH-like, with RP or scenes with characters.  Enjoy, but do not get lost or stuck in depth by letting the player decide what activities are to be pursued.  This was chosen due to its current development and usage of a more common object oriented languages that has a fairly active community. Why? Because FurryMUCK's development has halted - for all practical purposes.  See [[Museum Analogy]]
 
