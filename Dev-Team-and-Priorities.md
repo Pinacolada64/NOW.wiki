@@ -37,29 +37,29 @@ manage development process, resolve site and server issues, and support staff an
 This sections refers to the development and continued programming of NOW
 * Lock functions and lock management tools: Preventing use of commands/actions to only specific context with specific locations and objects.  Lock functions are important in enforcing the need and use of resources - bottled air for underwater breathing, drinking only from water sources, mailing letters only from your home mailbox or a post office, only battling where permitted, only allowing mobs to wander and roam where allowed (wilderness areas), etc. Builders require lock functions to make these locks to create the setting they intended in their areas. (Requirements to Design phase)
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
 * Pre-Logon Commands:  WHO - to see who is on before logging in.  Other commands for information and status can be made, also. (Requirements needed)
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
 * Channel Management: Wizards manage channels.  Public radio bands might be a resource for basic players, however. (Design to Implementation phase) (Channels are currently a problem on the VM due to file handle usage restrictions there.)
 
-![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/2.Design.png)
+![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/2.Design.png)
 
 # Internet Experience
 This section refers to the web based interface / html / css / javascript side of NOW
 * Web Site Beautification - Currently no work being done. (Requirements to Design phase)
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
 * Object / Room Editor - Currently minimal work being done. (Design to Implementation phase)
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
 * Character Generator - Currently no work being done. (Requirements to Design phase)
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
 # Online World
 This sections refers to the in-game realms of NOW
@@ -68,8 +68,8 @@ This sections refers to the in-game realms of NOW
 * Object Types / Characters - Currently two types: basic, NPC (Design to Implementation phase)
 * Area Sampling - ? (Requirements needed)
 
-![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/1.Requirements.png)
+![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
 * Past Implementation - currently at 100 rooms with a goal of 300, and 30 of them being "hangouts" (Design to Implementation phase)
 
-![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/NOWMU/NOW/world/buildmaps/2.Design.png)
+![Design](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/2.Design.png)
