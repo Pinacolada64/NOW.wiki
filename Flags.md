@@ -19,20 +19,22 @@ Flags are single-word tags of the flags category. We can add flags dynamically, 
 There can be more than 5 types of objects in the NOW system, and there will be. How an object is used or behaves may be determined more by its flags than what type of object it is, however.  Object types will be addressed separately from their flags, however.
 
 ###  On Rooms:
-1.     road       - cars can drive into here, can take taxi from here.
+1.     street     - cars can drive into here, can take taxi from here.
 1.     offroad    - Same as "road" - but unpaved, slower speed.
 1.     outside    - Flyers may land here and ascend into sky.
 1.     weather    - weather occurs here. Weather messages are custom per room.
 1.     shelter    - weather observable here - look outside to see what the weather is.
 1.     water      - there is water here, but also air
-1.     underwater - there is water, but to surface for air, one must leave the room.
+1.     aquatic    - there is water, but to surface for air, one must leave the room.
 1.     air        - flight into here
 1.     cloud      - denser air type
-1.     public     - anyone allowed here
-1.     disk       - a stepdisk room, can jump to any other stepdisk from here.
+1.     public     - No locks to get here, all-accessible.  Sleepers are hidden.
+1.     poll       - a room or object that polls characters.
+1.     portal     - a portal room, can jump to any other portal from here.
 1.     haunt      - a room that allows dark characters.
 1.     diet       - room has food available. You can not starve here.
 1.     drink      - an unlimited drinkable water source is here.
+1.     fuel       - an unlimited source of vehicle fuel is here.
 1.     stealth    - room does not announce when someone enters or leaves.
 
 ### On Exits
