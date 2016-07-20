@@ -35,14 +35,17 @@ manage development process, resolve site and server issues, and support staff an
 
 # Coding
 This sections refers to the development and continued programming of NOW
-* Lock functions and lock management tools: Preventing use of commands/actions to only specific context with specific locations and objects.  Lock functions are important in enforcing the need and use of resources - bottled air for underwater breathing, drinking only from water sources, mailing letters only from your home mailbox or a post office, only battling where permitted, only allowing mobs to wander and roam where allowed (wilderness areas), etc. Builders require lock functions to make these locks to create the setting they intended in their areas. (Requirements to Design phase)
-** A lock should be able to understand logical operators.
-** A lock should be able able to store lists (players, characters, NPC)
-** A lock should be able to check an attribute on another object.
-** Locks should be capable of interpreting time
-** Locks should know when they were last used
-** Locks should be able to store information on them for use to be "smarter"
-** Can a lock be bypassed by a different access level beyond the Super
+
+Lock functions and lock management tools: Preventing use of commands/actions to only specific context with specific locations and objects.  Lock functions are important in enforcing the need and use of resources - bottled air for underwater breathing, drinking only from water sources, mailing letters only from your home mailbox or a post office, only battling where permitted, only allowing mobs to wander and roam where allowed (wilderness areas), etc. Builders require lock functions to make these locks to create the setting they intended in their areas. (Requirements to Design phase)
+
+Proposed Ideas
+* A lock should be able able to store lists (players, characters, NPC)
+* A lock should be able to understand logical operators.
+* A lock should be able to check an attribute(s) on another object.
+* Locks should be capable of interpreting time
+* Locks should know when they were last used, last succeeded, last failed, and why they failed.
+* Locks should be able to store information on them for use to be "smarter"
+* Can a lock be bypassed by a different access level beyond the Super
 
 ![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
 
