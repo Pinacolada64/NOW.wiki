@@ -40,14 +40,30 @@ Lock functions and lock management tools: Preventing use of commands/actions to 
 
 Proposed Ideas
 * A lock should be able able to store lists (players, characters, NPC)
-* A lock should be able to understand logical operators.
-* A lock should be able to check an attribute(s) on another object.
-* Locks should be capable of interpreting time
-* Locks should know when they were last used, last succeeded, last failed, and why they failed.
-* Locks should be able to store information on them for use to be "smarter"
-* Can a lock be bypassed by a different access level beyond the Super
 
+It does. This is the lock for player 1 or character #4:  `ppid(1) or pid(4)`
+* A lock should be able to understand logical operators.
+
+It does.  You can use **and**, **or**, and **not**
+* A lock should be able to check an attribute(s) on another object.
+
+It does. You can use `attr(*attrname*)` - checks if a certain attribute exists on accessing_object.
+* Locks should be capable of interpreting time
+
+It does not, but lock functions can be written to succeed/fail based on time.
+* Locks should know when they were last used, last succeeded, last failed, and why they failed.
+
+The lock test or success or fail of an action must write an attribute that can be tested by the next use of the lock.
+* Locks should be able to store information on them for use to be "smarter"
+
+Locks *are* information stored on an object. Locks can test any information put on an object and also they can be made to change the state of the object, so it's up to the success or failure of an action to place more information on the state of that particular object.
+* Can a lock be bypassed by a different access level other than the Superuser?
+
+It does. Permission locks work like this example: `perm(Wizards)` - must be in the Wizards group or higher.
 ![Requirements](https://raw.githubusercontent.com/Pinacolada64/NOW/master/world/buildmaps/1.Requirements.png)
+
+
+Basically, if you need a lock that doesn't exist, then a new lock function is made.
 
 * Pre-Logon Commands:  WHO - to see who is on before logging in.  Other commands for information and status can be made, also. (Requirements needed)
 
