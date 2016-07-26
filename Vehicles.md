@@ -33,7 +33,7 @@ Thus an automated vehicle's routes might be dynamic. It might not stop in a room
 
 ## Driven vehicles?
 
-Vehicles that move only when directed by the rider is not likely to have routes.  When it changes location, it is because the vehicle's passengers directed it to move by giving it a destination or direction operation to perform.
+Vehicles that move only when directed by the rider are not likely to have routes.  When it changes location, it is because the vehicle's passengers directed it to move by giving it a destination or direction operation to perform.
 
 A scooter might move a player north; a glider might allow moving through air or clouds; a submersible might allow travel in aquatic environments.
 
