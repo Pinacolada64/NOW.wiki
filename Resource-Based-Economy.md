@@ -16,3 +16,16 @@ As a survival priority, food and water will be the primary resources for a new p
 ### Communication (Yen)
 1. Using different commands available to communicate, ex. mail, channels, rp
 1. Solving a communication issue
+
+### Silver (Bid on slaves)
+1. Basically, silver is gathered from an ATM for the exclusive purpose of buying slaves at an auction house.
+1. Your silver is taxed at 5%, so the money you're given is slowly taken back at a rate that prevents you from gaining more than 1000 silver units, a very good example of diminishing returns on silver-gathering efforts.
+1. This currency is not transferable to any other resource except the purchase of slaves, and is not tied into any other currency nor can it be exchanged for anything other than slaves.
+
+This tax on money is known as demurrage, and was practiced as a method to tax the poor:
+
+1. Wörgl, Austria - between 1932 and 1934 in the Austrian town of Wörgl, as a tax collected for the benefit of the unemployed, until the Austrian central bank stopped the experiment.
+
+1. Alberta, Canada - in 1936, the Social Credit Party-led government introduced prosperity certificates in an attempt to alleviate the effects of the Great Depression, with holders having to affix to the back of a certificate a 1-cent stamp before the end of every week, for the certificate to maintain its validity.
+
+1. Across the United States - Local scrip systems were also used during the Great Depression, many of which incorporated demurrage fees, allowed this practice under the Bankhead–Pettengill bill of 17 February 1933 was introduced in Congress to institutionalize such a system at the national level under the US Treasury.
