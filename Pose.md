@@ -1,3 +1,9 @@
+## Help Mode
+Those folks starting NOW will have the helpmode automatically activated upon creation of the character.  When other characters are in the same room as you, if they perform an action that you can see you will see what actual command they used to create the effect which follow in Parenthesis i.e. Amber toggles passenger ventilation fan on (Amber> operate/toggle passenger ventilation fan)
+
+To change this mode type set toggle/helpmode which will switch between on and off or you may use on or off where toggle is.
+
+
 ## Basic posing
 A pose describes an action or narration. The pose text will automatically begin with the character's name or a.k.a.
 
