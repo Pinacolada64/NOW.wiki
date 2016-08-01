@@ -1,0 +1,26 @@
+Settings on your character allow you to control how some commands work for you. Here are some of the first few settings implemented on NOW and how to use them:
+
+## Lead/Follow
+
+To toggle following another character, use the command: 
+
+`set/toggle follow others`
+
+
+To toggle following another character, use the command: 
+
+`set/toggle lead others`
+
+## Look notify
+`set/toggle look notify`
+
+## Help Mode
+Those folks starting NOW might want to have the helpmode activated when first getting accustomed to operating a character.  When other characters are in the same room as you, if they perform an action that you can see, you will see what actual command they typed to create the effect which follow in Parenthesis 
+
+The message seen is: `Amber toggles passenger ventilation fan on Monorail 192.`
+
+`(Amber) operate/toggle passenger ventilation fan` tells you who typed what.
+
+Amber typed `operate/toggle passenger ventilation fan`
+
+To be able to see what others are typing, use the command: `set/toggle see commands`
