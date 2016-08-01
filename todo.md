@@ -51,17 +51,15 @@ Project Sub-Groups: Games, Combat, Survival, RP
 
 # Done
 
-* "who" list (Shows players, not characters) on web page.
-* "back" command should be smart and find the room that you were last in and return you there.  Currently only works on paths.  Stores  *last_location* and *last_room* to be used for return.
+* "who" list Shows characters on web page. Pre-login "who" command also working.
+* "back" command is smart and finds the room that you were last in and return you there. Works on paths, when teleporting to exitless rooms, and when in Nothingness.  Stores  *last_location* and *last_room* to be used for return.
 ### Generic world messages
 * **entered/has left the game.** Pose with  **awakens./sleeps.** instead of default message.
-* On movement from None: **fades into view.**  On movement to None: **fades from view.**
+* On movement from None: Currently semi-broken due to bug in Evennia.  On movement to None: **vanishes.**
 
 ### Look
 * Look links to characters, objects, and exits in the room.
 * Go links in exits when looking at exits.
 
 ### Pose
-* Adjust posing to incorporate object interactions.
-* Even the **try** command will pose the attempt.
-* add a basic sit verb, and add a basic eat verb
+* rebooted pose command.
