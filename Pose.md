@@ -12,6 +12,7 @@ _Example:_
        Those in the room will see:
       `Tom is standing by the wall, smiling.`
 
+## Pose magnet characters
 In some cases, the pose should be flush with the posed name, as 's,
 for which the pose will have no separate between the name and the emote
 when the leading character is one of these: **' ’ - , ; : . ? ! …**
@@ -84,9 +85,9 @@ Some verbs have additional effects after the object pose is made.
 
 When an inventory item is worn, (worn) will be appended to its name in your inventory list.
 
-`pose wear hat::puts on his favorite hat.`
+`pose puts on his favorite hat. =  wear hat`
 
-`pose remove hat::reverently removes his favorite hat.`
+`pose reverently removes his favorite hat. = remove hat`
 
 ##### hide/show 
 
