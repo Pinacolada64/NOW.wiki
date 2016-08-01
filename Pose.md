@@ -1,3 +1,5 @@
+Pose may likely be the most used command in all mu*. If not, it's probably only second to "say". Let's get familiar with how to use it!
+
 ## Basic posing
 A pose describes an action or narration. The pose text will automatically begin with the character's name or a.k.a.
 
