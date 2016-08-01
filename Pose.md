@@ -1,9 +1,3 @@
-## Help Mode
-Those folks starting NOW will have the helpmode automatically activated upon creation of the character.  When other characters are in the same room as you, if they perform an action that you can see you will see what actual command they used to create the effect which follow in Parenthesis i.e. Amber toggles passenger ventilation fan on (Amber> operate/toggle passenger ventilation fan)
-
-To change this mode type set toggle/helpmode which will switch between on and off or you may use on or off where toggle is.
-
-
 ## Basic posing
 A pose describes an action or narration. The pose text will automatically begin with the character's name or a.k.a.
 
@@ -44,41 +38,43 @@ It poses _then_ triggers the _attempt_ at the action. A success or fail pose wil
 
 This pose uses two colons to separate the verb trigger command from the pose, so be careful when trying to do a normal pose with :: in it. The general form is:
 
-_pose \<verb\>::\<pose\>_
+_pose \<pose\> = \<command\>_
 
-_pose \<verb\> \<noun\>::\<pose\>_
+Or more specifically, one of these:
+
+_pose \<pose\> = \<verb\>_
+
+_pose \<pose\> = \<verb\> \<noun\>_
 
 Examples:
 
-`pose go north::cartwheels off into the distance.`
+`pose cartwheels off into the distance. = north`
 
-`pose flip switch::swishes her tail, tripping the switch.`
+`pose cartwheels off into the distance. = go north`
 
-`pose smash guitar::swings the guitar and smashes it against the lamppost.`
+`pose swishes her tail, tripping the switch. = flip switch`
 
-`pose light candle::squeezes the plush dragon, which belches out a quick flame to light the tall red candle.`
+`pose swings the guitar and smashes it against the lamppost. = smash guitar`
 
-`pose search here::looks around for something out of place.`
+`pose squeezes the plush dragon, which belches out a quick flame to light the tall red candle. = light candle`
 
-`pose search Rulan::ruffles through Rulan's fur.`
+`pose looks around for something out of place. = search here`
 
-`pose wear hat::puts on his favorite hat.`
+`pose ruffles through Rulan's fur. = search Rulan`
 
-`pose hide watch::tucks his pocket watch into his pocket.`
+`pose puts on his favorite hat. = wear hat`
 
-`pose sing::sings a haunting melody in a high timbre.`
+`pose tucks his pocket watch into his pocket. = hide watch`
 
-(When there is no _noun_ supplied before the **::**, the _noun_ is understood to be your character.)
+`pose sings a haunting melody in a high timbre. = sing`
+
+(When there is no _noun_ supplied after the **=**, the _noun_ is understood to be your character.)
 
  Any verb, any noun - which makes power posing much more versatile than making a command for every verb that might ever be used. Saves you the trouble of writing a bunch of commands, huh."
 
 ### Special verbs
 
 Some verbs have additional effects after the object pose is made.
-
-#### examine
-
-Power posing yourself examining an will display the object's list of verb responses that have been set, to allow a player to know how to interact with it.
 
 #### affect items in your inventory:
 
@@ -94,28 +90,28 @@ When an inventory item is worn, (worn) will be appended to its name in your inve
 
 When an inventory item is hidden, (hidden) will be appended to its name in your inventory list. Others will not see hidden items listed as being carried by you when they look at you.
 
-`pose hide watch::tucks his pocket watch into his pocket.`
+`pose tucks his pocket watch into his pocket. = hide watch`
 
-`pose show watch::pulls his pocket watch from his striped vest pocket.`
+`pose pulls his pocket watch from his striped vest pocket. = show watch`
 
-### @verb: Setting object responses
+### set/message: Setting object response messages
 
 Ahead of time, the owner of the object or anyone who controls it can set verb responses on an object with @verb, or check to see what its response is:
 
-**@verb _object_** (lists verbs that have a message set on the object)
+**set/message _object_** (lists verbs that have a message set on the object)
 
-**@verb _object_/_verb_** (lists the message for a specific verb set on the object if you control the object.)
+**set/message _object_/_verb_** (lists the message for a specific verb set on the object if you control the object.)
 
-**@verb _object_/_verb_=object's posed response to being verbed.** (If you control the object, sets the posed response on the object when it is verbed.)
+**set/message _object_/_verb_ = object's posed response to being verbed.** (If you control the object, sets the posed response on the object when it is verbed.)
 
 Examples:
-`@verb guitar/smash=smashes into a thousand and two splinters.`
+`set/message guitar/smash=smashes into a thousand and two splinters.`
 
-`@verb candle/light='s flickering flame adds a soft wavering light to the room.`
+`set/message candle/light='s flickering flame adds a soft wavering light to the room.`
 
-`@verb here/search=is searched and a secret door in the brick wall to the north is revealed!`
+`set/message here/search=is searched and a secret door in the brick wall to the north is revealed!`
 
-`@verb me/search='s fur reveals nothing, but now it's mussed.`
+`set/message me/search='s fur reveals nothing, but now it's mussed.`
 
 The _verb_ tell the world what we want to do to the _noun_, and the _pose_ tells others how we did it.
 
