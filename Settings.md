@@ -23,4 +23,6 @@ The message seen is: `Amber toggles passenger ventilation fan on Monorail 192.`
 
 Amber typed `operate/toggle passenger ventilation fan`
 
-To be able to see what others are typing, use the command: `set/toggle see commands`
+To be able to send what commands you are typing, use the command: `set/on broadcast commands`
+
+To be able to see what commands others are typing, use the command: `set/on see commands`
