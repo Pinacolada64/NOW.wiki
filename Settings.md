@@ -26,3 +26,15 @@ Amber typed `operate/toggle passenger ventilation fan`
 To be able to send what commands you are typing, use the command: `set/on broadcast commands`
 
 To be able to see what commands others are typing, use the command: `set/on see commands`
+
+## Summary Chart
+
+Options are **/on**, **/off**, **/toggle**, and **/list**
+
+Setting                | Function   | Default |Note
+-----------------------|:----------:|:--------:|----
+lead others   | follow  | on | Useful to turn off to avoid unwanted followers
+follow others | follow  | on | Useful to turn off to avoid unwanted following
+look notify   | look    | on | Useful to turn off to avoid unwanted notices
+see commands  | most | off | Useful if you want to see what others are typing
+broadcast commands | most | off | Useful if you want others to see what you're typing
