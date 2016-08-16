@@ -11,16 +11,16 @@ As a survival priority, food and water will be the primary resources for a new p
 
 ### Food (Diet)
 1. Farming available resources
- * Everyone is given a plot of land that they may make enough food for their own needs as well as some surplus for others.
- * An appropriate protein bearing food based on the biome that is assigned to the player at the beginning
- * This area may be expanded if individuals are seen as using it.
- * Area will need tending to based on conditions that are stated to make the plant prosper, but most just need watering since they are native.
+ * Any character can contribute to a communal farm to create and earn resources for the character and the community.
+ * Gathering and hunting is also possible to supplement character-needed diets while a farm is established. 
+ * Farming in nearby areas or having a home garden is also possible, and could depend on how well the communal garden is established.
+ * Plants will need tending based on biome condition, but typically will only need watering since they are native.
  
-1. Visiting an establishment with Resources
+1. Visiting an establishment with Resources - food kitchen, restaurant, gathering (as mentioned above).
 
 ### Communication (Yen)
 1. Using different commands available to communicate, ex. mail, channels, rp
-1. Solving a communication issue
+1. Solving a communication issue.
 
 ### Silver (Bid on slaves)
 1. Basically, silver is gathered from an ATM for the exclusive purpose of buying slaves at an auction house.
