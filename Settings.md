@@ -31,10 +31,10 @@ To be able to see what commands others are typing, use the command: `set/on see 
 
 Options are **/on**, **/off**, **/toggle**, and **/list**
 
-Setting                | Function   | Default |Note
------------------------|:----------:|:--------:|----
-lead others   | follow  | on | Useful to turn off to avoid unwanted followers
-follow others | follow  | on | Useful to turn off to avoid unwanted following
-look notify   | look    | on | Useful to turn off to avoid unwanted notices
-see commands  | most | off | Useful if you want to see what others are typing
-broadcast commands | most | off | Useful if you want others to see what you're typing
+Setting                | Default |Note             | Function   
+-----------------------|:--------:|----|:----------:
+lead others   | on | Useful to turn off to avoid unwanted followers| follow  
+follow others | on | Useful to turn off to avoid unwanted following| follow  
+look notify   | on | Useful to turn off to avoid unwanted notices| look    
+see commands  | off | Useful if you want to see what others are typing| commands
+broadcast commands | off | Useful if you want others to see what you're typing| commands
