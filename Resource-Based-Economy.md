@@ -11,6 +11,11 @@ As a survival priority, food and water will be the primary resources for a new p
 
 ### Food (Diet)
 1. Farming available resources
+ * Everyone is given a plot of land that they may make enough food for their own needs as well as some surplus for others.
+ * An appropriate protein bearing food based on the biome that is assigned to the player at the beginning
+ * This area may be expanded if individuals are seen as using it.
+ * Area will need tending to based on conditions that are stated to make the plant prosper, but most just need watering since they are native.
+ 
 1. Visiting an establishment with Resources
 
 ### Communication (Yen)
