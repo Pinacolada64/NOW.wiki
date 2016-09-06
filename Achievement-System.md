@@ -6,13 +6,15 @@ Below are some examples of achievements that can be accomplished by the player. 
 
 General Use
 * Setting Desc
-* Setting Sdesc in RO riins
-* Toggling player own switches
+* Setting Sdesc for RP rooms
+* Setting a reaction to something another player does to your character.
+* Identifying someone in RP rooms and associating a name with them,
+* Toggling player Settings
+* Follow something
+* Have something follow you
 
 
 Survival (In-Game) Achievement
 * Find the area for your plant.
 * Grow your first crop.
-
-
-
+* Make it through your first week.
