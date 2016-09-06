@@ -7,7 +7,7 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Being able to tag anything in the virtual world, much like you do with image sharing sites.
 * [[Flags|Flags]] system is extensible, not limited to the one alphabet letter, but any single word.
 * A three dimensional (3D) simplification of movement within a 4✕4✕8 grid of rooms. Like [SpinDizzy's grid](http://spindizzy.org/map/), it is not intended to be presented as a cohesive pre-made landscape, but is to be expanded into as needed.
-* Achievement system - awards based, encourages learning new things and regular usage and improvement by and for players.
+* [[Achievement System]] - awards based, encourages learning new things and regular usage and improvement by and for players.
 * Provide [[commands]] that users are familiar with.
 * Provides a familiarity for folks that are not ready to dive in to it via a portal to [["The Past"]]. 
 * As rooms are maintained and updated they are promoted to the NOW, if desired.
