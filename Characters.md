@@ -1,0 +1,24 @@
+## Gender
+Characters can potentially have genders
+### Gender pronouns
+Refering to another character's gender in a way that the character understands:
+
+**Traditional pronouns**
+
+Base 	|Subject	|Object    |Possessive determiner|Possessive Pronoun|Reflexive
+--------|:--------------|:---------|:-----------|:--------------|:---------------
+He	|He laughed	|Meet him  |His smile	|That is his	|He likes himself
+She	|She laughed	|Meet her  |Her smile	|That is hers	|She likes herself
+It	|It laughed	|Meet it   |Its smile	|That is its	|It likes itself
+They	|They laughed	|Meet them |Their smile	|That is theirs	|They like themselves
+
+**Invented pronouns**
+
+Base 	|Subject	|Object    |Possessive determiner|Possessive Pronoun|Reflexive
+--------|:--------------|:---------|:-----------|---------------|----------------
+Ne	|Ne laughed	|Meet nem  |Nir smile	|That is nirs	|Ne likes nemself
+Ve	|Ve laughed	|Meet ver  |Vis smile	|That is vis	|Ve likes verself
+Spivak	|Ey laughed	|Meet em   |Eir smile	|That is eirs	|Ey likes emself
+Ze/hir	|Ze laughed 	|Meet hir  |Hir smile	|That is hirs	|Ze likes hirself
+Ze/zir	|Ze laughed 	|Meet zir  |Zir smile	|That is zirs	|Ze likes zirself
+Xe	|Xe laughed	|Meet xem  |Xyr smile   |That is xyrs	|Xe likes xemself
