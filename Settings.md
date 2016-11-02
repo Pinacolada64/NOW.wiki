@@ -33,8 +33,9 @@ Options are **/on**, **/off**, **/toggle**, and **/list**
 
 Setting                | Default |Note             | Function   
 -----------------------|:--------:|----|:----------:
-lead others   | on | Useful to turn off to avoid unwanted followers| follow  
-follow others | on | Useful to turn off to avoid unwanted following| follow  
-look notify   | on | Useful to turn off to avoid unwanted notices| look    
-see commands  | off | Useful if you want to see what others are typing| commands
+lead others    |  on | Useful to turn off to avoid unwanted followers| follow
+follow others  |  on | Useful to turn off to avoid unwanted following| follow
+look notify    |  on | Useful to turn off to avoid unwanted notices| look
+look after move|  on | Gives full (instead of brief) room view on arrival| look
+see commands   | off | Useful if you want to see what others are typing| commands
 broadcast commands | off | Useful if you want others to see what you're typing| commands
