@@ -38,6 +38,7 @@ diet       | room has food available. You can not starve here.
 drink      | an unlimited drinkable water source is here.
 fuel       | an unlimited source of vehicle fuel is here.
 stealth    | room does not announce when someone enters or leaves.
+carve      | Grid room w/ solid walls (instead of space) where undefined.
 
 ### On Exits
 1.     stealth    - exit does not announce when someone leaves or enters.
