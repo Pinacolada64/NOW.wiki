@@ -1,3 +1,18 @@
+## Access
+Players (and sometimes Characters) can belong to permission groups, as well as have specific permissions for various activities.
+### Access groups
+Group name      |Abilities
+----------------|:-----------------
+Guests|Some channels might exclude guests from joining
+Players|
+Crafters|
+PlayerHelpers|
+Helpstaff|Able to sweep objects home, set objects' home.
+Builders|
+Mages|Able to teleport objects into Nothingness
+Wizards|
+Immortals|
+Superuser|
 ## Gender
 Characters can potentially have genders
 ### Gender pronouns
