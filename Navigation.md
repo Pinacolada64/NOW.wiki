@@ -1,9 +1,11 @@
 Navigating the world can be done in several ways. The most common is moving under your own character's power via directions or destinations shown in your current location's list of exits.
 
+# Ride/Follow
+Characters may give others a ride, or choose to follow.  While riding, a rider can travel to places that might otherwise be unreachable to the rider character, whereas following may not succeed.  Thus, riding is usually the better option when possible.
 # Home
 Characters always have the option to go **home**.  The home location can be set to any location that allows it.
 # Exits
-When moving in a direction or to a destination via an exit, anyone following you will move with you as you go.
+When moving in a direction or to a destination via an exit, anyone riding you will move with you as you go; any follower will attempt to move in the same direction as you after you move.
 If a location has no exits (like Nothingness), then usually the option to go **back** is given.  The player controlling the room can choose to remove that option to create a trap or one-way navigation experience (a dead-end), but a character will always have the option to go **home**.
 ## Orange (Simple) exits
 Orange exits are the simplest exits to create. They are always unlocked, allowing anyone to traverse them, but they have no aliases (and only one abbreviation) and travel in only 10 possible directions: 4 cardinal, 4 ordinal, and 2 altitudinal.
@@ -21,4 +23,4 @@ Vehicles are objects that characters can climb in or on and can move characters 
 # Portals
 Temporary exits that appear then disappear are portals.  Portals can be triggered or created.  Currently, little is known about them.
 # Teleports
-Teleports move objects from one location to another, skipping exits entirely.  Some locations may forbid teleporting, and there may be a cost associated with teleporting yourself, depending on the realm you are in.
+Teleports move objects from one location to another, skipping exits entirely.  Some locations may forbid teleporting, and there is a cost associated with teleporting yourself, depending on the realm you are in.  If you have a rider, the rider will come with you, unless you **teleport/vanish**, in which case your rider will be left behind.
