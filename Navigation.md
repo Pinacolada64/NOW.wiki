@@ -1,7 +1,7 @@
 Navigating the world can be done in several ways. The most common is moving under your own character's power via directions or destinations shown in your current location's list of exits.
 
 # Ride/Follow
-Characters may give others a ride, or choose to follow.  While riding, a rider can travel to places that might otherwise be unreachable to the rider character, whereas following may not succeed.  Thus, riding is usually the better option when possible.
+Characters may give others a ride, or choose to follow.  While riding, a rider can travel to places that might otherwise be unreachable to the rider character, whereas following may not always be possible or succeed.  Thus, riding is usually the better option when possible.  For this reason, _**riding** always supersedes **following**_ - thus when you have mounted a ride, you will not simply follow anyone if you have chosen to, until you are unmounted again.
 # Home
 Characters always have the option to go **home**.  The home location can be set to any location that allows it.
 # Exits
@@ -21,6 +21,12 @@ Blue exits are the same as Green exits, with the additional feature of taking ti
 # Vehicles
 Vehicles are objects that characters can climb in or on and can move characters to different locations where they can then leave the vehicle when it has arrived at the destination of choice.  Vehicles can be driven in possible directions, or move by themselves along a selected route.
 # Portals
-Temporary exits that appear then disappear are portals.  Portals can be triggered or created.  Currently, little is known about them.
+Temporary exits that appear then disappear are portals.  Portals can be triggered or created, and you can only pass through them when they are active.  Like teleporting, there is a cost associated with opening portals. Currently, little is known about them and how they are affected by followers and riders.  Every portal could be different and have its own set of rules.
+## Summoning
+Some lesser portals are one way, even though they are visible at their entrances and exit point.  The summoner can not pass through the exit point, and usually waits there for the summoned to enter and appear. The cost associated with opening a summoning portal is: bound in a component or energy source, usually less than the cost of teleporting or creating a two or multi-way portal, and usually requires no abilities.
 # Teleports
-Teleports move objects from one location to another, skipping exits entirely.  Some locations may forbid teleporting, and there is a cost associated with teleporting yourself, depending on the realm you are in.  If you have a rider, the rider will come with you, unless you **teleport/vanish**, in which case your rider will be left behind.
+Teleports move objects from one location to another, skipping exits entirely.  Some locations may forbid teleporting, and there is a cost associated with teleporting yourself, depending on the realm you are in.  Your followers will not follow you when you teleport.
+## Vanish
+A special type of teleport - one that vanishes the intended target into Nothingness where the target will be immune from all things, but also unable to affect anything.
+
+If you have a rider when you teleport, the rider will come with you, unless you **teleport/vanish**, in which case your rider will be left behind.
