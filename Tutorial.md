@@ -1,32 +1,55 @@
-# Tutorials
-An overview of details to cover in online Tutorials
 
-## New Players
-_Functions to Cover_
+___An overview of details to cover in online Tutorials These will be the functions to cover or other types of player help.___
 
-### What Does my Character Look Like
+# New Players
+
+## What Does my Character Look Like
 * Descriptions
 * Short Descriptions
 * Species and other Player Attributes
 
-### Talking and Posing
+## Talking and Posing
 * Say
 * Pose
 * Role-Pose 
 
-### Movement
+## Movement
 * Movement
 * Transport
 * Summons
 
-### Asking for Help
+## Asking for Help
 * Channels
 * Finding Experienced "Players"
+* Suggestions
 
-## Evennia Differences
-### Standard Conventions
-### Identifying Tags
-### Realms
-### Player vs. Character
-### Playing your Character vs. Playing a Non-Playing Character
-### Levels of Access
+## Finding a Place to call Home
+* Vagrancy
+* Vacancies
+* Finishing Touches
+
+***
+
+# Evennia Differences
+## Standard Conventions
+## Identifying Tags
+## Realms
+General
+
+***
+
+The Past
+
+***
+
+NOW
+
+***
+
+Other Lands
+
+***
+
+## Player vs. Character
+## Playing your Character vs. Playing a Non-Playing Character
+## Levels of Access
