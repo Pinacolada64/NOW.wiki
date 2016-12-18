@@ -27,3 +27,11 @@ A new command to set zones will be added next week:
 ## Flags: See Flags/rooms
 
 Flags are tags of the type "flags" that indicate a shared condition or aspect of a room.
+
+## Security
+The security level of a room depends on who controls it and what action is being attempted
+
+Action |Public   |Semi-public|Semi-private|Private
+-------|---------|-----------|--------|--------
+Entry|all|unless excluded|unless included|owner
+
