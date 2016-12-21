@@ -11,7 +11,7 @@ ___An overview of details to cover in online Tutorials These will be the functio
 ## Talking and Posing
 * Say
 * Pose
-* Role-Pose 
+* Role-Play Pose/Position 
 
 ## Movement
 * Movement
@@ -32,6 +32,9 @@ ___An overview of details to cover in online Tutorials These will be the functio
 
 # Evennia Differences
 ## Standard Conventions
+* Switches
+* Aliases 
+
 ## Identifying Tags
 ## Realms
 General
