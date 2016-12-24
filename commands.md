@@ -4,10 +4,27 @@ Since Evennia commands are MUX-inspired, we decided to extend their scheme in ex
 
 > In addition Evennia using three different user-level commands, i.e. Wizards, Players and Character.  Customization will consider using a symbol preceding indicating the general user level of a command.
 
-**Note**: At first consideration, I was for naming commands dependent on user level, function, and permission hierarchy, but commands self-classify in help categories already, and are not even visible if there is no permission given for the command.  Additionally, command name conflicts are handled contextually, so even that isn't an issue anymore like it is on FurryMuck.
+**Note**: At first consideration, I was for naming commands dependent on user level, function, and permission hierarchy, but commands self-classify in help categories already, and are not even visible if there is no permission given for the command.  Additionally, command name conflicts are handled contextually and locally by command set merging, so global name conflicts will be less common.
 
 ## Command Standards
+### Classifications by use
+#### Communication
+Commands that pass information between things on the world grid.
+* **Say** speaks to all room contents and some inventory (some things you carry could potentially hear you).  It is important to note that this includes exits. It is possible that what you say aloud in a room could be heard by things in directions away from the current room. Speaking is only fully private in a private room. Not every object or character in the room might be able to hear, nor can everything speak - things can be deaf and/or mute and exits may or may not be able to convey sounds spoken at a normal volume.
+* **Pose** poses action to all room contents and some inventory.
+* **Emote** poses action to all room contents and some inventory, referencing any of them.
+* **Whisper** whispers to some room contents or inventory.  Whispering is for targeted speaking at a lower volume. You can choose your target, which can include objects that contain or support other objects, like a whisper to the north or to the sofa would reach all occupants of the north exit and/or the sofa, but not to any other targets in the room. Whispers are never heard _in another room_, but that does not rule out whispers being heard by things occupying things that you've targeted in the room.
+* **Page** sends a short text message beyond the room boundaries. Pages can only be sent to "awake" objects, like characters or currently animated NPC or objects listed in _who_. They only go to the players connected to the objects that are being paged.
+* **write** If no player is currently connected to an object you may be able to write a persistent letter,  to be delivered and read later.
 
+#### [Navigation](https://github.com/Pinacolada64/NOW/wiki/Navigation)
+Commands that change the location of things (usually characters) on the world grid.
+##### 
+#### Configuration
+Commands that add or modify information on existing items
+#### Creation
+Commands that spawn new items
+### First character of command classifications
 > * @ - Players commands start with @
 > * ! - Wizards  with !
 
