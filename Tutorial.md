@@ -1,7 +1,7 @@
 
 ___An overview of details to cover in online Tutorials These will be the functions to cover or other types of player help.___
 
-# New Players
+# [[New Players|Tutorial-New Players]]
 
 ## What Does my Character Look Like
 * Descriptions
@@ -23,7 +23,7 @@ ___An overview of details to cover in online Tutorials These will be the functio
 * Finding Experienced "Players"
 * Suggestions
 
-## Finding a Place to call Home
+## Finding a Place to Call Home
 * Vagrancy
 * Vacancies
 * Finishing Touches
