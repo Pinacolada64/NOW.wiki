@@ -24,27 +24,15 @@ Commands that change the location of things (usually characters) on the world gr
 #### Configuration
 Commands that add or modify information on existing items
 #### Creation
-Commands that spawn new items
-### First character of command classifications
-> * @ - Players commands start with @
-> * ! - Wizards  with !
+##### Objects
 
-> Admin may begin with $ or & as determined on a later date and IC commands should have non-letter preceding.
-> Of course, players may make their own alias, and server command aliases by their nature could be any of these but will be noted as capitalized commands even though they can be entered in lower case.
+Commands that spawn new items for builders will be different from commands that spawn items by a crafting system, but will be similar.
 
-**Note:** Classifying commands by level of access turns out to be too simplistic, because commands can do different things depending on user permissions and locks on the objects that the user is trying to affect with the command.  Assigning commands to specific user permissions alone does not cover all aspects of the command spectrum.  Commands self-classify, and only appear to those meeting the minimum requirement level, even though other aspects of a particular command might not be accessible or permitted.
+##### Rooms
+Commands that create rooms for builders will also be different from commands that claim a room for rent or or ownership.  
 
-We can not say that `@about` is a builder command - so it should not be an "@" command, however as it exists currently, it is certainly an OOC command.  It could evolve to accept a parameter, such as `@about Tricuspa` -- but what if the information provided that way was partly IC? Then "@" command does not mean "builder" or "OOC" at all - it is why `@about` was changed to `about`, and `@tel`, `@teleport` was changed to `tel`, `tport`, `teleport`.  It turns out that teleporting around isn't strictly only for building; it can also be an IC action with resource requirements and cost.
 
-In the case of `@help` and `help`, the first makes help entries and the second reads them -- but they could be combined into one that accepts switches such as `/add` or `/edit` that check permissions before processing the action.
 
-Looking forward, the "@" command paradigm seems too focused on "one and only one use" for a command, which as a concept feels too antiquated to withstand continued development. "Non-letter preceding" commands are confusing: Did you mean +help sense, help +sense, +help sense, or +help +sense - the non-sense of MUSH commands extending commands so that globals are not confused with non-globals?  Since command name conflicts are handled in a much more intelligent way, "global" commands (those on player and character classes) have priority in context.
-
-For example, `@ban` and `ban` could be combined without concern because the single command can be context-aware e.g. Are you a character in a room wanting to ban another character from it, or are you an Immortal or SUPERUSER floating in the nowhere wanting to ban someone entirely from the world?  Even two different versions of `ban` can use locks to minimise conflicts, giving builders the ability to construct commands named the same as administrative commands they don't even know exist, as long as there's context in the world.  It's the context for the command that is much more meaningful to people than the non-letter preceding the command name.
-
-_Anyone else have thoughts on this aspect of developing command standards?_
-
-* Character command - **TRY**  This is the heart of being able to try and do things in NOW.  There are also means to add flourish.
 * Understand the importance of **alias** so you can make commands the way you want them.
  
 ## Telnet / On-World
