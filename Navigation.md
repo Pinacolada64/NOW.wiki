@@ -3,7 +3,7 @@ Navigating the world can be done in several ways. The most common is moving unde
 # Ride/Follow
 Characters may give others a ride, or choose to follow.  While riding, a rider can travel to places that might otherwise be unreachable to the rider character, whereas following may not always be possible or succeed.  Thus, riding is usually the better option when possible.  For this reason, _**riding** always supersedes **following**_ - thus when you have mounted a ride, you will not simply follow anyone if you have chosen to, until you are unmounted again.
 # Home
-Characters always have the option to go **home**.  The home location can be set to any location that allows it.
+Every character has a home room, and characters always have the option to go `home`.  The home location can be set to any location that allows it, by using the command `home/here` while there, but defaults to being your home room.  You still own your home room even if you set your home elsewhere. You can use your home room for storage or having visitors or private space. To get to your home room (if it's different from your home location), use the command `home/room` to get there.
 # Exits
 When moving in a direction or to a destination via an exit, anyone riding you will move with you as you go; any follower will attempt to move in the same direction as you after you move.
 If a location has no exits (like Nothingness), then usually the option to go **back** is given.  The player controlling the room can choose to remove that option to create a trap or one-way navigation experience (a dead-end), but a character will always have the option to go **home**.
