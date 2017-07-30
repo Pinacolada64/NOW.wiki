@@ -1,0 +1,5 @@
+## Home Room
+A home room acts as storage, a private space and a place for a character to have visitors (who can not usually get there without the character allowing them). Every character has a home room. This is safe/save zone where your character can always go back to at the end of the adventure, where items can be stored or get away from the crowds.
+
+## Home Location
+Home location is initially set for a character to the home room, but can be set to any location that allows it, by using the command `home/here` while there. A character will always keep the home room even if home location is set elsewhere. Characters always have the option to use the command `home` to go to the set home location. Use the command `home/room` specifically to get to the actual home room if it's different from the home location.
