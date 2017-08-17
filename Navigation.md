@@ -37,6 +37,9 @@ Major portals are usually event driven they may go to (and from) one or possibly
 ## Minor portals
 Minor portals are any portal that only allow travel in a single direction.  Once you have arrived at the location there may be no way back through the portal.  These can be opened by characters to leave, but not enter, a private location, usually to facilitate meeting another character.
 
+### Entryway (formerly Beacons)
+Entryways are objects that are placed at locations to allow a portal (typically minor) to connect to the location, they are usually controlled remotely by this owner to control an access point. They are rechargeable and typically can be purchased.    
+
 # Teleports
 Teleports move objects from one location to another, skipping exits entirely.  Some locations may forbid teleporting, and there is a cost associated with teleporting yourself, depending on the realm you are in.  Your followers will not follow you when you teleport.
 
