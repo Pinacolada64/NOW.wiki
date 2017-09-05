@@ -1,6 +1,7 @@
 ### This is a placeholder for identifying which areas folks are working on and what they want to do.
 #### Specific people:
 * Amber working on [[todo]] list and implementing [[user stories]] received - giving what users need now a priority over long-term planning.
+* Tricuspa currently working with Amber for thirty (30+) minutes a week to build up Python skills and pair programming.
 
 #### in-game positions by world hierarchy: (See **access/groups** command.)  
 ##### Guests
