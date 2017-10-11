@@ -22,7 +22,33 @@ Commands that signal other things on the world grid or players when they come on
 Commands that change the location of things (usually characters) on the world grid.
 ##### 
 #### Configuration
-Commands that add or modify information on existing items
+Commands that add or modify message on existing items (including oneself).
+
+**change (verb) (condition)/(Boolean) (to ...)**
+
+* This command adds and changes the different messages in the dictionary definition that are associated with a verb. If to ... is not provided it goes into Fill in the Blank mode, showing the current message.
+
+Example of Conditions
+1.  me = What you sense when someone performs the verb on you.
+1.  observer sees (osee) = Those in the same room but aren't the target of the action.
+1.  observer hears (ohear) = Those in the same room but aren't the target of the action.
+1.  target sees (tsee) =  The receiver is the one that allows the action to be directed to them
+1.  target hears (thear) =  if your action is directed onto another individual.
+1.  target feels (tfeel) = 
+1.  <foo> sees = Adds to the dictionary for that particular player
+
+(Boolean)
+True - This is the assumption if no Boolean is provided
+False - This is if the lock (or something else) prevents the verb from being performed
+
+**clear (verb) (condition)/(Boolean)**
+Removes message from verb
+
+(Boolean)
+True - This is the assumption if no Boolean is provided
+False - This is if the lock (or something else) prevents the verb from being performed
+
+
 #### Creation
 ##### Objects
 
