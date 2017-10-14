@@ -1,6 +1,6 @@
 Simply put, a character can live or build multiple homes, but always has a single permanent home room, and a single home location that can be the same or different from its home room, depending if the character sets a new home.  If a character decides to have a home elsewhere from its home room, the home room remains as a backup home and a place for storage of unused items.  The various options of the `HOME` command are shown below.
 
-## Home Room ( HOME/room ) - Go to your home room
+## Home Room ( `HOME/room` ) - Go to your home room
 When a character is created, a home room is also created as a place for that character. A home room acts as storage, a private space and a place for a character to have visitors (who can not usually get there without the character allowing them). Each character has a permanent home room that normally isn't ever changed. Items may also have a home location that can be set, which defaults to the character's home room.
 You can consider this is safe/save zone where your character can always go back to at the end of the adventure or when you want private time. Use the command `home/room` specifically to get to the actual home room if it's different from the home location.
 
