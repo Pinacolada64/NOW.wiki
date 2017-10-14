@@ -5,7 +5,7 @@ When a character is created, a home room is also created as a place for that cha
 You can consider this is safe/save zone where your character can always go back to at the end of the adventure or when you want private time. Use the command `home/room` specifically to get to the actual home room if it's different from the home location.
 
 ## Home Location ( `HOME` ) - Go to your chosen home
-Home location is initially set for a character to the home room, but can be set to any location that allows characters to make a new home, by using the command `home/here` while inside. A character will always keep its home room even if the home location is set elsewhere. The command `home` will send the character to its current home location.
+Home location is initially set for a character to the home room, but can be set to any location that allows characters to choose its current location as a new home (see below).  A character will always keep its home room even if the home location is set elsewhere.  The command `home` will send the character to its current home location.
 
 ## Choose home ( `HOME/here` ) - Set your chosen home to be here
 By default, a character's home will be its home room, but a character may wander and make a home elsewhere, or be invited to live elsewhere.
