@@ -4,7 +4,7 @@ Characters are not limited to only their home; a character can live in or build 
 
 The various options of the `HOME` command are shown below.
 
-## Home location ( `HOME/room` ) - Go to your home room
+## Home room ( `HOME/room` ) - Go to your home room
 When a character is created, a home room is also made for that the character. A home room acts as storage, a private space and a place for a character to have visitors (who cannot usually get there without the character allowing them). 
 
 Every character has a permanent home room that normally isn't ever changed. Most items themselves also have a home location, but this will typically be the character's home room.
