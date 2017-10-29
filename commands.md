@@ -113,7 +113,7 @@ look before logging in (shows summary of commands)
 - [color](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-color-cmdcolortest) - testing which colors 
 your client supports
 - [help](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-help-cmdhelp) - View help or a list of topics
-- [time](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-time-cmdtime) - show server time statistics
+- [time](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-time-cmdtime) - show world time and time-related location events
 #### Settings
 - [desc](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-desc-cmddesc) - describe self or the current room.
 - [option](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-option-cmdoption) - Set your account options
@@ -136,7 +136,7 @@ home location
 - @[ic](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-ic-cmdic) - start puppeting and go ic
 ### Helper
 - @[name](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-name-cmdname) - change the name and/or aliases of an object
-- [@alias](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-alias-cmdsetobjalias) - adding permanent aliases for object  _(Soon to be replaced)_
+- @[alias](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-alias-cmdsetobjalias) - adding permanent aliases for object  _Soon to be merged with `@name` becuse `@alias conflicts with "nick/alias" command, and `@name` can duplicate what `@alias` does._
 ### Crafter
 - @[spawn](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-spawn-cmdspawn) - spawn objects from prototype
 ### Builder
