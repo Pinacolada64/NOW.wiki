@@ -106,7 +106,7 @@ look before logging in (shows summary of commands)
 - [quit](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-quit-cmdunconnectedquit) - quit before logging in
 - [who](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-who-cmdwho) - list who is currently online
 ### Guest
-**Currently not used. Guest account is a Denizen**
+**Currently not used. Guest account is a denizen, until multiple-guests spawning is completed -- then this will be its own user level.**
 ### Denizen
 #### Info
 - [access](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-access-cmdaccess) - show your current game access
@@ -138,6 +138,7 @@ home location
 ### Helper
 - @[name](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-name-cmdname) - change the name and/or aliases of an object
 - @[alias](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-alias-cmdsetobjalias) - adding permanent aliases for object
+
 _Soon to be merged with `@name` because `@alias conflicts with "nick/alias" command, and `@name` can duplicate what `@alias` does._
 ### Crafter
 - @[spawn](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-spawn-cmdspawn) - spawn objects from prototype
@@ -183,6 +184,7 @@ _Soon to be merged with `@name` because `@alias conflicts with "nick/alias" comm
 - @[typeclass](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-typeclass-cmdtypeclass) - set or change an object's typeclass
 - @[script](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-script-cmdscript) - attach a script to an object
 - @[scripts](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-scripts-cmdscripts) - list and manage all running scripts
+
 _Soon to be merged with `@script` by listing all running scripts when no parameter is given_
 #### Server
 - @[reload](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-reload-cmdreload) - reload the server without disconnecting anyone
