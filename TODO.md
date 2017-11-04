@@ -12,8 +12,6 @@ High:
 Find the cause of this bug:
 ```
 Traceback (most recent call last):
-  File "/home/NOW/NOWMU/evennia/evennia/commands/cmdhandler.py", line 591, in _run_command
-    ret = cmd.func()
   File "./commands/verb.py", line 45, in func
     account.msg(self.suggest_command())
 AttributeError: 'NoneType' object has no attribute 'msg'
