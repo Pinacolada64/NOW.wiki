@@ -1,12 +1,12 @@
 Development "To Do" list and status:
 
-Consider updating and adding more unit-tests.
+Low - Consider updating and adding more unit-tests.
 
-Have a development branch for quicker testing and reverting back to working code.
+Med - Have a development branch for quicker testing and reverting back to working code.
 
-`@alias` => `@name/alias` (Consoldate @alias command - confused with "alias"/nick command)
+Med - `@alias` => `@name/alias` (Consoldate @alias command - confused with "alias"/nick command)
 
-about => Move to account level and extend, +prelogin "about" 
+High - about => Move to account level and extend, +prelogin "about" 
 
 High:
 Find the cause of this bug:
@@ -52,6 +52,7 @@ TypeError: 'NoneType' object is not iterable
 User input was: 'change'.
 ```
 
+Med:
 "You set ohug message on  Tricuspa to: "Tricuspa coalesce around {target} to provide kindness, strength and protection."."
 CHANGE/verb hug <- Gives all 5 hug messages and mentions(counts) custom messages
 1 HUG==   What everyone sees when someone tries to hug  
@@ -68,10 +69,10 @@ Verb parsing:
 
 verbs: Verb calls default method, named method, or custom code method.
 
-WS command show sleepers based on show sleepers option toggle
+Med - WS command show sleepers based on show sleepers option toggle
 
 Med:
-Add posessive detect to CmdPose object referencing
+Add possessive detect to CmdPose object referencing
 
 Med: (Might be an Evennia issue)
 Find the cause of this bug, using Evennia's built-in dice rolling:
@@ -138,35 +139,35 @@ Initially, web is for OOC actions and viewing status, but can expand to OOC buil
 ## In-game
 Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to operate characters to interact with each other and their surroundings.
 
-### Tutorial world cleanup: Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items:
+Low _(may want to recreate this entirely since this is more about Evennia)_ - ### Tutorial world cleanup: Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items:
 
-* Fixing weapon classes (They become a tool class)
+Med - * Fixing weapon classes (They become a tool class)
 
 * Changing color scheme to match NOW (the tutorial class rooms become standard class to inherit standard color scheme.)
 
-* Implement an "attack" command to kill mobs/other players.  (Battle system being tested. Battles/attacking/aggressive mobs only allowed in specific tagged rooms or wilderness areas.)
+* Implement an "attack" command to kill mobs/other players.  (Battle system being tested. Battles/attacking/aggressive mobs only allowed in specific tagged rooms or wilderness areas.) - Low
 
 ### Pose
-* More verbs and generic verb/message. Include sit, stand, eat, and drink.
-* Pose code cleanup and creation of modules or modularization.
+* More verbs and generic verb/message. Include sit, stand, eat, and drink. - Medium
+* Pose code cleanup and creation of modules or modularization. - Low
 
 ### Say
-* Phase 2 of say improvements - See [[Say]] command
-* Phase 3 - including advanced say, emotes, and more roll-playing and social features.
+* Phase 2 of say improvements - See [[Say]] command - Med
+* Phase 3 - including advanced say, emotes, and more roll-playing and social features. - Low
 
 ### Generic world messages
-* **awakens./sleeps.** character messages - add more detail with status information for all present.
+* **awakens./sleeps.** character messages - add more detail with status information for all present. - High
 
 ### Tasks:
 
 * edit the "locks" table in @chan/list to something more understandable to the average person.
-Fix the "locks" table to something more understandable to everyday folks - Rulan?
+Fix the "locks" table to something more understandable to everyday folks - Rulan? - Med
 
-* Message seen by people on the path when others pass by quickly:  caller.location.msg_contents("%s moves by you on the way to %s." % (caller.name, destination.name), exclude=caller)
+* Message seen by people on the path when others pass by quickly:  caller.location.msg_contents("%s moves by you on the way to %s." % (caller.name, destination.name), exclude=caller) - Low
 
-* Rework !channel command - needs updating to work with wclient branch.  Temporarily lowered permissions to use !channel (Prevent error message)  - Tria?
+* Rework !channel command - needs updating to work with wclient branch.  Temporarily lowered permissions to use !channel (Prevent error message)  - Tria -Med
 
-* annotation function in inlinefuncs.py
+* annotation function in inlinefuncs.py -low
 
 * Add a generic verb/message response, inline functions, also clean up the power posing command.  Go verb: Go <exit>
 * More verbs and generic verb/message. Include sit, stand, eat, and drink.
