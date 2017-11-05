@@ -94,17 +94,15 @@ With the **WS** command being the first added command to be two or fewer charact
 ## Command list
 **subdivided by access level and type**
 ### Prelogin
-#### Info
-- [about](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-about-cmdabout) - show Evennia info
-- [help](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-help-cmdunconnectedhelp) - show help before logging in
-- [look](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki---unloggedin-look-command-cmdunconnectedlook) - 
-look before logging in (shows summary of commands)
-#### Account
-- [create](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-create-cmdunconnectedcreate) - create a new account
-#### Connections
-- [connect](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-connect-cmdunconnectedconnect) - connect to your account
-- [quit](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-quit-cmdunconnectedquit) - quit before logging in
-- [who](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-who-cmdwho) - list who is currently online
+| Type | Command | Summary  |
+|:------------- |:-------------|:----------------------------|
+| Info | [about](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-about-cmdabout) | show mu* info |
+| Info | [help](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-help-cmdunconnectedhelp) | show help before logging in |
+| Info | [look](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki---unloggedin-look-command-cmdunconnectedlook) | look before logging in (shows summary of commands) |
+| Accounts | [create](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-create-cmdunconnectedcreate) | create a new account |
+| Connections | [connect](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-connect-cmdunconnectedconnect) | connect to your account |
+| Connections | [quit](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-quit-cmdunconnectedquit) | quit before logging in |
+| Connections | [who](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-who-cmdwho) | list who is currently online |
 ### Guest
 **Currently not used. Guest account is a denizen, until multiple-guests spawning is completed -- then this will be its own user level.**
 ### Denizen
