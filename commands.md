@@ -103,6 +103,8 @@ With the **WS** command being the first added command to be two or fewer charact
 | Connections | [connect](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-connect-cmdunconnectedconnect) | connect to your account |
 | Connections | [quit](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-quit-cmdunconnectedquit) | quit before logging in |
 | Connections | [who](https://github.com/evennia/evennia/wiki/Default-Command-Help#wiki-who-cmdwho) | list who is currently online |
+| Connections | screenreader | Alert server that your client uses a screenreader |
+| Connections | encoding | Alert server that your client uses a character encoding other than ASCII or Unicode |
 ### Guest
 **Currently not used. Guest account is a denizen, until multiple-guests spawning is completed -- then this will be its own user level.**
 ### Denizen
