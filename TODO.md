@@ -1,12 +1,38 @@
 Development "To Do" list and status:
 
-Low - Consider updating and adding more unit-tests.
+
+HIGH - Lock home/room so that join may only be done by owner (An attempt to join/summon opens one way portal to person summoning unless they are owner.
+
+High - about => Move to account level and extend, +prelogin "about" 
+
+Med - Help Ansi / Help Color brings up @color ansi 
 
 Med - Have a development branch for quicker testing and reverting back to working code.
 
-Med - `@alias` => `@name/alias` (Consoldate @alias command - confused with "alias"/nick command)
+Med - `@alias` => `@name/alias` (Consolidate @alias command - confused with "alias"/nick command)
 
-High - about => Move to account level and extend, +prelogin "about" 
+Med - WS command show sleepers based on show sleepers option toggle
+
+Med:
+Add possessive detect to CmdPose object referencing
+
+Low - Error checking of roll command for non-values
+
+Low - SU poses #dbref to all, when objects should not include #dbref to others.
+(Maybe consider this a feature -- users know who's a superuser.)
+
+Low - Consider updating and adding more unit-tests. (???)
+
+Low - Add NPC combat from the new turn-based Evennia combat contrib.
+ 
+Low - Add an /undo to desc command (writes to object's .ndb.desc to keep the last edit state)
+
+Low - More work in grid rooms, regarding following/riding, and teleporting in (use breadcrumbs for teleporting into grid rooms).
+
+Low - Some older objects do not have a drop lock. Also, drop locks should contain a contain/holding check, because a character cannot drop something not being held, so should not be given the option to.
+
+Low - seek/fetch action allow "starts with" matches, seek using GPS min/max rangeooc
+
 
 High:
 Find the cause of this bug:
@@ -69,11 +95,6 @@ Verb parsing:
 
 verbs: Verb calls default method, named method, or custom code method.
 
-Med - WS command show sleepers based on show sleepers option toggle
-
-Med:
-Add possessive detect to CmdPose object referencing
-
 Med: (Might be an Evennia issue)
 Find the cause of this bug, using Evennia's built-in dice rolling:
 Traceback (most recent call last):
@@ -91,9 +112,6 @@ For "wear", this requires more complex
 verb parsing than currently implemented, but
 "remove" could be implemented first.
 
-Low - SU poses #dbref to all, when objects should not include #dbref to others.
-(Maybe consider this a feature -- users know who's a superuser.)
- 
 Med - Accounts and channels need permissions/locks updated.
 Enumerate them in batchcode, just like the tangibles.
 DONE: channels' lock permissions updated via web admin (Only 3 channels)
@@ -114,16 +132,6 @@ LOW - @script and @scripts combine
  
 LOW (Downtime) -Read Trinity pdf "Starts on Page 233" for examples of conflict resolution
 "159-161 seems to summarize the basics"
-
-Low - Add NPC combat from the new turn-based Evennia combat contrib.
- 
-Low - Add an /undo to desc command (writes to object's .ndb.desc to keep the last edit state)
-
-Low - More work in grid rooms, regarding following/riding, and teleporting in (use breadcrumbs for teleporting into grid rooms).
-
-Low - Some older objects do not have a drop lock. Also, drop locks should contain a contain/holding check, because a character cannot drop something not being held, so should not be given the option to.
-
-Low - seek/fetch action allow "starts with" matches, seek using GPS min/max rangeooc
 
 Low:
 Color codes in names: Color codes should not be allowed as the name of a tangible, but
@@ -150,6 +158,7 @@ Med - * Fixing weapon classes (They become a tool class)
 ### Pose
 * More verbs and generic verb/message. Include sit, stand, eat, and drink. - Medium
 * Pose code cleanup and creation of modules or modularization. - Low
+* Be able to see your current 'rp' pose "Director View"
 
 ### Say
 * Phase 2 of say improvements - See [[Say]] command - Med
@@ -179,6 +188,10 @@ Project Sub-Groups: Games, Combat, Survival, RP
 * Pose code cleanup and creation of modules or modularization.
 
 ***
+
+# Test These
+
+___
 
 # Done
 
