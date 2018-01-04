@@ -120,6 +120,7 @@ verbs: Verb calls default method, named method, or custom code method.
 
 Med: (Report/PR an Evennia issue)
 Find the cause of this bug, using Evennia's built-in dice rolling:
+```
 Traceback (most recent call last):
   File "/home/evennia/evennia/commands/cmdhandler.py", line 591, in _run_command
     ret = cmd.func()
@@ -127,7 +128,7 @@ Traceback (most recent call last):
     rolls = rolls[0]
 IndexError: tuple index out of range
 User input was: 'roll 0d0'.
-
+```
 
 Med - Accounts and channels need permissions/locks updated.
 Enumerate them in batchcode, just like the tangibles.
