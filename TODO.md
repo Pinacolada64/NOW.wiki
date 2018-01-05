@@ -3,9 +3,13 @@ Development "To Do" list and status:
 # Recent changes 
 **(2018 week 1)**
 1. If you see (or have seen) an error or message regarding `__unloggedin_look_command`, don't bother to report and don't be concerned. It's Evennia-related development.
-2. WHO for regular users now sorts alphabetically. For superusers, WHO sorts by account name.
+2. WHO for regular users now sorts alphabetically by character name. For superusers, WHO sorts by account name. (Pre-login WHO is still in order by arrival.)
 3. Small tweek to `sweep` allows staff to sweep objects remotely. If you want something within reason swept, but can't, just ask.
 4. For staff, `locate` command (an alias of find) gives the location of an object (if it has a location - it might be in "Nothingness") in addition to its name, aliases, and database number.  For users, if you've misplaced something, just ask and we can probably find it.
+5. Fixed new character typing `change` command for first and second time causing error message. Error occurred only on new character and only when typing `change` without any parameters the first two times. Reproduced on test server and fix tested/verified good.
+> TypeError: 'NoneType' object is not iterable
+User input was: 'change'.
+6. Added `change desc` and `change desc to` parsing to edit object's description.  Several users attempted this parse.
 
 # READY to TEST/VERIFY
 **  (Comment the entry after testing/verifying)**
@@ -39,15 +43,7 @@ Instead of being hardcoded,
 1. Welcome art URL
 
 ## Low:
-Error probably occurs only on new character and only when typing `change` without any parameters.
-```
-Traceback (most recent call last):
-  File "./commands/change.py", line 112, in func
-    for each in settings_filtered)))
-TypeError: 'NoneType' object is not iterable
-User input was: 'change'.
-```
-Can attempt to reproduce on test server.
+Nothing currently
 
 # To Code:
 
@@ -55,7 +51,7 @@ Can attempt to reproduce on test server.
 ### Clothing Upgrades
 1. Add "wear/remove" as a verb on clothes objects instead of a global character command.
 1. For "wear", this requires more complex verb parsing than currently implemented, but "remove" could be implemented first.
-1. Bug in `wear` command when wearing multi-worded named clothing.  Possibly solved by adding a display article (a, an, the) to the name that's not actually part of the object name.
+1. Bug in `wear` command when wearing multi-worded named clothing.  Possibly mitigated by adding a display article (a, an, the) to the name that's not actually part of the object name.
 
 ## Low
 ### Build (Selected Areas)
@@ -83,21 +79,23 @@ Low - More work in grid rooms, regarding following/riding, and teleporting in (u
 
 Low - Some older objects do not have a drop lock. Also, drop locks should contain a contain/holding check, because a character cannot drop something not being held, so should not be given the option to.
 
-Med - * Fixing weapon classes (They become a tool class)
-
 # PLANNED
-* Med - Show examples of how the MENU based command will look on What's been Implemented
-* Low - Add Morphing / Changing States
-* Med - Allow Claim to connect Room and become  (Needs User Stories, Requirements, Design)
-
+## Medium
+* Show examples of how the MENU based command will look on What's been Implemented
+* Allow Claim to connect Room and become  (Needs User Stories, Requirements, Design)
+* Fixing weapon classes (They become a tool class)
+## Low
+* Add Morphing / Changing States
 
 # SUGGESTED
-* Med - Help Ansi / Help Color brings up @color ansi 
-* Med - WS command show sleepers based on show sleepers option toggle
-* Med - Add possessive detect to CmdPose object referencing
-* Low - Consider updating and adding more unit-tests. (???)
-* Low - Add NPC combat from the new turn-based Evennia combat contrib.
-* Low - seek/fetch action allow "starts with" matches, seek using GPS min/max rangeooc
+## Medium
+* Help Ansi / Help Color brings up @color ansi 
+* WS command show sleepers based on show sleepers option toggle
+* Add possessive detect to CmdPose object referencing
+## Low
+* Consider updating and adding more unit-tests. (???)
+* Add NPC combat from the new turn-based Evennia combat contrib.
+* seek/fetch action allow "starts with" matches, seek using GPS min/max range
 
 ## Med: Custom Action messages including Gender Pronoun Support
 (Needs User Stories, Requirements, Design)
