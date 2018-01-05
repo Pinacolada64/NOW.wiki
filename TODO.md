@@ -1,32 +1,42 @@
 Development "To Do" list and status:
 
+# Recent changes 
+**(2018 week 1)**
+1. If you see (or have seen) an error or message regarding `__unloggedin_look_command`, don't bother to report and don't be concerned. It's Evennia-related development.
+2. WHO for regular users now sorts alphabetically. For superusers, WHO sorts by account name.
+3. Small tweek to `sweep` allows staff to sweep objects remotely. If you want something within reason swept, but can't, just ask.
+4. For staff, `locate` command (an alias of find) gives the location of an object (if it has a location - it might be in "Nothingness") in addition to its name, aliases, and database number.  For users, if you've misplaced something, just ask and we can probably find it.
+
 # READY to TEST/VERIFY
 **  (Comment the entry after testing/verifying)**
 ## High
 ### BUILD Command
-High - Build (Show Design)   `build/verbose <buildname>`
-High - Build (Create Design) `build/run <buildname>`
-Low - Build (Overwrite/Update Design by running again) 
+1. Build (Show Design)   `build/verbose <buildname>`
+1. Build (Create Design) `build/run <buildname>`
+1. (Low, but related) - Build (Overwrite/Update Design by running again) 
 
 ### SET COMMANDS
-High: 
 Set => change/clear/show command per Tria  (Much of the functionality is completed)
-https://github.com/Pinacolada64/NOW/wiki/commands#configuration
+See: https://github.com/Pinacolada64/NOW/wiki/commands#configuration
 
-To Add:
-CHANGE/verb
-CHANGE/name
+To Add (still needs to be coded):
+* CHANGE/verb
+* CHANGE/name
 
 ### Global Dice
 CmdRoll is a session global that accepts xdy with no +/- modifier or condition for success/fail.
 
+**Need more input from Tria, as to why this is set HIGH priority**
+
 ## Medium
 ### Server Settings 
-Instead of being hardcoded
- **done**
-initial room desc
-**Still to do**
-initial character desc , logo URL, Welcome URL, and other welcome art, including ascii, ansi, unicode.
+Instead of being hardcoded, 
+#### Text
+1. initial character desc
+1. welcome art, including ascii, ansi, unicode.
+#### Images
+1. logo art URL
+1. Welcome art URL
 
 ## Low:
 Error probably occurs only on new character and only when typing `change` without any parameters.
@@ -37,20 +47,24 @@ Traceback (most recent call last):
 TypeError: 'NoneType' object is not iterable
 User input was: 'change'.
 ```
+Can attempt to reproduce on test server.
 
 # To Code:
 
 ## Med
 ### Clothing Upgrades
-Add "wear/remove" as a verb on clothes objects instead of a global character command.
-
-For "wear", this requires more complex verb parsing than currently implemented, but "remove" could be implemented first.
+1. Add "wear/remove" as a verb on clothes objects instead of a global character command.
+1. For "wear", this requires more complex verb parsing than currently implemented, but "remove" could be implemented first.
+1. Bug in `wear` command when wearing multi-worded named clothing.  Possibly solved by adding a display article (a, an, the) to the name that's not actually part of the object name.
 
 ## Low
 ### Build (Selected Areas)
 Use a build plan file, but only build sections by building only certain ranges
 ### Build (Prompt for updates)
 When repeating a build run from a plan file, prompt before updating any aspect of the in-world build from the plan file.
+
+***
+**Below this line needs more organizing**
 
 High - about => Move to account level and extend, +prelogin "about" 
 
