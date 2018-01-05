@@ -155,11 +155,16 @@ Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 
 Low _(may want to recreate this entirely since this is more about Evennia)_ - ### Tutorial world cleanup: Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items:
 
-
-
 * Changing color scheme to match NOW (the tutorial class rooms become standard class to inherit standard color scheme.)
 
 * Implement an "attack" command to kill mobs/other players.  (Battle system being tested. Battles/attacking/aggressive mobs only allowed in specific tagged rooms or wilderness areas.) - Low
+
+## **Low:** Work on mini-games for player engagement similar to Pyroto/Ahknet
+1. Apples to Apples - From a limited hand of "red apple" nouns, a judge calls out "green apple" an adjective.  As many players through in a red the judge decides which is the best answer for the green.
+1. Voting Game - Sort of a reverse Apples to Apples a Phrase is stated and players vote for another player that would most fit that phrase.
+1. Engage - Have a percentage of players "Do Something" within a given amount of time and reward all those that  participated if they are successful.
+
+
 
 ### Pose
 * More verbs and generic verb/message. Include sit, stand, eat, and drink. - Medium
