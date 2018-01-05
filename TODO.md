@@ -1,20 +1,24 @@
 Development "To Do" list and status:
 
-# READY to TEST/VERIFY  (Comment here after testing/verifying)
+# READY to TEST/VERIFY
+**  (Comment the entry after testing/verifying)**
 ## High
 ### BUILD Command
-High - Build (Show Design)
-High - Build (Create Design)
-Low - Build (Overwrite/Update Design)
+High - Build (Show Design)   `build/verbose <buildname>`
+High - Build (Create Design) `build/run <buildname>`
+Low - Build (Overwrite/Update Design by running again) 
 
 ### SET COMMANDS
 High: 
 Set => change/clear/show command per Tria  (Much of the functionality is completed)
 https://github.com/Pinacolada64/NOW/wiki/commands#configuration
 
-Add:
+To Add:
 CHANGE/verb
 CHANGE/name
+
+### Global Dice
+CmdRoll is a session global that accepts xdy with no +/- modifier or condition for success/fail.
 
 ## Medium
 ### Server Settings 
@@ -25,6 +29,7 @@ initial room desc
 initial character desc , logo URL, Welcome URL, and other welcome art, including ascii, ansi, unicode.
 
 ## Low:
+Error probably occurs only on new character and only when typing `change` without any parameters.
 ```
 Traceback (most recent call last):
   File "./commands/change.py", line 112, in func
@@ -33,19 +38,19 @@ TypeError: 'NoneType' object is not iterable
 User input was: 'change'.
 ```
 
-# UNTESTED or UNSURE
+# To Code:
 
-## Med: Clothing Upgrades
-Add "wear/remove" as a verb on clothes objects.
-For "wear", this requires more complex
-verb parsing than currently implemented, but
-"remove" could be implemented first.
+## Med
+### Clothing Upgrades
+Add "wear/remove" as a verb on clothes objects instead of a global character command.
 
-Low - Build (Selected Areas)
-Low - Build (Prompt for updates)
+For "wear", this requires more complex verb parsing than currently implemented, but "remove" could be implemented first.
 
-High:
-CmdRoll is a session global that accepts xdy with no +/- modifier or condition for success/fail.
+## Low
+### Build (Selected Areas)
+Use a build plan file, but only build sections by building only certain ranges
+### Build (Prompt for updates)
+When repeating a build run from a plan file, prompt before updating any aspect of the in-world build from the plan file.
 
 High - about => Move to account level and extend, +prelogin "about" 
 
@@ -67,31 +72,18 @@ Low - Some older objects do not have a drop lock. Also, drop locks should contai
 Med - * Fixing weapon classes (They become a tool class)
 
 # PLANNED
-
+* Med - Show examples of how the MENU based command will look on What's been Implemented
+* Low - Add Morphing / Changing States
+* Med - Allow Claim to connect Room and become  (Needs User Stories, Requirements, Design)
 
 
 # SUGGESTED
-
-Med-  Default Player Descriptions
-
-Med - Show examples of how the MENU based command will look on What's been Implemented
-
-Low - Add Morphing / Changing States
-
-Med - Allow Claim to connect Room and become  (Needs User Stories, Requirements, Design)
-
-Med - Help Ansi / Help Color brings up @color ansi 
-
-Med - WS command show sleepers based on show sleepers option toggle
-
-Med:
-Add possessive detect to CmdPose object referencing
-
-Low - Consider updating and adding more unit-tests. (???)
-
-Low - Add NPC combat from the new turn-based Evennia combat contrib.
-
-Low - seek/fetch action allow "starts with" matches, seek using GPS min/max rangeooc
+* Med - Help Ansi / Help Color brings up @color ansi 
+* Med - WS command show sleepers based on show sleepers option toggle
+* Med - Add possessive detect to CmdPose object referencing
+* Low - Consider updating and adding more unit-tests. (???)
+* Low - Add NPC combat from the new turn-based Evennia combat contrib.
+* Low - seek/fetch action allow "starts with" matches, seek using GPS min/max rangeooc
 
 ## Med: Custom Action messages including Gender Pronoun Support
 (Needs User Stories, Requirements, Design)
@@ -178,18 +170,13 @@ Low _(may want to recreate this entirely since this is more about Evennia)_ - ##
 * Phase 2 of say improvements - See [[Say]] command - Med
 * Phase 3 - including advanced say, emotes, and more roll-playing and social features. - Low
 
-
-### Tasks:
+### Misc Tasks:
 
 * edit the "locks" table in @chan/list to something more understandable to the average person.
 Fix the "locks" table to something more understandable to everyday folks - Rulan? - Med
-
 * Message seen by people on the path when others pass by quickly:  caller.location.msg_contents("%s moves by you on the way to %s." % (caller.name, destination.name), exclude=caller) - Low
-
 * Rework !channel command - needs updating to work with wclient branch.  Temporarily lowered permissions to use !channel (Prevent error message)  - Tria -Med
-
 * annotation function in inlinefuncs.py -low
-
 * Add a generic verb/message response, inline functions, also clean up the power posing command.  Go verb: Go <exit>
 * More verbs and generic verb/message. Include sit, stand, eat, and drink.
 
@@ -197,11 +184,3 @@ Fix the "locks" table to something more understandable to everyday folks - Rulan
 
 Project Sub-Groups: Games, Combat, Survival, RP
 
-* Pose code cleanup and creation of modules or modularization.
-
-***
-
-___
-
-### Pose
-* rebooted pose command.
