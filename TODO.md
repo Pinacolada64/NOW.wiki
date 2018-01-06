@@ -10,8 +10,8 @@ Development "To Do" list and status:
 > TypeError: 'NoneType' object is not iterable
 User input was: 'change'.
 6. Added `change desc` and `change desc to` parsing to edit object's description.  Several users attempted this parse.
-1. Want to see yourself listed in `glance` ?  Try it with the new /all option.
-2. Slight tweaks to connect/login experience. Connect screen isn't shown when auto-logging in. It doesn't appear unless the connection is idle for 0.6 seconds, giving it a sort of old style BBS look.  Connect screen is also less verbose.
+1. Want to see yourself listed in `glance` ?  Try it with the new /all option.  As with any option, you can use the first letter or two for short, so `glance/a` works.
+2. Slight tweaks to connect/login experience. Connect screen isn't shown when auto-logging in. It doesn't appear unless the connection is idle for 0.6 seconds, giving it a sort of old style BBS loading look.  Connect screen is also now less verbose.
 
 
 # READY to TEST/VERIFY
