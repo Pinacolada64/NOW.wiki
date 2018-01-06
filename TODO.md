@@ -3,13 +3,16 @@ Development "To Do" list and status:
 # Recent changes 
 **(2018 week 1)**
 1. If you see (or have seen) an error or message regarding `__unloggedin_look_command`, don't bother to report and don't be concerned. It's Evennia-related development.
-2. WHO for regular users now sorts alphabetically by character name. For superusers, WHO sorts by account name. (Pre-login WHO is still in order by arrival.)
-3. Small tweek to `sweep` allows staff to sweep objects remotely. If you want something within reason swept, but can't, just ask.
-4. For staff, `locate` command (an alias of find) gives the location of an object (if it has a location - it might be in "Nothingness") in addition to its name, aliases, and database number.  For users, if you've misplaced something, just ask and we can probably find it.
-5. Fixed new character typing `change` command for first and second time causing error message. Error occurred only on new character and only when typing `change` without any parameters the first two times. Reproduced on test server and fix tested/verified good.
+1. WHO for regular users now sorts alphabetically by character name. For superusers, WHO sorts by account name. (Pre-login WHO is still in order by arrival.)
+1. Small tweek to `sweep` allows staff to sweep objects remotely. If you want something within reason swept, but can't, just ask.
+1. For staff, `locate` command (an alias of find) gives the location of an object (if it has a location - it might be in "Nothingness") in addition to its name, aliases, and database number.  For users, if you've misplaced something, just ask and we can probably find it.
+1. Fixed new character typing `change` command for first and second time causing error message. Error occurred only on new character and only when typing `change` without any parameters the first two times. Reproduced on test server and fix tested/verified good.
 > TypeError: 'NoneType' object is not iterable
 User input was: 'change'.
 6. Added `change desc` and `change desc to` parsing to edit object's description.  Several users attempted this parse.
+1. Want to see yourself listed in `glance` ?  Try it with the new /all option.
+2. Slight tweaks to connect/login experience. Connect screen isn't shown when auto-logging in. It doesn't appear unless the connection is idle for 0.6 seconds, giving it a sort of old style BBS look.  Connect screen is also less verbose.
+
 
 # READY to TEST/VERIFY
 **  (Comment the entry after testing/verifying)**
@@ -43,12 +46,14 @@ Instead of being hardcoded,
 1. Welcome art URL
 
 ## Low:
-Nothing currently
+Any of the recent changes.  Sometimes bugs get added unintentionally.
 
 # To Code:
 
 ## HIGH
-about => Move to account level and extend, +prelogin "about" 
+about => Move to account level and extend, +prelogin `about`
+What pre-login things should we list in the pre-login about output?
+Should we also offer a lesser version of `about <character>` so users can see details about characters they see listed in `who` ?
 
 ## Medium
 ### Clothing Upgrades
