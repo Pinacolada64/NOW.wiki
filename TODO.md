@@ -13,7 +13,7 @@ User input was: 'change'.
 
 # READY to TEST/VERIFY
 **  (Comment the entry after testing/verifying)**
-## High
+## HIGH
 ### BUILD Command
 1. Build (Show Design)   `build/verbose <buildname>`
 1. Build (Create Design) `build/run <buildname>`
@@ -47,44 +47,47 @@ Nothing currently
 
 # To Code:
 
-## Med
+## HIGH
+about => Move to account level and extend, +prelogin "about" 
+
+## Medium
 ### Clothing Upgrades
 1. Add "wear/remove" as a verb on clothes objects instead of a global character command.
 1. For "wear", this requires more complex verb parsing than currently implemented, but "remove" could be implemented first.
 1. Bug in `wear` command when wearing multi-worded named clothing.  Possibly mitigated by adding a display article (a, an, the) to the name that's not actually part of the object name.
 
-## Low
+Have a development branch for quicker testing and reverting back to working code.
+
+- `@alias` => `@name/alias` (Consolidate @alias command - confused with "alias"/nick command)
+
+
+
+## low
 ### Build (Selected Areas)
 Use a build plan file, but only build sections by building only certain ranges
 ### Build (Prompt for updates)
 When repeating a build run from a plan file, prompt before updating any aspect of the in-world build from the plan file.
 
-***
-**Below this line needs more organizing**
+Error checking of roll command for non-values
 
-High - about => Move to account level and extend, +prelogin "about" 
-
-Med - Have a development branch for quicker testing and reverting back to working code.
-
-Med - `@alias` => `@name/alias` (Consolidate @alias command - confused with "alias"/nick command)
-
-Low - Error checking of roll command for non-values
-
-Low - SU poses #dbref to all, when objects should not include #dbref to others.
+ - SU poses #dbref to all, when objects should not include #dbref to others.
 (Maybe consider this a feature -- users know who's a superuser.)
 
-Low - Add an /undo to desc command (writes to object's .ndb.desc to keep the last edit state)
+ - Add an /undo to desc command (writes to object's .ndb.desc to keep the last edit state)
 
-Low - More work in grid rooms, regarding following/riding, and teleporting in (use breadcrumbs for teleporting into grid rooms).
+ - More work in grid rooms, regarding following/riding, and teleporting in (use breadcrumbs for teleporting into grid rooms).
 
-Low - Some older objects do not have a drop lock. Also, drop locks should contain a contain/holding check, because a character cannot drop something not being held, so should not be given the option to.
+ - Some older objects do not have a drop lock. Also, drop locks should contain a contain/holding check, because a character cannot drop something not being held, so should not be given the option to.
+
+***
+**Below this line needs more organizing**
 
 # PLANNED
 ## Medium
 * Show examples of how the MENU based command will look on What's been Implemented
 * Allow Claim to connect Room and become  (Needs User Stories, Requirements, Design)
 * Fixing weapon classes (They become a tool class)
-## Low
+## low
 * Add Morphing / Changing States
 
 # SUGGESTED
@@ -92,12 +95,12 @@ Low - Some older objects do not have a drop lock. Also, drop locks should contai
 * Help Ansi / Help Color brings up @color ansi 
 * WS command show sleepers based on show sleepers option toggle
 * Add possessive detect to CmdPose object referencing
-## Low
-* Consider updating and adding more unit-tests. (???)
-* Add NPC combat from the new turn-based Evennia combat contrib.
-* seek/fetch action allow "starts with" matches, seek using GPS min/max range
 
-## Med: Custom Action messages including Gender Pronoun Support
+Accounts and channels need permissions/locks updated.
+Enumerate them in batchcode, just like the tangibles.
+DONE: channels' lock permissions updated via web admin (Only 3 channels)
+
+## Custom Action messages including Gender Pronoun Support
 (Needs User Stories, Requirements, Design)
 So far: subject, target, and others should be the 3 audiences shown different parts of these messages
 **Example **"You set ohug message on  Tricuspa to: "Tricuspa coalesce around {target} to provide kindness, strength and protection."."
@@ -116,13 +119,32 @@ CHANGE/verb hug <- Gives all 5 hug messages and mentions(counts) custom messages
 7 HUG--   What {others} see on hug fail
 ```
 
+@mail needs a viewable sent list and delete sent mail feature,
+and a less verbose new mail check.
+You seem to want to talk to someone, but I can't see whom.
+
 Verb parsing:
 {subject} [verb modifier (adverb)] {verb} [verb modifier (preposition)] [target modifier (preposition)] [article] [modifier (adjective)] {target} [preposition] [article] {tool}
 {others} observe.
 
+
+Clean old and duplicate attributes (mainly from characters)
+ 
+Can't use @objects (and some other commands) while @ooc or puppeting an NPC
+(Some of Evennia default commands are on CHARACTER instead of ACCOUNT).
+
+
+## low
+* Consider updating and adding more unit-tests. (???)
+* Add NPC combat from the new turn-based Evennia combat contrib.
+* seek/fetch action allow "starts with" matches, seek using GPS min/max range
+Read Trinity pdf "Starts on Page 233" for examples of conflict resolution
+"159-161 seems to summarize the basics"
+
+#
 verbs: Verb calls default method, named method, or custom code method.
 
-Med: (Report/PR an Evennia issue)
+Medium: (Report/PR an Evennia issue)
 Find the cause of this bug, using Evennia's built-in dice rolling:
 ```
 Traceback (most recent call last):
@@ -133,26 +155,10 @@ Traceback (most recent call last):
 IndexError: tuple index out of range
 User input was: 'roll 0d0'.
 ```
-
-Med - Accounts and channels need permissions/locks updated.
-Enumerate them in batchcode, just like the tangibles.
-DONE: channels' lock permissions updated via web admin (Only 3 channels)
  
-Medium - @mail needs a viewable sent list and delete sent mail feature,
-and a less verbose new mail check.
-You seem to want to talk to someone, but I can't see whom.
- 
-Medium - Clean old and duplicate attributes (mainly from characters)
- 
-Medium - Can't use @objects (and some other commands) while @ooc or puppeting an NPC
-(Some of Evennia default commands are on CHARACTER instead of ACCOUNT).
+low - @script and @scripts combine (Task for Evennia contributors to do)
 
-LOW (Downtime) -Read Trinity pdf "Starts on Page 233" for examples of conflict resolution
-"159-161 seems to summarize the basics"
-
-LOW - @script and @scripts combine (Task for Evennia contributors to do)
-
-Low:
+low:
 Color codes in names: Color codes should not be allowed as the name of a tangible because that makes the tangible unsearchable by name, but a feature to allow displaying color codes can be added. Perhaps in messages['name']
 |530P|520y|510ro|500pr|510is|520m|221at|021i|023c
 |044T|344w|244i|144n|=zk|244l|444i|044n|344g
@@ -165,17 +171,17 @@ Initially, web is for OOC actions and viewing status, but can expand to OOC buil
 ## In-game
 Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to operate characters to interact with each other and their surroundings.
 
-Low _(may want to recreate this entirely since this is more about Evennia)_ - ### Tutorial world cleanup: Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items:
+low _(may want to recreate this entirely since this is more about Evennia)_ - ### Tutorial world cleanup: Tutorial items in non-tutorial rooms cause errors.  Best solution - remake tutorial items:
 
 * Changing color scheme to match NOW (the tutorial class rooms become standard class to inherit standard color scheme.)
 
 * Implement an "attack" command to kill mobs/other players.  (Battle system being tested. Battles/attacking/aggressive mobs only allowed in specific tagged rooms or wilderness areas.) - Low
 
-## **Low:** Work on mini-games for player engagement similar to Pyroto/Ahknet
-1. Apples to Apples - From a limited hand of "red apple" nouns, a judge calls out "green apple" an adjective.  As many players through in a red the judge decides which is the best answer for the green.
-1. Voting Game - Sort of a reverse Apples to Apples a Phrase is stated and players vote for another player that would most fit that phrase.
-1. Engage - Have a percentage of players "Do Something" within a given amount of time and reward all those that  participated if they are successful.
-
+## **low:** Work on mini-games for player engagement similar to Pyroto/Ahknet
+Scoring – Pascal’s Triangle 1 + 2 (3, 5, 8, 13, 21, 34, 55, 89, 144 etc.).  Players “level up” once they exceed the max number in the triangle, there score resets to zero and they attempt to achieve the next number in the triangle.  Some game examples to score points.
+1. **Apples to Apples** - Apples to Apples - From a limited hand of nouns [7]  "red apples", a judge calls out an adjective "green apple". As many players throw in a red, the judge then decides which of the nouns the best answer is for them.
+1. **Voting Game** - Sort of a reverse Apples to Apples, a phrase is stated that could define someone and players vote for someone (may be themselves) that would most fit that phrase.  The votes are then counted, the highest vote wins the point, in the case of a tie the judge decides from the tie.
+1. **Engage** - Have a percentage of players participating "Do Something" giving limited amount of time, reward all those that participated if they are successful in reaching the percentage.
 
 
 ### Pose
