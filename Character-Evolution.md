@@ -24,7 +24,7 @@ The character and character's home can be described.
 1. Maybe it's time to set a species for this character with `change species to Bactrian`
 1. Or this character needs a gender now, so `change gender to Mars`
 1. The character can go to the home room if it has wandered, with the command `room`  
-1. and `desc/room <room description>` can be done.
+1. and `desc/room <room description>` can be done there, once back in the home room.
 
 # Set out to see the world, or host a guest
 1. Feel free to `summon <someone>` to your newly decorated room, or if someone is in a public place you'd like to go, try `join <someone>` to go to them. Just `enter` the portal when it arrives.
