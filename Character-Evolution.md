@@ -27,4 +27,4 @@ The character and character's home can be described.
 1. and `desc/room <room description>` can be done there, once back in the home room.
 
 # Set out to see the world, or host a guest
-1. Feel free to `summon <someone>` to your newly decorated room, or if someone is in a public place you'd like to go, try `join <someone>` to go to them. Just `enter` the portal when it arrives.
+1. Feel free to `summon <someone>` to your newly decorated room, or if someone is in a public place you'd like to go, try `join <someone>` to go to them. Just `enter portal` when it arrives.
