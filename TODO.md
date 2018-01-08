@@ -15,7 +15,7 @@ Development "To Do" list and status:
 1. (Low, but related) - Build (Overwrite/Update Design by running again) 
 
 ### SET COMMANDS
-**Untested** Please test and put feedback here.
+**Tested** Please put feedback here.
 Set => change/clear/show command per Tria  (Much of the functionality is completed)
 See: https://github.com/Pinacolada64/NOW/wiki/commands#configuration
 
@@ -24,7 +24,7 @@ To Add (still needs to be coded):
 * CHANGE/name
 
 ### Global Dice
-**Untested** Please test and put feedback here.
+**Tested** Please put feedback here.
 **Need more input from Tria, as to why this is set HIGH priority**
 CmdRoll is a session global that accepts xdy with no +/- modifier or condition for success/fail.
 
