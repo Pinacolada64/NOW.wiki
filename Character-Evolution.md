@@ -1,6 +1,6 @@
 # Creation
 The first character for an account is made when the account is created.
-It is given the name of the account.
+It is given the name of the account, but the character can later be renamed without changing the account name.
 
 **Example**
 
