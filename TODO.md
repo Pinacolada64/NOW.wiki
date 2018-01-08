@@ -1,28 +1,21 @@
 Development "To Do" list and status:
 
 # Recent changes 
-**(2018 week 1)**
-1. If you see (or have seen) an error or message regarding `__unloggedin_look_command`, don't bother to report and don't be concerned. It's Evennia-related development.
-1. WHO for regular users now sorts alphabetically by character name. For superusers, WHO sorts by account name. (Pre-login WHO is still in order by arrival.)
-1. Small tweek to `sweep` allows staff to sweep objects remotely. If you want something within reason swept, but can't, just ask.
-1. For staff, `locate` command (an alias of find) gives the location of an object (if it has a location - it might be in "Nothingness") in addition to its name, aliases, and database number.  For users, if you've misplaced something, just ask and we can probably find it.
-1. Fixed new character typing `change` command for first and second time causing error message. Error occurred only on new character and only when typing `change` without any parameters the first two times. Reproduced on test server and fix tested/verified good.
-> TypeError: 'NoneType' object is not iterable
-User input was: 'change'.
-6. Added `change desc` and `change desc to` parsing to edit object's description.  Several users attempted this parse.
-1. Want to see yourself listed in `glance` ?  Try it with the new /all option.  As with any option, you can use the first letter or two for short, so `glance/a` works.
-2. Slight tweaks to connect/login experience. Connect screen isn't shown when auto-logging in. It doesn't appear unless the connection is idle for 0.6 seconds, giving it a sort of old style BBS loading look.  Connect screen is also now less verbose.
-
+## 2018 week 2
+1. `about` shows that we've switched to the `0.8.0-dev` version, which required an unexpected dependency for the inflect library, so it was installed.
+## Past
+**[2018 week 1](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-1)**
 
 # READY to TEST/VERIFY
 **  (Comment the entry after testing/verifying)**
 ## HIGH
 ### BUILD Command
-1. Build (Show Design)   `build/verbose <buildname>`
-1. Build (Create Design) `build/run <buildname>`
+1. Build (Show Design)   `build/verbose <buildname>` **Tested** Please put feedback here.
+1. Build (Create Design) `build/run <buildname>` **Tested** Please put feedback here.
 1. (Low, but related) - Build (Overwrite/Update Design by running again) 
 
 ### SET COMMANDS
+**Untested** Please test and put feedback here.
 Set => change/clear/show command per Tria  (Much of the functionality is completed)
 See: https://github.com/Pinacolada64/NOW/wiki/commands#configuration
 
@@ -31,9 +24,9 @@ To Add (still needs to be coded):
 * CHANGE/name
 
 ### Global Dice
-CmdRoll is a session global that accepts xdy with no +/- modifier or condition for success/fail.
-
+**Untested** Please test and put feedback here.
 **Need more input from Tria, as to why this is set HIGH priority**
+CmdRoll is a session global that accepts xdy with no +/- modifier or condition for success/fail.
 
 ## Medium
 ### Server Settings 
