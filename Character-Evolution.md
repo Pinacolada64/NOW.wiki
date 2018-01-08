@@ -4,15 +4,19 @@ It is given the name of the account.
 
 **Example**
 
-`create Samual partycamel`
+`create Samuel partycamel`
 
-Now the user can bring Samual to life with
+# Login
+Now the user can bring Samuel to life with
 
-`connect Samual partycamel`
+`connect Samuel partycamel`
 
-to connect to the new Samual character.
+to connect to the new Samuel character.
 
 On first login, the character appears in its own private room to begin life. 
+
+# What can be done?
+`help` lists commands to use to explore the world around the character.
 
 # Describing
 The character and character's home can be described.  
