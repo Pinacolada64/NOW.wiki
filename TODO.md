@@ -2,7 +2,9 @@ Development "To Do" list and status:
 
 # Recent changes 
 ## 2018 week 2
-1. `about` shows that we've switched to the `0.8.0-dev` version, which required an unexpected dependency for the inflect library, so it was installed.
+1. `about` shows that we've switched to the `0.8.0-dev` version, which required an unexpected dependency for the inflect library, so it was installed.  **This is a change, not a bug.** We use develop branch so we can keep with the changes as they come, instead of suddenly at once when Evennia 0.8.0 is released.
+1. When teleporting into a grid room, the object now appears in the location the object was last. In the case of the object's first visit, the object is placed in a "base" location defined by the grid room. This is done in the Grid.last_at method, which was added to deal with this situation.
+1. Fixed bug in Ride. Replaced "Python Generator" code in rider list generation with a simpler version. This bug only appeared when 2 or more riders (not followers) were being moved.
 ## Past
 **[2018 week 1](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-1)**
 
