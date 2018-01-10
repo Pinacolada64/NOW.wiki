@@ -63,6 +63,10 @@ Have a development branch for quicker testing and reverting back to working code
 
 
 ## low
+### Carry capacity limits rider numbers
+* Use the carry capacity weight to limit the number of riders that a character/NPC can carry.
+* This should also affect vehicles carrying passengers, though in a slightly different way.
+* Portals are unaffected - they just work like an exit and don't actually carry anything.
 ### Build (Selected Areas)
 Use a build plan file, but only build sections by building only certain ranges
 ### Build (Prompt for updates)
