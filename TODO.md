@@ -6,6 +6,7 @@ Development "To Do" list and status:
 1. When teleporting into a grid room, the object now appears in the location the object was last. In the case of the object's first visit, the object is placed in a "base" location defined by the grid room. This is done in the Grid.last_at method, which was added to deal with this situation.
 1. Fixed bug in Ride. Replaced "Python Generator" code in rider list generation with a simpler version. This bug only appeared when 2 or more riders (not followers) were being moved.
 1. Added prelogin about command: CmdUnconnectedAbout - and placeholder text (it needs content suggestions).
+1. Fixed a bug in Character at_post_puppet/unpuppet announcing on channels when channels don't yet exist.
 ## Past
 **[2018 week 1](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-1)**
 
@@ -56,6 +57,11 @@ Any of the recent changes.  Sometimes bugs get added unintentionally.
 Any showstopping bugs in game code that cause errors that impact functionality.
 
 ## Medium
+### Unit testing
+#### Command testing
+Adding unit-tests for commands will verify that commands work as intended, and automates testing. No more asking busy users to test commands that have unit tests written.  This will greatly help discover bugs and prevent new bugs from affecting stable working and tested existing commands, as well as speeding development on making new commands and features for them.
+#### Other
+Other areas of game code can be tested, also. The priority for this is currently much lower, but still useful for validating correct operation of fundamental features.
 ### Clothing Upgrades
 1. Add "wear/remove" as a verb on clothes objects instead of a global character command.
 1. For "wear", this requires more complex verb parsing than currently implemented, but "remove" could be implemented first.
@@ -136,7 +142,6 @@ Default choice of Starter Object for
 
 Medium
 ------
-
 -   Show examples of how the MENU based command will look on What's been
     Implemented
 
@@ -227,9 +232,6 @@ User input was: 'roll 0d0'.
 
 low
 ---
-
--   Consider updating and adding more unit-tests. (???)
-
 -   Add NPC combat from the new turn-based Evennia combat contrib.
 
 -   seek/fetch action allow "starts with" matches, seek using GPS min/max range
