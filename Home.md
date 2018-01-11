@@ -11,6 +11,7 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Provide [[commands]] that users are familiar with.
 * Provides a familiarity for folks that are not ready to dive in to it via a portal to [["The Past"]]. 
 * As rooms are maintained and updated they are promoted to the NOW, if desired.
+* Encourage player learning of code and offer ways to improve NOW
 * Primarily a [[Resource Based Economy]] with a monetary "helper" system.
 
 ***
