@@ -18,6 +18,8 @@ On first login, the character appears in its own private room to begin life.
 # What can be done?
 `help` lists commands to use to explore the world around the character.
 
+`change name to Sam` this changes the character's name to Sam - note the account to sign in is still Samuel
+
 # Describing
 The character and character's home can be described.  
 1. `desc <self description>` alternately `change desc to <self description>` works.
@@ -27,4 +29,5 @@ The character and character's home can be described.
 1. and `desc/room <room description>` can be done there, once back in the home room.
 
 # Set out to see the world, or host a guest
+1. Check out `who` is on if they have a # by their name they can might be able to help you further.
 1. Feel free to `summon <someone>` to your newly decorated room, or if someone is in a public place you'd like to go, try `join <someone>` to go to them. Just `enter portal` when it arrives.
