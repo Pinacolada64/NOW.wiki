@@ -95,9 +95,6 @@ Error checking of roll command for non-values
 
  - Some older objects do not have a drop lock. Also, drop locks should contain a contain/holding check, because a character cannot drop something not being held, so should not be given the option to.
 
-***
-**Below this line needs more organizing**
-
 PLANNED
 =======
 
@@ -169,7 +166,7 @@ SUGGESTED
 Medium
 ------
 
--   Help Ansi / Help Color brings up \@color ansi
+-   Help Ansi / Help Color brings up \@color ansi - This doesn't involve coding, just involves setting a help entry for topics `color` and `ansi`.  See `help sethelp`
 
 -   WS command show sleepers based on show sleepers option toggle
 
