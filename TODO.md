@@ -7,6 +7,7 @@ Development "To Do" list and status:
 1. Fixed bug in Ride. Replaced "Python Generator" code in rider list generation with a simpler version. This bug only appeared when 2 or more riders (not followers) were being moved.
 1. Added prelogin about command: CmdUnconnectedAbout - and placeholder text (it needs content suggestions).
 1. Fixed a bug in Character at_post_puppet/unpuppet announcing on channels when channels don't yet exist.
+1. Added `glance/all` to `sense here`, to include self among room contents that character senses.
 ## Past
 **[2018 week 1](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-1)**
 
