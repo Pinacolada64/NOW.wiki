@@ -21,7 +21,8 @@ What pre-login things should we list in the pre-login about output?
 Should we also offer a lesser version of `about <character>` so users can see details about characters they see listed in `who` ?
 
 ### BUILD Command
-1. Build (Show Design)   `build/verbose <buildname>` **Tested** Please put feedback here.
+1. Build (Show Design)   `build/verbose <buildname>` **Tested** - _Tria: I prefer the verbose version when doing the show design - are there any errors it can determine from the script being run, can we make examples to test for such as unmatched or (no exit) as it shows the information? Overall satisfied._
+
 1. Build (Create Design) `build/run <buildname>` **Tested** Please put feedback here.
 1. (Low, but related) - Build (Overwrite/Update Design by running again) 
 
@@ -150,6 +151,8 @@ Medium
 
 -   Add Morphing / Changing States
 
+-   Add Helper toggle - When Helper is TRUE names will appear with a # or specific unicode symbol in WHO
+
 low
 ---
 
@@ -246,6 +249,8 @@ allow displaying color codes can be added. Perhaps in messages['name']
 \|530P\|520y\|510ro\|500pr\|510is\|520m\|221at\|021i\|023c
 \|044T\|344w\|244i\|144n\|=zk\|244l\|444i\|044n\|344g
 
+-   Add ways to to trigger a script on an object (movie mode).
+
 (WEB)
 -----
 
@@ -258,10 +263,10 @@ building.
 
     HTML instead of ASCII PrettyTable function? (Rulan)
 
-### Finer Toggles / Control Panel Settings
+### Refine Dialog box Toggles better Control Panel settings
 
--   Help currently appears as a separate window and currently all LOOK commands
-    (rooms, individuals, object etc.) allow finer control. HELP – LOOK – etc.
+-   `HELP`, `LOOK` currently appears as a separate window along with many commands
+    (rooms, individuals, object etc.).  Allow finer control of settings when selected (sub-boxes or multi-word). WHO(s), HELP, LOOK etc.
 
  (IN-GAME)
 ----------
@@ -269,9 +274,11 @@ building.
 Web client is considered in-game. Telnet/SSL/SSH or other methods in-game are to
 operate characters to interact with each other and their surroundings.
 
-low *(may want to recreate this entirely since this is more about Evennia)* -
-\#\#\# Tutorial world cleanup: Tutorial items in non-tutorial rooms cause
-errors. Best solution - remake tutorial items:
+low 
+---
+### Tutorial world cleanup
+
+Tutorial items in non-tutorial rooms cause errors. Best solution - remake tutorial items: *(may want to recreate this entirely since this is more about Evennia)*
 
 -   Changing color scheme to match NOW (the tutorial class rooms become standard
     class to inherit standard color scheme.)
@@ -279,6 +286,14 @@ errors. Best solution - remake tutorial items:
 -   Implement an "attack" command to kill mobs/other players. (Battle system
     being tested. Battles/attacking/aggressive mobs only allowed in specific
     tagged rooms or wilderness areas.) - Low
+
+### NEW Command: Page
+Allows user to send a remote message privately to each other.
+
+-   Consider limitations (only from specific locations, an allowance, etc.) to let realms prevent "telepathy" when not desired.
+
+-   Keep a log of the conversation (last few things said) similar to text messaging allowing folks to see where they last left off with the other.
+
 
 ### Pose
 
@@ -296,19 +311,24 @@ errors. Best solution - remake tutorial items:
 -   Phase 3 - including advanced say, emotes, and more roll-playing and social
     features. - Low
 
-### Miscleaneous.Tasks:
+### Miscellaneous Tasks:
+
+Medium
+------
 
 -   edit the "locks" table in \@chan/list to something more understandable to
     the average person. Fix the "locks" table to something more understandable
-    to everyday folks - Rulan? - Med
-
--   Message seen by people on the path when others pass by quickly:
-    caller.location.msg_contents("%s moves by you on the way to %s." %
-    (caller.name, destination.name), exclude=caller) - Low
+    to everyday folks - Rulan? 
 
 -   Rework !channel command - needs updating to work with wclient branch.
     Temporarily lowered permissions to use !channel (Prevent error message) -
-    Tria -Med
+    Tria
+
+low
+---
+-   Message seen by people on the path when others pass by quickly:
+    caller.location.msg_contents("%s moves by you on the way to %s." %
+    (caller.name, destination.name), exclude=caller) - Low
 
 -   annotation function in inlinefuncs.py -low
 
