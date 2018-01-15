@@ -6,8 +6,8 @@ Development "To Do" list and status:
 1. Import all default building commands from Evennia into `commands/building.py` for customization with minimal disruption of updates. Since CmdTeleport is for building, it was moved into the module with the rest of the building commands. 
 
 ## Past
-**[2018 week 2](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-2)**
-**[2018 week 1](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-1)**
+* **[2018 week 2](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-2)**
+* **[2018 week 1](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-1)**
 
 # READY to TEST/VERIFY
 **  (Comment the entry after testing/verifying)**
