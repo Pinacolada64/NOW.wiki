@@ -1,5 +1,12 @@
 This page archives changes documented, generally code changes, not content or building changes, however they can be listed in their own area separately.
 # Code changes
+## 2018 week 2
+1. `about` shows that we've switched to the `0.8.0-dev` version, which required an unexpected dependency for the inflect library, so it was installed.  **This is a change, not a bug.** We use develop branch so we can keep with the changes as they come, instead of suddenly at once when Evennia 0.8.0 is released.
+1. When teleporting into a grid room, the object now appears in the location the object was last. In the case of the object's first visit, the object is placed in a "base" location defined by the grid room. This is done in the Grid.last_at method, which was added to deal with this situation.
+1. Fixed bug in Ride. Replaced "Python Generator" code in rider list generation with a simpler version. This bug only appeared when 2 or more riders (not followers) were being moved.
+1. Added prelogin about command: CmdUnconnectedAbout - and placeholder text (it needs content suggestions).
+1. Fixed a bug in Character at_post_puppet/unpuppet announcing on channels when channels don't yet exist.
+1. Added `glance/all` to `sense here`, to include self among room contents that character senses.
 ## 2018 week 1
 1. If you see (or have seen) an error or message regarding `__unloggedin_look_command`, don't bother to report and don't be concerned. It's Evennia-related development.
 1. WHO for regular users now sorts alphabetically by character name. For superusers, WHO sorts by account name. (Pre-login WHO is still in order by arrival.)
