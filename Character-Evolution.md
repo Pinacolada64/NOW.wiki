@@ -17,7 +17,8 @@ On first login, the character appears in its own private room to begin life.
 
 # What can be done?
 > Susie says, "Why would I have known to do a 'sense'?"
-`help` lists commands to use to explore the world around the character.
+
+`help` (or `?`) lists commands to use to _explore the world around the character_.
 
 `change name to Sam` this changes the character's name to Sam - note the account to sign in is still Samuel
 
