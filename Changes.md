@@ -1,5 +1,13 @@
 This page archives changes documented, generally code changes, not content or building changes, however they can be listed in their own area separately.
 # Code changes
+
+## 2018 week 3
+1. CmdAccess groups option moved to hierarchy alias. Instead of typing `access/groups`, now use the command `hierarchy`.
+1. Import all default building commands from Evennia into `commands/building.py` for customization with minimal disruption of updates. Since CmdTeleport is for building, it was moved into the module with the rest of the building commands. 
+1. Imported all admin commands from Evennia into `commands/admin.py` for customization with minimal disruption of updates.
+1. CmdAudit created and placed in a new group of commands for helpstaff in `commands/helpstaff.py`
+1. `@bootme` alias and /boot option added to CmdQuit to kick all other sessions signed in by account.
+1. Beginning process of converting all custom commands to be session-clean, sending response messages to only the initiating session instead of making crosstalk across multi-character single account usage.
 ## 2018 week 2
 1. `about` shows that we've switched to the `0.8.0-dev` version, which required an unexpected dependency for the inflect library, so it was installed.  **This is a change, not a bug.** We use develop branch so we can keep with the changes as they come, instead of suddenly at once when Evennia 0.8.0 is released.
 1. When teleporting into a grid room, the object now appears in the location the object was last. In the case of the object's first visit, the object is placed in a "base" location defined by the grid room. This is done in the Grid.last_at method, which was added to deal with this situation.
