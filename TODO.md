@@ -6,6 +6,7 @@ Development "To Do" list and status:
 1. Tested vehicle navigation by exits, which didn't prove practical for orange (simple) exits.  Vehicle operation needs more design consideration.
 1. Minor database maintenance and editing a few room descriptions to include MXP markup (makes clickable links).
 1. Moved entire MU* to new hardware server from the virtual hosting by fresh install and copying the live database.
+1. Use WELCOME_... from `settings.py`, not hardcoded in other modules. This includes URL to image and text welcomes. 
 
 ## Past
 * **[2018 week 3](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-3)**
