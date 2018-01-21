@@ -2,7 +2,7 @@ Development "To Do" list and status:
 
 # Recent changes 
 ## 2018 week 4
-1. Tested a 0.8 Evennia feature start menu and logging system. It combines both network and server logs into `server/logs/server.log` and seems to increase stability in network<->server traffic over the AMP connection.
+1. Tested a 0.8 Evennia feature start menu and logging system. It combines both network and server logs into `server/logs/server.log` and seems to increase stability in network<->server traffic over the AMP connection. Initial tests were buggy with regard to webclient, but since have been fixed.
 1. Tested vehicle navigation by exits, which didn't prove practical for orange (simple) exits.  Vehicle operation needs more design consideration.
 1. Minor database maintenance and editing a few room descriptions to include MXP markup (makes clickable links).
 1. Moved entire MU* to new hardware server from the virtual hosting by fresh install and copying the live database.
