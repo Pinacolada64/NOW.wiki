@@ -8,6 +8,8 @@ Development "To Do" list and status:
 1. Use WELCOME_... from `settings.py`, not hardcoded in other modules. This includes URL to image and text welcomes. 
 1. Vehicle navigation by exits now works properly after moving orange exit navigation onto rooms to be more like object exits.
 1. Setting up for CmdWho sort and filter options in the near future.  Default sorting is alphabetical.
+1. More session cross-talk fixes, this time in `commands/command.py`
+1. The object-name replacement used in say and pose was moved to a helper function and augmented to not only replace names of things that are in the room, but using the audit history, what was in the room.  This is handy for referencing someone or something that just left the room.
 
 ## Past
 * **[2018 week 3](https://github.com/Pinacolada64/NOW/wiki/Changes#2018-week-3)**
