@@ -8,6 +8,13 @@ Every user story must at some point have one or more acceptance tests, allowing 
 
 Feel free to add your story in an existing or new category role to this wiki page using the format similar to the ones below. Try to use an applicable [user story format](https://en.wikipedia.org/wiki/User_story#Format) to begin an informal and iterative version of [this process](https://upload.wikimedia.org/wikipedia/commons/e/e2/Waterfall_model.svg).
 
+# TESTING
+
+# IMPLEMENTING
+
+# PLANNED
+
+[DRAFTING BOARD G-DRIVE FILE](https://docs.google.com/document/d/1j5Rglq8BZlwKwUO7pV89WKrjmZBfYRHJe9Mqapl9Fzc/edit#)
 
 ## General
 
