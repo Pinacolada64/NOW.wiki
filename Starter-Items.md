@@ -25,7 +25,7 @@ For the Programmer
 
 3.  What are its limits?
 
-4.  Enough help for the Account to be able to use it
+4.  Enough help for the Account to be able to use it effectively.
 
 For the Account
 ---------------
@@ -122,7 +122,23 @@ Sack of Many Things / Tricks
 ----------------------------
 From this sack the owner may draw out things at random by the player.  A random selection of twelve non-tangible items/themes/things along with corresponding tags.  This can be added to from the pool of miscellaneous or added by the player manually.  Its primary purpose is to encourage role-playing.  
 
+-   Why might you pick this Object?
 
+The ultimate tool for improvisational Role-Playing.  Any item drawn from the sack is temporary but intended to allow character to just go with it and make the best (or worst) of the situation.  The account will get their choice between ten (10), twenty (20), or (50) starter random objects to start with.  The sack otherwise has no limits of what may be drawn from it.
+
+-   How to use it?
+
+**Use draw <optional category> from sack**.  As long as there are multiple objects of the same category type an item will be drawn from the sack.  An object which are general types engages the player to improv specific objects giving only the player an idea of what they are drawn while specifics categories will show those all in the area of what the character has drawn.
+
+Here is the [current list](https://docs.google.com/spreadsheets/d/1h220ozEG40zeAGXkToUaT_LNe8Gmx54wFVC_iQjkwQ8/edit?usp=sharing) of the Sack of many Things.
+
+-   What work is required to make it more useful?
+
+The random objects represent lists on the sack object, to expand you simply add more objects to the bag by passing in parameters of what category/categories the object you're adding is in.
+
+-   What are its limits?
+
+The bag does not actually create physical objects, effectively the character is performing an improv to get what they are seeking.  If a GM is involved in the role-playing they are the final word of if it works or not, so best to be entertaining.
 
 Shape-shifting Cloth
 --------------------
