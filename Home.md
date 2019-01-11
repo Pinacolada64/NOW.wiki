@@ -16,25 +16,83 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 
 ***
 
-## Development
-Development Items Go Here - but basically [Evennia](https://github.com/evennia/evennia)'s development follows closely. We want to customize it to be friendly to the old aging MUCK, but also offer new developments.
+2018 Review
+===========
 
+It was a hard year but good things still happened
+-------------------------------------------------
 
-1. Identify ["Major Hangouts"](https://docs.google.com/spreadsheets/d/161L-MJJ1udDKQFDP9vPgh1jsPtQBVJGPDe-piZHDvsE/pubhtml) of Furry MUCK for a basic infrastructure for The Past. These locations will be included
- in [the build map](https://github.com/Pinacolada64/NOW/blob/master/NOWMU/NOW/world/buildmaps/FurryMUCKmap.svg).
-1. Development will occur on Tria's or Amber's laptop and via git from contributors then promoted to LazyLion's VM by Amber after testing.  At this time individuals will be invited to join as needed or desired.
-1. Most discussions will occur on the production on the Dev channel.  The dev channel is logged in order to keep aware of ideas brainstormed or being worked on. Mention feedback, comments, suggestions, error reports, and development ideas and planning there.
-1. [[Community Leaders]] to help define project sub-groups and prioritize needs/wants.
+Amber attempted to train a number of folks on how to start up Evennia, program,
+test and be her support. Tricuspa was going to give up her full-time job in
+order to be able to provide better support the place and Amber. That of course
+didn’t pale out and Amber decided it was time to go for an indefinite period of
+time and work on other personal endeavors. NOW went down for an extended period
+of time as no one seemed to know how to restart it and the password was
+forgotten. It seemed a bit bleak of a year.
 
-***
+Nonetheless dreams still persisted
 
-## Implementation
-Implementations items here: a feature is described, discussed, then eventually implemented.  Older features might be re-created with new or extensible possibilities, like a ride mode that allows leashes, reins, riding on objects, riding sleeping characters.
+A system for building areas was completed by Amber to convert maps from a
+particular program to the standard for Evennia. While it doesn’t automate exits
+it has a GUI front end that makes things easier to create large places.
 
-* Adding and fine tuning character, player, wizard commands.
-* Feel comfortable with what we have and what we can show.
-* Implement reference documentation and improve help so other can easily transition to NOW.
-* Create custom tutorial and walk-thru of how NOW works.
-* Building rooms: Any room can be placed in Space-time (four dimensions) and have a set volume (size), and have different shapes, too.  Any room, even the most basic, optionally have [attributes](Rooms#attributes) such as description, scent, coordinates, size, shape  but can also be free-form,  unmappable, undescribed, and unscented: All attributes are optional. [Rooms can have tags](Rooms#tags) to make searching for specific room types quick and easy.
-* Make sure everyone is on the same page that's working on development to have a clear vision and understand the mission.
-* Open the world up to new folks and ideas.
+Supernormality.net became the domain name and now.supernormality.net the
+location of NOW for easier access to it.
+
+Eventually Tricuspa was able to get to Lazylion and get the password reset to
+production, the database was moved to Tricuspa’s Raspberry PI for 24/7
+development server. J.P. was able to get PYENV to work properly on the Pi.
+
+Tricuspa learned more about documenting processes and began to update parts of
+the Wiki. Nyni was able to get another instance of Evennia working on the
+Raspberry Pi, though the core version which runs would not allow connections to
+it.
+
+Nyni got her first permanent work so was able to get a more powerful PC so she
+could improve her coding skills and have a PC capable of being able to do more
+things and help her with continued learning.
+
+Tricuspa read a number of good books one of which gave her a better grasp of
+Linux, while a couple other taught her a few things about the Raspberry Pi. In
+addition in one of her books it recommended seven traits which she adapted to
+NOW in the hopes of creating a better way for folks to recognize their own
+greatness and perhaps get a better understanding of each other.
+
+So with that 2018 came to an end
+
+2019 Overview
+=============
+
+What to Hope For and Expect
+---------------------------
+
+As we start the New Year more ideas inspire Tricuspa, of what NOW could be.
+After “Reading” the novel *Ready, Player One* she considers making a text
+version of the Oases. Many of the concepts conveyed in the story seem amusing,
+though she admits the book is more like junk food, chock full of eighties
+nostalgia. Nonetheless many of the ideas from the book actually make reference
+to text adventures and more primitive mediums of GUI the protagonist could just
+as well be using text to convey what’s happening – I mean it is a book after all
+and so much of the story require a relatively low set of computer requirement in
+this day and age that a close experience could be created on NOW.
+
+Of course this requires inspired folks, development, developers, programmers and
+the usual set of suspects in order to make NOW a better experience for anyone
+coming to it. Still it gives potential for the future.
+
+What to attempt to accomplish?
+------------------------------
+
+-   Get the Production version of NOW to work on the Development Raspberry Pi
+
+-   Implement the seven attribute system
+
+-   Flesh out thirty two of the zones in the NOW grid
+
+-   Get some folks that will be content to help develop NOW (programmer,
+    designers, writers).
+
+-   Have folks that regularly sign on
+
+Challenges (Coming Soon)
+------------------------
