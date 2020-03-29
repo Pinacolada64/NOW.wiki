@@ -21,12 +21,14 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 Again as we enter a unique time in our world history I come back to this little project that gnaws at me.  I want this to succeed but I have yet to utilize the resources or have a cohesive idea of everything I would like to get a vibrant player base.  Here are some things brought up.
 
 1. Some sort of internal interpreter - since this is primarily a social place being able to show off your prowess seems important to the player base that I have talked to.  This, of course, leads into the security model
-1. * Server Permissions
-1. * Room Permissions
-1. * Personal Permission
-1. * Public Permissions
+* Server Permissions
+* Room Permissions
+* Personal Permission
+* Public Permissions
 1. Programmer Access
-1. * What needs be programmed in - at what level does a player design end and a programmer design start
+* What needs be programmed in - at what level does a player design end and a programmer design begin
+
+These are just the most basic of thoughts that I ponder as I move into a new year.  That and well upgrading to .9.
 
 
 2018 Review
