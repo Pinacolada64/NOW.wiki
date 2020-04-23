@@ -15,6 +15,10 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Primarily a [[Resource Based Economy]] with a monetary "helper" system.
 
 ***
+2020 Talks
+=============
+* Discussions I have had with other to define NOW using Evennia
+[[Jayren April||Jayren202004]]
 
 2020 Wishlist
 =============
