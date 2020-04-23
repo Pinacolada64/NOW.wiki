@@ -18,7 +18,7 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 2020 Talks
 =============
 * Discussions I have had with other to define NOW using Evennia
-[[Jayren April||Jayren202004]]
+[[Jayren April|Jayren202004]]
 
 2020 Wishlist
 =============
