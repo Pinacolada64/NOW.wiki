@@ -15,6 +15,10 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Primarily a [[Resource Based Economy]] with a monetary "helper" system.
 
 ***
+2020 Migration
+==============
+A new series of volunteers have decided to take on the cause and help me with NOW.  We are going to move the code base to 0.9 by August and start migrating the customization over that make NOW unique from its Evennia brethren.  0.9 represents a big change going from Python 2 to Python 3 as well as new version of Django and many other things.  We hope it will be seamless but with those of you watching feel free to pop in and come to talk and help.
+
 2020 Talks
 =============
 * Discussions I have had with other to define NOW using Evennia
@@ -34,6 +38,39 @@ Again as we enter a unique time in our world history I come back to this little 
 
 These are just the most basic of thoughts that I ponder as I move into a new year.  That and well upgrading to .9.
 
+2019 Overview
+=============
+
+What to Hope For and Expect
+---------------------------
+
+As we start the New Year more ideas inspire Tricuspa, of what NOW could be.
+After “Reading” the novel *Ready, Player One* she considers making a text
+version of the Oases. Many of the concepts conveyed in the story seem amusing,
+though she admits the book is more like junk food, chock full of eighties
+nostalgia. Nonetheless many of the ideas from the book actually make reference
+to text adventures and more primitive mediums of GUI the protagonist could just
+as well be using text to convey what’s happening – I mean it is a book after all
+and so much of the story require a relatively low set of computer requirement in
+this day and age that a close experience could be created on NOW.
+
+Of course this requires inspired folks, development, developers, programmers and
+the usual set of suspects in order to make NOW a better experience for anyone
+coming to it. Still it gives potential for the future.
+
+What to attempt to accomplish?
+------------------------------
+
+-   Get the Production version of NOW to work on the Development Raspberry Pi
+
+-   Implement the seven attribute system
+
+-   Flesh out thirty two of the zones in the NOW grid
+
+-   Get some folks that will be content to help develop NOW (programmer,
+    designers, writers).
+
+-   Have folks that regularly sign on
 
 2018 Review
 ===========
@@ -79,39 +116,3 @@ greatness and perhaps get a better understanding of each other.
 
 So with that 2018 came to an end
 
-2019 Overview
-=============
-
-What to Hope For and Expect
----------------------------
-
-As we start the New Year more ideas inspire Tricuspa, of what NOW could be.
-After “Reading” the novel *Ready, Player One* she considers making a text
-version of the Oases. Many of the concepts conveyed in the story seem amusing,
-though she admits the book is more like junk food, chock full of eighties
-nostalgia. Nonetheless many of the ideas from the book actually make reference
-to text adventures and more primitive mediums of GUI the protagonist could just
-as well be using text to convey what’s happening – I mean it is a book after all
-and so much of the story require a relatively low set of computer requirement in
-this day and age that a close experience could be created on NOW.
-
-Of course this requires inspired folks, development, developers, programmers and
-the usual set of suspects in order to make NOW a better experience for anyone
-coming to it. Still it gives potential for the future.
-
-What to attempt to accomplish?
-------------------------------
-
--   Get the Production version of NOW to work on the Development Raspberry Pi
-
--   Implement the seven attribute system
-
--   Flesh out thirty two of the zones in the NOW grid
-
--   Get some folks that will be content to help develop NOW (programmer,
-    designers, writers).
-
--   Have folks that regularly sign on
-
-Challenges (Coming Soon)
-------------------------
