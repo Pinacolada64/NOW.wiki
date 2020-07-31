@@ -1,37 +1,98 @@
-# Achievement System
+Achievement System
+==================
 
-NOW expands the basic concepts of an MU* however command familiarity can take some time.  Learning new commands as well as understanding how NOW operates from a player perspective is important for getting use to some of the ways NOW works.  An achievement system is common in many games to give a player in an open-world an idea of what is available to them.
+NOW expands the basic concepts of an MU\* however command familiarity can take
+some time getting used to. Learning the new commands as well as understanding
+how NOW operates from a player perspective.
 
-Below are some examples of deeds that will be achievable by the player.  Which ones merit rewards in the ways of either additional commands or actual rewards will be determined at a later date. 
+Achievement system are common in many games to give a player in an open-world an
+idea of progress and what is available to them.
 
-In general the idea is to combine like command with the appropriate achievements so that an account may go through a sequence to acquaint themselves with the commands.
+Below are some examples of deeds that may be achievable by the player or their
+character. In general the idea is to combine like command with the appropriate
+achievements so that an account may go through a sequence to acquaint themselves
+with the commands.
 
-# General Understanding of Evennia Principles - The Newbie of NOW
-* How would you describing yourself? **CMD Desc**
-* * Setting Sdesc for RP rooms
-* * Set other identifying traits.
-* Toggling Player Controls
-* * Follow something
-* * Lead others
-* _Find and settle into a  place
-* _Setting a reaction to something another player does to your character._
-* _Identifying someone in RP rooms and associating a name with them_
+A Newbie of NOW
+---------------
 
-# Citadel Themed Achievements
-* Architect - Build two structure that periodically get visited by more than two users
-* Artist - Renovate three descriptions on any maps
-* Crafter - Create three things
-* Merchant - _Sell five goods_
-* Soldier - _Participate in three battles in any realm_
- 
+Get a general understanding of Evennia principles
 
-# The Great and Powerful Builder Quests
-* Three Crayons- **MAT Desc**
-* Can You Fix This - **MAT Examine**
+-   How would you describing yourself? **CMD Desc**
 
-# Survival Underway on NOW (SUN)
-* _Find the area for your plant._
-* _Grow your first crop._
-* _Make it through your first week in NOW realm and survive._
-* _Make something from acquired resources_
-* _Lose something and find it again_
+-   Setting Sdesc for Secret ID for RP rooms
+
+-   Add traits to your character
+
+-   Player Controls / Toggles – what they do
+
+-   Verb Use - Follow something, Lead others
+
+-   *Set a reaction to something another player does to your character*
+
+-   Find where the action (or chat) is
+
+-   *Identifying someone in Secret ID - RP rooms and associate a name with them*
+
+-   *\@IC - another thing*
+
+Citizen – Residency / Achievements
+----------------------------------
+
+In order to have a home anywhere in NOW one must fulfill “jobs” on a regular
+basis. Here are a few examples of those
+
+-   Assessor – You will be expected to visit permanent structure and record
+    their usage
+
+-   Buyer –You will be expected to bring an object, typically daily to a place.
+    This time must be a publicly obtainable item not someone’s personal item.
+    This item gets destroyed and added to the places inventory
+
+-   Courier/Delivery – You will be expected to deliver a mail to another player
+    while they are on.
+
+-   Detective – Periodically you will be expected to find a “sleeping” character
+    that is an area that is not private – \*Sleeper Revealer
+
+Citadels Themed Achievements
+----------------------------
+
+Based on the Citadel game – where there are many roles
+
+-   Architect - Build two structure that periodically get visited by more than
+    two other characters
+
+-   Artist – Beautify / Renovate three descriptions on any maps \*Set desc locks
+
+-   Crafter - Create three unique things
+
+-   King/Queen – Become ruler of a land in NOW
+
+-   Merchant – *Develop a trade route between businesses*
+
+-   Soldier - *Participate in three battles in any realm*
+
+Survival Underway in the NOW (SUN)
+----------------------------------
+
+-   *Find an area to homestead and establish your edible plant.*
+
+-   *Grow and protect the crop.*
+
+-   *Make something from acquired resources*
+
+-   *Retrieve something lost or stolen*
+
+-   *Protect the areas from invasion/destruction*
+
+The Great and Powerful Builder Quests
+-------------------------------------
+
+A prerequisite if you want your own free standing structure
+
+-   What is your unique shop / location / where
+
+-   How do you plan on bring in other players
+
+-   What is the purpose of the place
