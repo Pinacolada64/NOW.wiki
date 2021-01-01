@@ -15,9 +15,22 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Primarily a [[Resource Based Economy]] with a monetary "helper" system.
 
 ***
+
+2020 Retrospective
+==================
+As we put this year to an end, I can say that this has been one of the more fortunate years NOW has seen, I had two folks engage with getting us up to 0.9 - this meant a lot to me.  The personal year on the contrary like probably many of other folks brought a lot of sadness.  ''Shaia'' however is a new shining star to help get NOW up to date, though she gives me things to think about as the code continues.
+* We learned of the shortcoming of Evennia as a whole such as it non player/builder oriented system, many of those folks familiar with MUCK talk about the lack of functionality - nonetheless when I bring up the Why and What would make it, I rarely get an answer.
+* I've got some goals to accomplish this year, filling out the ''Menus'' being the big one, but also determining the primitives needed for a survival oriented games.
+* Emotionally folks have been supportive and popped on in, though limited stays but give a helpful nod so that's nice.
+* Shaia is on all the times so the place is never empty which is nice in case someone pops in - try using the PUB to get your message over
+* We now need folks with the more MUD experience that have played in survival games to perhaps help us along, though again NOW is meant to be Social and MUDs in different places
+
+**So here I say to a shiny 2021 where we start building a game and a player base for folks to enjoy**
+
 2020 Migration
 ==============
 A new series of volunteers have decided to take on the cause and help me with NOW.  We are going to move the code base to 0.9 by August and start migrating the customization over that make NOW unique from its Evennia brethren.  0.9 represents a big change going from Python 2 to Python 3 as well as new version of Django and many other things.  We hope it will be seamless but with those of you watching feel free to pop in and come to talk and help.
+
 
 2020 Talks
 =============
