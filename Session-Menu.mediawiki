@@ -8,12 +8,13 @@ The session menu control aspects about your connection to NOW these are typical 
 * Idle:	
 
 ==Dynamic / Adjustable Information==
+T - Top 
 # View Session Information – Shows Session Details / OPTION
 # SCREENREADER – Toggles Text for Screen Readers (accessibility)
 # ANSI – Toggles Basic Color 
 # XTERM256 – Toggles Advanced Color
-# NO COLOR – Toggles so that no color display code are posted
-#. KEEP ALIVE – Attempts to hold  connection
+# NO COLOR – Toggles so that no color display code is posted
+#. KEEP ALIVE – Attempts to hold the connection
 X - Exit
 
 
