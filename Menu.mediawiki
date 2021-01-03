@@ -1,0 +1,17 @@
+= Menu =
+Menu provides a simplified way to edit information for the user of NOW.  Each menu will provide information based on the common aspects followed by options to change the more salient.
+
+== Submenus ==
+
+; [[Session Menu|Session]]
+: Session relates to the connection to NOW the behind the scenes as it were
+
+; [[Account Menu|Account]]
+: Account relates to the individual using NOW - here you will find abilities to adjust second-factor authentication if needed and other information that help you the individual connect to NOW
+
+; [[Character Menu|Character]]
+: This relates to the character that are most commonly controlled by the player whether they be player character or non-player characters
+
+; [[Crafter-Menu|Craft]]
+: Craft are object that the player owns and control starting with their starter item a player begins with, this will lead to submenu of the items, some items the player may change other they may not have control of
+
