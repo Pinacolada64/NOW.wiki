@@ -15,7 +15,34 @@ NOW stands for "Novel Online World" and is the prototype for future text based w
 * Primarily a [[Resource Based Economy]] with a monetary "helper" system.
 
 ***
+2021 Retrospective
+==================
+Another year has passed since we have checked out NOW, and while we didn't accomplish much in the code base, we did start exploring things further.  We had a number of blind folks visit NOW and look at the MENU as something encouraging and being an accessibility helper.  We tried simulating what might be an example of the interface for the starter world.
 
+**General**
+* Enterprise (Business) Requirements - Why we need this
+* Functional Requirements - How things should be done / requisites 
+* Garden (Spawner) - Something that grows things to build other things (see below)
+* Cookbook (Crafter) - What happens when you mix things
+* Message Board (In house system) - Similar to Discord style
+* 🪨  Rock, Paper, Scissors, Spock, Lizard
+* 🌉  Room of Requirement
+* 🗼  Views (to other places/zones)
+
+**How about tutorial ideas**
+
+1. Wake up and get Desced
+1. Get to School 🏫
+1. Homeroom
+1. M E 🦾 
+1. Lunch - Clubs/Exploration
+1. Secrets of the Universe 🧑‍🔬  / 🐺 
+1. After School Special
+1. Where do I go from here 
+
+And finally, there was the inspiration - at a cost for one of the first mini-games **Hello Goodbye, Treasure** - but more on that later
+
+***
 2020 Retrospective
 ==================
 As we put this year to an end, I can say that this has been one of the more fortunate years NOW has seen, I had two folks engage with getting us up to 0.9 - this meant a lot to me.  The personal year on the contrary like probably many of other folks brought a lot of sadness.  ''Shaia'' however is a new shining star to help get NOW up to date, though she gives me things to think about as the code continues.
