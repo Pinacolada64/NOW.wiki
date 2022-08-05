@@ -1,6 +1,11 @@
 This page archives changes documented, generally code changes, not content or building changes, however they can be listed in their own area separately.
 # Code changes
 
+## 2022 June / July
+1. Re-implementation of the Sense command
+1. Allow Senses to be assigned by player "look-traps"
+1. Allow certain senses to be detected by Target of sense
+
 ## 2018 week 3
 1. CmdAccess groups option moved to hierarchy alias. Instead of typing `access/groups`, now use the command `hierarchy`.
 1. Import all default building commands from Evennia into `commands/building.py` for customization with minimal disruption of updates. Since CmdTeleport is for building, it was moved into the module with the rest of the building commands. 
