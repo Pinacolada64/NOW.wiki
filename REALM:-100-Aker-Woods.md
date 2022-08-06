@@ -16,7 +16,7 @@ Role-playing this realm is intended for General Audiences and primarily a social
 
 Player may be allowed to play different roles inside the world of preexisting conditions.  A score may be tabulated on the character for those that play the role (account) and Voted "[Conventional](https://github.com/Pinacolada64/NOW/wiki/REALM:-100-Aker-Woods#Conventional)" and "[Innovative](https://github.com/Pinacolada64/NOW/wiki/REALM:-100-Aker-Woods#Innovative)" (see below).  Preference of taking control may be offered to someone that has more "experience"/higher scores than another player, but not before being warned that someone is currently playing.  Additionally puzzle solves may "provide" the permissions to control additional NPCs.
 
-Concerns / Challenges
+_Concerns / Challenges_
 1. Are votes allocated weekly
 1. What to do with votes received if not given at the time of RP (or vote not available / expended)
 1. Maybe Color Code different players
@@ -27,7 +27,7 @@ Concerns / Challenges
  
 ## Puzzle Solving
 
-Concerns / Challenges
+_Concerns / Challenges_
 * Canon Adventures - Hunt for Honey, Stuck in a Hole, Growing Successful, A Word of Advice 
 * Extended Adventures
 
