@@ -14,7 +14,7 @@ Role-playing this realm is intended for General Audiences and primarily a social
 
 ### "Named" Player Character control (NPC)
 
-Player may be allowed to play different roles inside the world of preexisting conditions.  A score may be tabulated on the character for those that play the role (account) and Voted "[[Conventional|#Conventional]]" and "[[Innovative|#Innovative]]" (see below).  Preference of taking control may be offered to someone that has more "experience"/higher scores than another player, but not before being warned that someone is currently playing.  Additionally puzzle solves may "provide" the permissions to control additional NPCs.
+Player may be allowed to play different roles inside the world of preexisting conditions.  A score may be tabulated on the character for those that play the role (account) and Voted "[Conventional](https://github.com/Pinacolada64/NOW/wiki/REALM:-100-Aker-Woods#Conventional)" and "[Innovative](https://github.com/Pinacolada64/NOW/wiki/REALM:-100-Aker-Woods#Innovative)" (see below).  Preference of taking control may be offered to someone that has more "experience"/higher scores than another player, but not before being warned that someone is currently playing.  Additionally puzzle solves may "provide" the permissions to control additional NPCs.
 
 Concerns / Challenges
 1. Are votes allocated weekly
