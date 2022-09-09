@@ -17,13 +17,14 @@ Evennia allows for building by builder level players (and higher), however for t
 > * Due to Evennnia features slow posting is required
 
 # How You Do It
+Its a good idea to draw out the map you are using or build it using an online resource
 
 ## Understanding the Commands
 
 Build Tag Required
 * confind :  Validates if Build Tag exists
-* conbuild : Conditionally Builds *and Teleport* to a Room **also removes** any exits connected with buildingname
-* conteleport : Teleport to a Room
+* conbuild : Conditionally Builds *and Teleport* to the room **also removes** any exits connected with buildingname
+* conteleport : Teleport to a room that has already been created with conbuild
 * conopen /<open syntax/exits/>=/<Build Tags/> : Opens a standard exit, include comma separated aliases
 * conexit /<simple directions e.g. North, South, Up, E, W/>=/<Build Tags/> : Opens a simple exit
 
@@ -32,7 +33,8 @@ Does NOT Use Build Tag
 > * condesc ... : _No equal sign_ applies a description to the room similar to `desc/room`
 
 
-## Example "Circus" (case sensitive) is an authorized `TAG`for the builder
+## Example 
+### "Circus" (case sensitive) has been authorized as a`TAG`for the builder
 1. `conbuild build:Circus build_id:1` = _Builds Defined as Circus Area ID 1_
 1. `conteleport build:Circus build_id:1` = _Take you to there_
 1. `conname = The Center Ring` = _Names the area_
@@ -48,8 +50,8 @@ Does NOT Use Build Tag
 1. `conteleport build:Circus build_id:3` = _Take you to the third room_
 1. `conname = Outside into the Circus Tent` = _Names the area_
 1. `condesc You are just outside of the circus tent` = _Provides a simple description_
-1. `conopen West,enter,in,circus=[/<Build Tags/>](build:Circus build_id:1)` = _This creates an entrance into the Circus tent which may be accessed with west, enter, in or circus_
+1. `conopen West,enter,in,circus=build:Circus build_id:1` = _This creates an entrance into the Circus tent which may be accessed with west, enter, in or circus_
 1. `conteleport build:Circus build_id:1` = _Take you back in to put the other the exit leading to the Center_
-1. `conexit S=build:Circus build_id:2` = _This creates a South simple Exit_
+1. `conexit S=build:Circus build_id:2` = _This creates a South simple Exit to Deeper in_
 1. `conopen east,exit,out=[/<Build Tags/>](build:Circus build_id:3)` = _This creates an exit from the Circus tent which may be accessed with east, exit, or out_
 
