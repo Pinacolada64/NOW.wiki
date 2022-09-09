@@ -1,3 +1,7 @@
+### Developing and Renovation of "Buildings" in NOW
+
+***
+
 # What You Need to Know
 Evennia allows for building by builder level players (and higher), however for the purpose of NOW the main process will be conditional building aka “conbuild” commands.  These are use for planning and refit building.  Conbuild is analogous to cordoning off an area to dig up and then place the basic structures in place as well as hang foundational items in the appropriate space.
 # What You Need to Have
@@ -28,24 +32,24 @@ Does NOT Use Build Tag
 > * condesc ... : _No equal sign_ applies a description to the room similar to `desc/room`
 
 
-## Example 
+## Example "Circus" (case sensitive) is an authorized `TAG`for the builder
 1. `conbuild build:Circus build_id:1` = _Builds Defined as Circus Area ID 1_
 1. `conteleport build:Circus build_id:1` = _Take you to there_
 1. `conname = The Center Ring` = _Names the area_
-1. `condesc You're in the Center Ring of the Circus` = _Provides a simple description_
-> If this is a fresh install - at this time you can not create directions because those areas don't exist yet
+1. `condesc You're in the Center Ring of the Circus` = _Provides a simple description of the area_
+>  If this is a fresh install - at this time you can not create directions because those areas don't exist yet
 1. `conbuild build:Circus build_id:2` = _Builds Defined as Circus Area ID 2_
 1. `conteleport build:Circus build_id:2` = _Take you to the second room_
 1. `conname = Deeper into the Circus Tent` = _Names the area_
-1. `condesc You've gone some place deeper than you were` = _Provides a simple description_
-1. `conexit North=[/<Build Tags/>](build:Circus build_id:1)` = _This creates a North simple Exit_
+1. `condesc You've gone some place deeper in the tent than you were` = _Provides a description_
+1. `conexit North=[/<Build Tags/>](build:Circus build_id:1)` = _This creates a North simple Exit which leads to "The Center Ring"_
 
 1. `conbuild build:Circus build_id:3` = _Builds Defined as Circus Area ID 2_
 1. `conteleport build:Circus build_id:3` = _Take you to the third room_
 1. `conname = Outside into the Circus Tent` = _Names the area_
 1. `condesc You are just outside of the circus tent` = _Provides a simple description_
 1. `conopen West,enter,in,circus=[/<Build Tags/>](build:Circus build_id:1)` = _This creates an entrance into the Circus tent which may be accessed with west, enter, in or circus_
-1. `conteleport build:Circus build_id:1` = _Take you back in to finish the exit out_
-1. `conexit S=[/<Build Tags/>](build:Circus build_id:2)` = _This creates a South simple Exit_
+1. `conteleport build:Circus build_id:1` = _Take you back in to put the other the exit leading to the Center_
+1. `conexit S=build:Circus build_id:2` = _This creates a South simple Exit_
 1. `conopen east,exit,out=[/<Build Tags/>](build:Circus build_id:3)` = _This creates an exit from the Circus tent which may be accessed with east, exit, or out_
 
