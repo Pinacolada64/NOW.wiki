@@ -14,3 +14,9 @@ There are many potential types of Zoning in NOW make sure to take in the follow 
 
 ## Customers
 * Who do you serve (all ages, adults)
+
+## Waitstaff 
+* Player Characters
+* Non-Player Characters
+* Other Player Characters
+
