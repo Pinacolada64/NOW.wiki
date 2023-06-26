@@ -27,7 +27,7 @@ TBD 😉
 * Unlocking gateways through keys to the various realms of NOW
 * [[Flags|Flags]] system is extensible, not limited to the one alphabet letter, but any single word.
 * Provide familiar set of [[commands]]
-* Provide an area "to get use to NOW" for folks that are not ready to dive in to all the possibilities [["The Past"]] intended as an easy investigate 
+* Provide an area "to get use to NOW" for folks that are not ready to dive in to all the possibilities [['The Past'|REALM:-The-Past]] intended as an easy investigate 
 * Encourage player base to learn of code and offer ways to improve NOW
 * **End of Summer** *event* similar to the *winter event*
 
