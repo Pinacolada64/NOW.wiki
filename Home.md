@@ -23,11 +23,12 @@ TBD 😉
 ```
 
 # Planned Features of NOW
-* A three dimensional (3D) simplification of movement within a 4✕4✕8 "master" grid of rooms. Like [SpinDizzy's grid](http://spindizzy.org/map/), it is not intended to be present a cohesive pre-built landscape, but is to be expanded into as needed.
-* Unlocking gateways through keys to the various realms of NOW
-* [[Flags|Flags]] system is extensible, not limited to the one alphabet letter, but any single word.
 * Provide familiar set of [[commands]]
-* Provide an area "to get use to NOW" for folks that are not ready to dive in to all the possibilities [['The Past'|REALM:-The-Past]] intended as an easy investigate 
+* Provide an area to get comfortable with NOW for folks that are not yet ready to dive in to all possibilities.
+> [['The Past'|REALM:-The-Past]] is intended as an easy area to explore and get acquainted with the interface and interact quickly with others.  
+* Unlocking gateways through keys to the reach the various realms of NOW
+* A three dimensional (3D) simplification for "warp" movement within a 4✕4✕8 "master" grid of rooms. Like [SpinDizzy's grid](http://spindizzy.org/map/).  This is intended more as a way to get to location quickly that have already been discovered rather than  present a pre-built logical landscape
+* [[Flags|Flags]] system is extensible, not limited to the one alphabet letter, but any single word.
 * Encourage player base to learn of code and offer ways to improve NOW
 * **End of Summer** *event* similar to the *winter event*
 
