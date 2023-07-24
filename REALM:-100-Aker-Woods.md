@@ -34,19 +34,20 @@ _Concerns / Challenges_
 >  Visitor
 * Animal - Have a Home in the 100 Aker Woods
 
-1. Winnie the Pooh - Traits: Listening, Eating, Climbing, Singing
-2. Piglet - Traits: Brains
-3. Rabbit - Traits: Civility, Adaption
-4. Eeyore - Traits: Observation
-5. Owl - Traits: Procedure
-6. Kanga
-7. Roo
-8. 587th Heffalump
+1. Winnie the Pooh - Traits: Listening, Eating, Climbing, Singing, Poetry, (Gluttony), (Dim-Witted)
+2. Piglet - Traits: Brains, (Timid)
+3. Rabbit - Traits: Civility, Adaption, (Jealousy)
+4. Eeyore - Traits: Observation, Thoughtfulness, (Pessimism)
+5. Owl - Traits: Procedural, Lexicographical, (Talkative)
+6. Kanga - Traits: Persistent
+7. Roo - Traits: Jumpy, Excitability
+8. Heffalump
 9. *Tigger* 
 
 #### Referenced Characters
 Relations of Rabbit
 Woozle, Wizzle
+Pigs
 
 ## Puzzle Solving
 
@@ -59,7 +60,11 @@ Canonical Adventures
 |Stuck in a Hole |Winnie, Rabbit, Christopher Robin | Honey, Condensed Milk and "Bread" 
 | ...Go Hunting |Winnie, Piglet, and Christopher Robin |
 | ...Loses a Tail and .. Finds a Tail | Eeyore, Winnie, and Owl  | Tail, Honey, Condensed Milk
-| A Word of Advice |
+| In Which Piglet Meets a... | Christopher Robin, Piglet, Winnie | 
+| In Which Kanga and Baby Roo Come... | Christopher Robin, Kanga, Roo, Winnie, Rabbit, Piglet | Soap, Medicine
+| In Which Christopher Robin Leads an... | Christopher Robin, Winnie, Rabbit, Eeyore, Owl, Kanga, Roo, Rabbit's Relations and Friends, Beetle | Provisions, Thistle, Pole, Tail
+| In Which Piglet is Entirely Surrounded...|Piglet, Winnie, Christopher Robin, Owl
+| Christopher Robin Gives Pooh a Party...|Christopher Robin, Owl, Pooh, Eeyore, Kanga, Roo, Piglet, Rabbit
 
 * Extended Adventures
 
@@ -87,23 +92,31 @@ This represents playing the character as a natural extension of the written work
 Since players can also be "humans" they exist outside of Christopher Robin's Home in a general "Blob Storage", actual inhabitants of the 100 Aker Woods however may have homes scattered throughout the actual 100+ acres of the woods.  This realm is not exclusive to one ecosystem as though generally being a "Woods" is probably preferred.
 
 ### Homes
-
+Top of the Forest (Christopher Robins)
 Green Door to Christopher Robin's Home
 Front & Back Entrance to Rabbit's burrow
 The Chestnuts (Owls Home) 
+Piglets Home
 
 ### Other Locations
 By the Bee Tree
 Mud Patch
 Multiple general locations referenced in "...Tail..." 
-
+Six Pine Trees 
+Sandy Part of Forest
+Waterfall
 
 ## Items
 Items that appear or are mentioned in the book and what chapters they are at least mentioned in
 
 |Object | Chapter(s) | Object | Chapter(s)|
 |-|-|-|-|
-|Balloons|1|Umbrella|1|
-|Gun|1|Honey|1,2,4
+|Balloons|1|Umbrella|1,9|
+|Gun|1,8|Honey (Pots)|1,2,4,5,9
 |Bread|2|Condensed Milk|2,4|
-|Tail|4|
+|Tail|4,8|Provisions|8
+|Thistle | 8|Pole | 8
+|Bottle | 9 | Note | 9 
+|Floating Bear (Boat)|9|Stick | 9
+|Brain of Pooh (Boat for Three) | 9|Milk|10
+|Pencils|10|Pencil Case|10
