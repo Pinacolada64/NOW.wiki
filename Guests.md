@@ -1,6 +1,19 @@
-# Discussion with Jayren of NOW's Evennia
+# Guests
 
-## April 23, 2020
+Guests of NOW and some of their thoughts
+
+
+## Limby ~2023
+
+### Highlights
+* Discord Connectivity would be nice
+* Not at a comfortable level of skillset with building bots to Evennia Interface
+
+## Davwyn 2022-10-06
+
+### Highlights
+
+## Discussion with Jayren of NOW's Evennia, April 23, 2020
 
 Public Jayren is now active.
 
@@ -414,74 +427,42 @@ Jayren(#446) says, "so right now, a portal is one person only."
 Tricuspa(#4) flutes melodiously, "A portal is either everyone or only one"
 
 Jayren(#446)'s clock says it is bed time.
-
 Tricuspa(#4) hugs Jayren
-
 Jayren tries to hug you.
-
 Tricuspa(#4) coalesce around you to provide you kindness, strength and protection.
-
 Tricuspa(#4) flutes melodiously, "Thaks for visitng perhaps we can talk some more"
-
 Jayren(#446) says, "globals. whee."
-
 Tricuspa(#4) flutes melodiously, "The purpose is give your playerbase everything they need"
-
 Tricuspa(#4) flutes melodiously, "The thing is some folks want to code fancy stuff"
-
 Tricuspa(#4) flutes melodiously, "And that would be the biggest challenge"
 Jayren(#446) thinks of his laptop, not that fancy, though fun to code.
-
 Tricuspa(#4) nodnods
 Jayren(#446) says, "can something like that exist here?"
-
 Tricuspa(#4) flutes melodiously, "Theoretically, yes"
-
 Tricuspa(#4) flutes melodiously, "But you'd need someone to be able to code Python to simulate a laptop that could run Python :)"
-
 Tricuspa(#4) flutes melodiously, "A crafter would make something like that"
-
 Tricuspa(#4) flutes melodiously, "Then the object becomes part of the database and can be purchased"
-
 Tricuspa(#4) flutes melodiously, "Creating a clone of the original object"
 
 Jayren(#446) doesn't have his run mpi or muf, he uses it for talking, for those that can't. thought it might be fun for the blind. him not being able to read body language and all.
-
 Jayren(#446) says, "ah. so object creation is a bit different from what i'm used to."
-
 Tricuspa(#4) flutes melodiously, "yes very much so"
-
 Tricuspa(#4) flutes melodiously, "You build object based off of other object think of it like programming environment rooms"
-
 Jayren(#446) toyed with that, though probably not well.
-
 Tricuspa(#4) flutes melodiously, "Well the purpose is to make it easier for the user base"
-
 Tricuspa(#4) flutes melodiously, "The user base shouldn't have to be so spiecailzied"
-
 Tricuspa(#4) flutes melodiously, "Therefore any Citizen potentially would have all the permissions they really need"
-
 Tricuspa(#4) flutes melodiously, "Or they'd ask to become a crafter to build something"
-
 Tricuspa(#4) flutes melodiously, "Or a builder to build places"
-
 Jayren(#446) says, "is there some kind of publicly available list of objects the potential user can browse to see what they want?"
-
 Tricuspa(#4) flutes melodiously, "Not at this time"
-
 Tricuspa(#4) flutes melodiously, "The object is to build a vending machine with the starter objects first"
-
 Tricuspa(#4) flutes melodiously, "There are five "basic" objects"
-
 Tricuspa(#4) flutes melodiously, "That a player could customize"
-
 Jayren(#446) says, "so now, the potential user would have to run through objects and see what each one did to know if it was what he wanted."
-
 Tricuspa(#4) flutes melodiously, "But we'll save it for another night"
-
 Jayren(#446) laughs and goes to hook himself up to his machine. night.
-
 Tricuspa(#4) flutes melodiously, "Ot see one in action and say I'd like that"
-
 Jayren(#446) fades from view.
 
+## Kandra ~2017
