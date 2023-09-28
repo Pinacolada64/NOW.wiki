@@ -16,3 +16,13 @@ Some gateways may require a key to enter the Realm - such as a puzzle, or a part
 Outside of [[Starter Items]] most objects are realm specific 
 
 ### Contraband
+
+# Realm Listing
+
+| Realm Name     | Realm Nick(s) | Realm Entry  | Key           | Current Runlock |
+|----------------|---------------|-------------------|---------------|-----------------|
+| 100 Aker Woods| 100AW,HAW     | ...               | An invitation | ...             |
+| Lehmaniverse|RFG|Atmosphere|...|...|
+| Lewirnia |CS,LWW,Narn|Wardrobe|...|...|...|
+| Pony Village   | ...           | ...               | ...           | ponies          |
+| The Past       | ...           | ...               | ...           | ...             |
